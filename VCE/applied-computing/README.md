@@ -123,8 +123,8 @@ Read along each arrow to see how two ideas connect. This map is a teaching summa
 
 Materials are stored by unit.
 
-- [Unit 1: Applied computing](unit-1/README.md)
-- [Unit 2: Applied computing](unit-2/README.md)
+- [Unit 1: Applied computing](unit-1-applied-computing/README.md)
+- [Unit 2: Applied computing](unit-2-applied-computing/README.md)
 - [Unit 3: Data analytics](unit-3-data-analytics/README.md)
 - [Unit 4: Data analytics](unit-4-data-analytics/README.md)
 - [Unit 3: Software development](unit-3-software-development/README.md)

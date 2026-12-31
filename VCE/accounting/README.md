@@ -106,7 +106,7 @@ Read along each arrow to see how two ideas connect. This map is a teaching summa
 
 Materials are stored by unit.
 
-- [Unit 1: The role of accounting in business](unit-1/README.md)
-- [Unit 2: Accounting and decision-making for a trading business](unit-2/README.md)
-- [Unit 3: Financial accounting for a trading business](unit-3/README.md)
-- [Unit 4: Recording, reporting, budgeting and decision-making](unit-4/README.md)
+- [Unit 1: The role of accounting in business](unit-1-the-role-of-accounting-in-business/README.md)
+- [Unit 2: Accounting and decision-making for a trading business](unit-2-accounting-and-decision-making-for-a-trading-business/README.md)
+- [Unit 3: Financial accounting for a trading business](unit-3-financial-accounting-for-a-trading-business/README.md)
+- [Unit 4: Recording, reporting, budgeting and decision-making](unit-4-recording-reporting-budgeting-and-decision-making/README.md)
