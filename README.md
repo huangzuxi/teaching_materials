@@ -1,6 +1,6 @@
 # Teaching materials
 
-Teaching materials for Victorian schools, organised by curriculum and subject. Each folder has its own README with links to the curriculum and to the materials in that folder.
+Teaching materials for Victorian schools, organised by curriculum and subject. Each subject folder has its own README with links to the curriculum, the curriculum version the materials are based on, and the materials themselves.
 
 ## What is included
 
