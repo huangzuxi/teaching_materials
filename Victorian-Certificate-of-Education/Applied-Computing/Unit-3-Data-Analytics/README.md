@@ -4,19 +4,51 @@
 
 ## Areas of study
 
+These are selected points in the wording of the VCE Applied Computing Study Design, © VCAA. See the [study design](../README.md#curriculum) for the full key knowledge and key skills.
+
 ### Area of Study 1: Data analytics
 
-- Databases and SQL
-- Extracting, cleansing and manipulating data
-- Statistical analysis, including correlation
-- Designing, building and testing data visualisations
+**Key knowledge**
+
+- Emerging trends in data analytics using artificial intelligence
+- Relational database management systems (RDBMS)
+- Large repositories
+- Manipulating and cleansing data
+- Trends, relationships and patterns
+- Types of data visualisations
+- Formats and conventions
+- Testing databases and spreadsheets
+
+**Key skills**
+
+- Interpret solution requirements and designs
+- Identify, select, extract and validate relevant data
+- Manipulate and cleanse data
+- Conduct statistical analysis
+- Create effective data visualisations
+- Develop and apply suitable testing techniques
 
 ### Area of Study 2: Data analytics: analysis and design
 
-- Research questions and project plans
-- Collecting primary and secondary data
-- Data integrity, privacy and legal requirements
-- Generating and evaluating design ideas
+**Key knowledge**
+
+- Features of a research question
+- Gantt charts
+- Methods for collecting primary data
+- Methods for collecting secondary data
+- Characteristics of data integrity
+- Key legal requirements
+- Ideation techniques and tools
+- Criteria for evaluating design ideas
+
+**Key skills**
+
+- Propose a research question
+- Create, monitor and modify project plans
+- Analyse and document solution requirements, constraints and scope
+- Generate design ideas
+- Develop evaluation criteria
+- Produce detailed designs
 
 ## Folders
 

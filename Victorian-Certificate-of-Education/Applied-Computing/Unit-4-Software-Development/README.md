@@ -4,20 +4,47 @@
 
 ## Areas of study
 
+These are selected points in the wording of the VCE Applied Computing Study Design, © VCAA. See the [study design](../README.md#curriculum) for the full key knowledge and key skills.
+
 ### Area of Study 1: Software development: development and evaluation
 
-- Building efficient and effective solutions
-- Code repositories, APIs, libraries and AI assistants
-- Validation, debugging, and alpha and beta testing
-- Evaluating the solution and the project plan
+**Key knowledge**
+
+- Efficient and effective solutions
+- Features of a programming language
+- Approaches to software development
+- Validation techniques
+- Debugging and alpha testing techniques
+- Beta testing
+- Evaluation strategies
+- The effectiveness of a project plan
+
+**Key skills**
+
+- Develop a software solution
+- Select and apply debugging and alpha testing techniques
+- Prepare and conduct beta testing
+- Evaluate the efficiency and effectiveness of the software solution
+- Assess the effectiveness of the project plan
 
 ### Area of Study 2: Cyber security: secure software development practices
 
-- Vulnerabilities and risks in development environments
-- Security controls and threat modelling
-- Legislation and industry frameworks
-- Ethical issues in developing software
-- Improving security practices
+**Key knowledge**
+
+- Vulnerabilities and risks within insecure development environments
+- Security controls
+- Threat modelling principles
+- Key legislation and industry frameworks
+- Ethical issues that arise when developing software
+- Mitigation measures
+- Strategies for improving the security of software development practices
+
+**Key skills**
+
+- Analyse and describe an organisation’s software development practices
+- Propose and apply criteria
+- Identify and describe vulnerabilities and risks
+- Recommend and justify improvements
 
 ## Folders
 

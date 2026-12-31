@@ -20,90 +20,135 @@ The materials in this folder are based on this version. If VCAA has released a n
 
 ![Applied Computing mind map. Units 1 and 2 are Applied Computing. Units 3 and 4 are offered as Data Analytics and as Software Development. Each unit has two areas of study. The full list is below.](mind-map.png)
 
-The unit and area of study titles are from the study design. The topics are short summaries, so use the study design for the full key knowledge and key skills.
+The titles and topics below use the wording of the VCE Applied Computing Study Design, © VCAA. They are selected topics only, so use the study design for the full key knowledge and key skills.
 
 ### Unit 1: Applied computing
 
 - **Area of Study 1: Data analysis**
-  - Data types, data quality, privacy and ethics
-  - Databases, SQL and spreadsheets
+  - Qualitative and quantitative data
+  - The quality of data and information
+  - The Australian Privacy Principles (APPs)
+  - Relational database management systems (RDBMS)
+  - Structural characteristics of spreadsheets
   - Descriptive statistics
-  - Designing and creating data visualisations
+  - Types of data visualisations
+  - Formats and conventions
+  - Ethical issues
 - **Area of Study 2: Programming**
-  - Data types, data structures and control structures
-  - Object-oriented principles: abstraction and encapsulation
-  - Design tools, naming conventions and documentation
-  - Validation, debugging and testing
-  - AI code generators and copyright
+  - Artificial intelligence-based (AI) code generators
+  - Types of data structures
+  - Principles of OOP
+  - Features of a programming language
+  - Naming conventions
+  - Internal documentation
+  - Validation techniques
+  - Debugging and testing techniques
+  - Intellectual property and copyright
 
 ### Unit 2: Applied computing
 
 - **Area of Study 1: Innovative solutions**
-  - Emerging technologies and their impact
-  - Finding user needs, ideation and design
-  - Managing, testing and evaluating a project
-  - Legislation and ethics, including AI
+  - The impact of emerging technologies
+  - Creative and innovative solutions
+  - User needs and requirements
+  - Design tools and techniques
+  - Monitoring project progress
+  - Key legislation and frameworks
+  - Ethical issues arising from the use of artificial intelligence
+  - Evaluation criteria
 - **Area of Study 2: Cyber security**
-  - Network components, types and communications technology
-  - Malware, threats and ways to reduce risk
-  - Encryption and ciphers
+  - Emerging trends in cyber security
+  - Hardware and software components of networks
+  - Wired, wireless and mobile communications technology
+  - Security threats to data and information on networks
+  - Cryptographic techniques
   - Ethical hacking
-  - Legislation and industry frameworks
+  - Key legislation and industry frameworks
 
 ### Unit 3: Data analytics
 
 - **Area of Study 1: Data analytics**
-  - Databases and SQL
-  - Extracting, cleansing and manipulating data
-  - Statistical analysis, including correlation
-  - Designing, building and testing data visualisations
+  - Emerging trends in data analytics using artificial intelligence
+  - Relational database management systems (RDBMS)
+  - Large repositories
+  - Manipulating and cleansing data
+  - Trends, relationships and patterns
+  - Types of data visualisations
+  - Formats and conventions
+  - Testing databases and spreadsheets
 - **Area of Study 2: Data analytics: analysis and design**
-  - Research questions and project plans
-  - Collecting primary and secondary data
-  - Data integrity, privacy and legal requirements
-  - Generating and evaluating design ideas
+  - Features of a research question
+  - Gantt charts
+  - Methods for collecting primary data
+  - Methods for collecting secondary data
+  - Characteristics of data integrity
+  - Key legal requirements
+  - Ideation techniques and tools
+  - Criteria for evaluating design ideas
 
 ### Unit 4: Data analytics
 
 - **Area of Study 1: Data analytics: development and evaluation**
-  - Manipulating and analysing data
+  - Manipulate data using software tools
   - Developing infographics and dynamic data visualisations
-  - Validation, verification and testing
-  - Evaluating the solution and the project plan
+  - Formats and conventions
+  - Validating and verifying data
+  - Testing that data visualisations work as intended
+  - Evaluation strategies
+  - The effectiveness of a project plan
 - **Area of Study 2: Cyber security: data security**
-  - Threats to data and information
-  - Data integrity and security strategies
-  - Legislation, data breaches and ethics
-  - Cryptography and disaster recovery
+  - Data and information security
+  - Threats to the integrity and security of data and information
+  - Characteristics of data integrity
+  - Key legislation
+  - Eligible data breach
+  - Cryptographic techniques
+  - Disaster recovery plans
+  - Security controls
+  - Ethical issues
 
 ### Unit 3: Software development
 
 - **Area of Study 1: Software development: programming**
-  - Data types, data structures and data sources
-  - Object-oriented programming
-  - Sorting and searching algorithms
-  - Validation, debugging and testing
-  - Using AI in programming responsibly
+  - Emerging trends in programming using artificial intelligence
+  - Characteristics of data structures
+  - Characteristics of data sources
+  - Principles of OOP
+  - Features of a programming language
+  - Validation techniques
+  - Algorithms for sorting and searching
+  - Debugging and testing techniques
 - **Area of Study 2: Software development: analysis and design**
-  - Project briefs and project plans
-  - Requirements, constraints and scope
-  - Context, data flow and use case diagrams
+  - Features of a brief
+  - Gantt charts
+  - Functional and non-functional requirements
+  - Constraints that influence solution development
+  - Characteristics of solution scope
+  - Analytical tools
   - Software requirements specifications
-  - Generating design ideas, user experience and interface design
+  - Ideation techniques and tools
+  - User experience (UX)
+  - Key legal requirements
 
 ### Unit 4: Software development
 
 - **Area of Study 1: Software development: development and evaluation**
-  - Building efficient and effective solutions
-  - Code repositories, APIs, libraries and AI assistants
-  - Validation, debugging, and alpha and beta testing
-  - Evaluating the solution and the project plan
+  - Efficient and effective solutions
+  - Features of a programming language
+  - Approaches to software development
+  - Validation techniques
+  - Debugging and alpha testing techniques
+  - Beta testing
+  - Evaluation strategies
+  - The effectiveness of a project plan
 - **Area of Study 2: Cyber security: secure software development practices**
-  - Vulnerabilities and risks in development environments
-  - Security controls and threat modelling
-  - Legislation and industry frameworks
-  - Ethical issues in developing software
-  - Improving security practices
+  - Vulnerabilities and risks within insecure development environments
+  - Security controls
+  - Threat modelling principles
+  - Key legislation and industry frameworks
+  - Ethical issues that arise when developing software
+  - Mitigation measures
+  - Strategies for improving the security of software development practices
 
 ## Progression
 

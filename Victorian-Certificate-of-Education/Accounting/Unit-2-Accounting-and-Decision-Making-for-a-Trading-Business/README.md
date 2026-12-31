@@ -4,28 +4,63 @@
 
 ## Areas of study
 
+These are selected points in the wording of the VCE Accounting Study Design, © VCAA. See the [study design](../README.md#curriculum) for the full key knowledge and key skills.
+
 ### Area of Study 1: Accounting for and managing inventory
 
-- Trading businesses, source documents and special journals
-- Inventory cards: FIFO and Identified Cost
-- Historical and budgeted reports
-- Inventory management strategies and indicators
+**Key knowledge**
+
+- The characteristics of a trading business
+- Special journals
+- Inventory cards using the FIFO and Identified Cost methods
+- Historical and budgeted classified accounting reports
+- Strategies for effective inventory management
 - Ethical considerations
+
+**Key skills**
+
+- Manually record transactions in the special journals and inventory cards
+- Prepare historical and budgeted accounting reports
+- Model potential outcomes of different options
+- Discuss the effects of alternative inventory management strategies
 
 ### Area of Study 2: Accounting for and managing accounts receivable and accounts payable
 
-- Credit sales and purchases, returns, bad debts and settlement discounts
-- Reporting accounts receivable and accounts payable
-- Management strategies, indicators and modelling with ICT
-- Non-financial factors and ethical considerations
+**Key knowledge**
+
+- Sales returns
+- Purchase returns
+- Bad debts
+- Settlement discounts
+- The reporting of accounts receivable and accounts payable
+- Strategies for effective management of accounts payable and accounts receivable
+- Non-financial factors
+- Ethical considerations
+
+**Key skills**
+
+- Identify, classify and manually record financial data
+- Manually prepare accounting reports
+- Model and analyse potential financial outcomes
+- Discuss alternative strategies
 
 ### Area of Study 3: Accounting for and managing non-current assets
 
-- Valuing non-current assets
-- Depreciation: straight-line and reducing balance, and choosing a method
-- Reporting depreciation
-- Asset management, including asset registers
+**Key knowledge**
+
+- Valuation of a non-current asset
+- The straight-line method of depreciation
+- The reducing balance method of depreciation
+- Selection of a depreciation method
+- The reporting of depreciation
+- Asset registers
 - Ethical considerations
+
+**Key skills**
+
+- Determine the valuation of a non-current asset
+- Model the potential impact of different options
+- Select and justify strategies to improve the business performance
 
 ## Folders
 

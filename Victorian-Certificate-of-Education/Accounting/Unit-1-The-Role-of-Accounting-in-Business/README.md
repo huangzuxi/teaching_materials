@@ -4,21 +4,49 @@
 
 ## Areas of study
 
+These are selected points in the wording of the VCE Accounting Study Design, © VCAA. See the [study design](../README.md#curriculum) for the full key knowledge and key skills.
+
 ### Area of Study 1: The role of accounting
 
-- Starting a business: reasons, resources and finance
-- Why businesses succeed or fail, and who gives advice
-- Ownership structures and alternative investments
-- Accounting elements and price setting
+**Key knowledge**
+
+- Reasons for establishing a business
+- Factors that lead to the success or failure of a business
+- Types of ownership structures
+- Alternative investment opportunities
+- The accounting elements
+- Price-setting methods
 - Ethical considerations
+
+**Key skills**
+
+- Discuss alternative investment opportunities
+- Describe the sources of finance available
+- Apply and use different methods of price setting
+- Make a judgment on the success or failure of a business
+- Discuss ethical considerations
 
 ### Area of Study 2: Recording financial data and reporting accounting information for a service business
 
-- Assumptions, qualitative characteristics and source documents
-- Accounting equation, and cash compared with profit
-- Special journals and internal control
-- Cash Flow Statement, Income Statement and Balance Sheet
-- Performance indicators, graphs and ethical considerations
+**Key knowledge**
+
+- Accounting assumptions and qualitative characteristics
+- Cash and credit transactions
+- The accounting equation
+- The distinction between cash and profit
+- Special journals
+- Internal control procedures
+- Classified accounting reports for a service business
+- Indicators of business performance (financial and non-financial)
+- Ethical considerations
+
+**Key skills**
+
+- Identify, classify and record financial data
+- Explain and apply appropriate internal control procedures
+- Analyse the effects of financial transactions on the accounting equation
+- Prepare accounting reports
+- Discuss ethical considerations
 
 ## Folders
 

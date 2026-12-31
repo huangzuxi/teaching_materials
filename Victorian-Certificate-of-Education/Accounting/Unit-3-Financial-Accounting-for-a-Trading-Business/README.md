@@ -4,22 +4,48 @@
 
 ## Areas of study
 
+These are selected points in the wording of the VCE Accounting Study Design, © VCAA. See the [study design](../README.md#curriculum) for the full key knowledge and key skills.
+
 ### Area of Study 1: Recording and analysing financial data
 
-- General Journal, General Ledger and Trial Balance
-- GST Clearing account
-- Inventory: FIFO, Identified Cost, valuation and write-downs
-- Doubtful debts and bad debts
-- Internal control, turnover indicators and management strategies
+**Key knowledge**
+
+- Double entry system
+- The General Journal and General Ledger
+- The GST Clearing account
+- Trial Balance
+- Inventory valuation
+- Allowance for doubtful debts
+- Internal control procedures
+- Financial indicators
 - Ethical considerations
+
+**Key skills**
+
+- Identify and manually record financial data
+- Explain the purpose of a Trial Balance
+- Distinguish between product and period costs
+- Evaluate the effects of alternative inventory valuation methods
+- Discuss strategies to improve the management of inventory, accounts receivable and accounts payable
 
 ### Area of Study 2: Preparing and interpreting accounting reports
 
-- Balancing and closing the ledger, and Profit and Loss Summary
-- Income Statement, Balance Sheet and Cash Flow Statement
-- Cash compared with profit
-- Indicators, graphs and strategies to improve performance
+**Key knowledge**
+
+- Closing entries for revenue and expenses
+- The Profit and Loss Summary account
+- Classified accounting reports
+- The distinction between cash and profit
+- Graphical representations
+- Strategies to improve business performance
 - Ethical considerations
+
+**Key skills**
+
+- Manually prepare accounting reports
+- Construct appropriate graphical representations
+- Analyse the effects of financial transactions on the accounting reports
+- Distinguish between cash and profit
 
 ## Folders
 

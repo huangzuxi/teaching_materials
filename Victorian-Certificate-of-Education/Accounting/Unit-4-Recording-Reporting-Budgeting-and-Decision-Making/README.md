@@ -4,21 +4,43 @@
 
 ## Areas of study
 
+These are selected points in the wording of the VCE Accounting Study Design, © VCAA. See the [study design](../README.md#curriculum) for the full key knowledge and key skills.
+
 ### Area of Study 1: Extension of recording and reporting
 
-- Buying, depreciating and disposing of non-current assets
-- Balance day adjustments: prepaid and accrued expenses, unearned and accrued revenue
+**Key knowledge**
+
+- The purchase of non-current depreciable assets
+- Methods of depreciation: straight-line and reducing balance
+- The disposal of a non-current depreciable asset
+- Balance day adjustments
 - Adjusted Trial Balance
-- Effects on the accounting reports
+- The effects of transactions on the accounting reports
 - Ethical considerations
+
+**Key skills**
+
+- Prepare an adjusted Trial Balance
+- Compare alternative methods of depreciating non-current assets
+- Analyse the effects of balance day adjustments
+- Evaluate the performance of a business
 
 ### Area of Study 2: Budgeting and decision-making
 
-- Budgeted Cash Flow Statement, Income Statement and Balance Sheet
+**Key knowledge**
+
+- Classified budgeted accounting reports
 - Variance reports and trends
-- Analysing reports, and the limits of analysis
-- Strategies to improve performance
+- The limitations of analysis
+- Graphical representations
+- Strategies to improve business performance
 - Ethical considerations
+
+**Key skills**
+
+- Manually prepare classified budgeted accounting reports and variance reports
+- Model and analyse the financial effects of alternative strategies
+- Discuss strategies to improve the performance of a business
 
 ## Folders
 

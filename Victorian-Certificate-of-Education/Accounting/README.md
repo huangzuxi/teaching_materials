@@ -20,72 +20,93 @@ The materials in this folder are based on this version. If VCAA has released a n
 
 ![Accounting mind map. Four units: Unit 1 has two areas of study, Unit 2 has three, and Units 3 and 4 have two each. The full list is below.](mind-map.png)
 
-The unit and area of study titles are from the study design. The topics are short summaries, so use the study design for the full key knowledge and key skills.
+The titles and topics below use the wording of the VCE Accounting Study Design, © VCAA. They are selected topics only, so use the study design for the full key knowledge and key skills.
 
 ### Unit 1: The role of accounting in business
 
 - **Area of Study 1: The role of accounting**
-  - Starting a business: reasons, resources and finance
-  - Why businesses succeed or fail, and who gives advice
-  - Ownership structures and alternative investments
-  - Accounting elements and price setting
+  - Reasons for establishing a business
+  - Factors that lead to the success or failure of a business
+  - Types of ownership structures
+  - Alternative investment opportunities
+  - The accounting elements
+  - Price-setting methods
   - Ethical considerations
 - **Area of Study 2: Recording financial data and reporting accounting information for a service business**
-  - Assumptions, qualitative characteristics and source documents
-  - Accounting equation, and cash compared with profit
-  - Special journals and internal control
-  - Cash Flow Statement, Income Statement and Balance Sheet
-  - Performance indicators, graphs and ethical considerations
+  - Accounting assumptions and qualitative characteristics
+  - Cash and credit transactions
+  - The accounting equation
+  - The distinction between cash and profit
+  - Special journals
+  - Internal control procedures
+  - Classified accounting reports for a service business
+  - Indicators of business performance (financial and non-financial)
+  - Ethical considerations
 
 ### Unit 2: Accounting and decision-making for a trading business
 
 - **Area of Study 1: Accounting for and managing inventory**
-  - Trading businesses, source documents and special journals
-  - Inventory cards: FIFO and Identified Cost
-  - Historical and budgeted reports
-  - Inventory management strategies and indicators
+  - The characteristics of a trading business
+  - Special journals
+  - Inventory cards using the FIFO and Identified Cost methods
+  - Historical and budgeted classified accounting reports
+  - Strategies for effective inventory management
   - Ethical considerations
 - **Area of Study 2: Accounting for and managing accounts receivable and accounts payable**
-  - Credit sales and purchases, returns, bad debts and settlement discounts
-  - Reporting accounts receivable and accounts payable
-  - Management strategies, indicators and modelling with ICT
-  - Non-financial factors and ethical considerations
+  - Sales returns
+  - Purchase returns
+  - Bad debts
+  - Settlement discounts
+  - The reporting of accounts receivable and accounts payable
+  - Strategies for effective management of accounts payable and accounts receivable
+  - Non-financial factors
+  - Ethical considerations
 - **Area of Study 3: Accounting for and managing non-current assets**
-  - Valuing non-current assets
-  - Depreciation: straight-line and reducing balance, and choosing a method
-  - Reporting depreciation
-  - Asset management, including asset registers
+  - Valuation of a non-current asset
+  - The straight-line method of depreciation
+  - The reducing balance method of depreciation
+  - Selection of a depreciation method
+  - The reporting of depreciation
+  - Asset registers
   - Ethical considerations
 
 ### Unit 3: Financial accounting for a trading business
 
 - **Area of Study 1: Recording and analysing financial data**
-  - General Journal, General Ledger and Trial Balance
-  - GST Clearing account
-  - Inventory: FIFO, Identified Cost, valuation and write-downs
-  - Doubtful debts and bad debts
-  - Internal control, turnover indicators and management strategies
+  - Double entry system
+  - The General Journal and General Ledger
+  - The GST Clearing account
+  - Trial Balance
+  - Inventory valuation
+  - Allowance for doubtful debts
+  - Internal control procedures
+  - Financial indicators
   - Ethical considerations
 - **Area of Study 2: Preparing and interpreting accounting reports**
-  - Balancing and closing the ledger, and Profit and Loss Summary
-  - Income Statement, Balance Sheet and Cash Flow Statement
-  - Cash compared with profit
-  - Indicators, graphs and strategies to improve performance
+  - Closing entries for revenue and expenses
+  - The Profit and Loss Summary account
+  - Classified accounting reports
+  - The distinction between cash and profit
+  - Graphical representations
+  - Strategies to improve business performance
   - Ethical considerations
 
 ### Unit 4: Recording, reporting, budgeting and decision-making
 
 - **Area of Study 1: Extension of recording and reporting**
-  - Buying, depreciating and disposing of non-current assets
-  - Balance day adjustments: prepaid and accrued expenses, unearned and accrued revenue
+  - The purchase of non-current depreciable assets
+  - Methods of depreciation: straight-line and reducing balance
+  - The disposal of a non-current depreciable asset
+  - Balance day adjustments
   - Adjusted Trial Balance
-  - Effects on the accounting reports
+  - The effects of transactions on the accounting reports
   - Ethical considerations
 - **Area of Study 2: Budgeting and decision-making**
-  - Budgeted Cash Flow Statement, Income Statement and Balance Sheet
+  - Classified budgeted accounting reports
   - Variance reports and trends
-  - Analysing reports, and the limits of analysis
-  - Strategies to improve performance
+  - The limitations of analysis
+  - Graphical representations
+  - Strategies to improve business performance
   - Ethical considerations
 
 ## Progression

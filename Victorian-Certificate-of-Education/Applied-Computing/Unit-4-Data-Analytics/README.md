@@ -4,19 +4,48 @@
 
 ## Areas of study
 
+These are selected points in the wording of the VCE Applied Computing Study Design, © VCAA. See the [study design](../README.md#curriculum) for the full key knowledge and key skills.
+
 ### Area of Study 1: Data analytics: development and evaluation
 
-- Manipulating and analysing data
+**Key knowledge**
+
+- Manipulate data using software tools
 - Developing infographics and dynamic data visualisations
-- Validation, verification and testing
-- Evaluating the solution and the project plan
+- Formats and conventions
+- Validating and verifying data
+- Testing that data visualisations work as intended
+- Evaluation strategies
+- The effectiveness of a project plan
+
+**Key skills**
+
+- Monitor, modify and annotate project plans
+- Implement procedures for securing data
+- Develop infographics and/or dynamic data visualisations
+- Evaluate the efficiency and effectiveness
+- Assess the effectiveness of the project plan
 
 ### Area of Study 2: Cyber security: data security
 
-- Threats to data and information
-- Data integrity and security strategies
-- Legislation, data breaches and ethics
-- Cryptography and disaster recovery
+**Key knowledge**
+
+- Data and information security
+- Threats to the integrity and security of data and information
+- Characteristics of data integrity
+- Key legislation
+- Eligible data breach
+- Cryptographic techniques
+- Disaster recovery plans
+- Security controls
+- Ethical issues
+
+**Key skills**
+
+- Analyse a data breach
+- Identify and evaluate the threats to the security of data and information
+- Evaluate the disaster recovery plan
+- Recommend and justify improvements
 
 ## Folders
 
