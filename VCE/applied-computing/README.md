@@ -105,37 +105,9 @@ The unit and area of study titles are from the study design. The topics are shor
 
 ## Concept map
 
-Read along each arrow to see how two ideas connect. Dark blue marks the central ideas, light blue the supporting ideas, green the results, and yellow the rules, protections. This map is a teaching summary, not a VCAA document.
+Read along each arrow to see how two ideas connect. This map is a teaching summary, not a VCAA document.
 
-```mermaid
-flowchart TD
-  accTitle: Concept map for VCE Applied Computing
-  accDescr: The problem-solving methodology of analysis, design, development and evaluation is used to turn data and requirements into data visualisations and software, protected by cyber security and guided by legislation and ethics.
-  need["Problem, need<br>or opportunity"] -->|is investigated in| an[Analysis]
-  data[Data] -->|is collected for| an
-  an -->|sets requirements for| des[Design]
-  des -->|is built in| dev[Development]
-  dev -->|is judged in| ev[Evaluation]
-  data -->|is stored and queried in| db["Databases and<br>spreadsheets"]
-  dev -->|can produce| vis["Data visualisations<br>(Data Analytics)"]
-  dev -->|can produce| sw["Software solutions<br>(Software Development)"]
-  db -->|supply| vis
-  prog["Programming<br>and algorithms"] -->|are used in| dev
-  ai["Artificial intelligence and<br>emerging technologies"] -->|support| prog
-  ai -->|bring new risks for| cyber[Cyber security]
-  cyber -->|protects| data
-  cyber -->|protects| sw
-  law["Legislation, privacy<br>and ethics"] -->|control the use of| data
-  law -->|set expectations for| cyber
-  classDef core fill:#1f5a99,stroke:#163f6b,color:#ffffff
-  classDef idea fill:#e3eefb,stroke:#1f5a99,color:#10243a
-  classDef out fill:#e2f4e8,stroke:#2b7a46,color:#10301c
-  classDef rule fill:#fdf0d5,stroke:#a86a00,color:#3a2600
-  class an,des,dev,ev core
-  class need,data,db,prog,ai idea
-  class vis,sw out
-  class cyber,law rule
-```
+![Applied Computing concept map. A problem is investigated through analysis, design, development and evaluation to produce data visualisations and software solutions. Cyber security protects data and software, guided by legislation, privacy and ethics.](concept-map.png)
 
 ## Folders
 
