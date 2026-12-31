@@ -32,6 +32,48 @@ Content description codes by year level:
 | Data, Information and Privacy | VC2TDI2D01 to VC2TDI2D04 | VC2TDI4D01 to VC2TDI4D05 | VC2TDI6D01 to VC2TDI6D06 | VC2TDI8D01 to VC2TDI8D06 | VC2TDI10D01 to VC2TDI10D07 |
 | Creating Digital Solutions | VC2TDI2C01 to VC2TDI2C03 | VC2TDI4C01 to VC2TDI4C05 | VC2TDI6C01 to VC2TDI6C05 | VC2TDI8C01 to VC2TDI8C05 | VC2TDI10C01 to VC2TDI10C05 |
 
+## Concept map
+
+Read along each arrow to see how two ideas connect. Dark blue marks the central ideas, light blue the supporting ideas, green the results, and yellow the rules, protections. This map is a teaching summary, not a VCAA document.
+
+```mermaid
+flowchart TD
+  accTitle: Concept map for Digital Technologies
+  accDescr: The three strands connect through data. Digital systems transmit data, data is turned into information, and digital solutions process data.
+  subgraph S1[Digital Systems and Security]
+    sys["Digital systems:<br>hardware and software"] -->|connect to form| net[Networks]
+    sec["Cyber security and<br>authentication"] -->|protect| net
+  end
+  subgraph S2[Data, Information and Privacy]
+    data[Data] -->|is represented using| bin["Symbols, numbers<br>and binary"]
+    data -->|is analysed and<br>visualised to create| info[Information]
+    data -->|can include| pers[Personal data]
+    pers -->|leaves a| foot[Digital footprint]
+    priv[Privacy principles] -->|guide the use of| pers
+  end
+  subgraph S3[Creating Digital Solutions]
+    prob[Problems] -->|are defined by| req["Requirements<br>and constraints"]
+    req -->|shape| alg[Algorithms]
+    req -->|shape| ui["User interface<br>and experience"]
+    alg -->|are implemented as| prg[Programs]
+    ui -->|is part of| prg
+    prg -->|are evaluated against| req
+  end
+  net -->|transmit| data
+  sys -->|run| prg
+  prg -->|process| data
+  classDef core fill:#1f5a99,stroke:#163f6b,color:#ffffff
+  classDef idea fill:#e3eefb,stroke:#1f5a99,color:#10243a
+  classDef out fill:#e2f4e8,stroke:#2b7a46,color:#10301c
+  classDef rule fill:#fdf0d5,stroke:#a86a00,color:#3a2600
+  classDef strand fill:#f6f8fa,stroke:#8c959f,color:#24292f
+  class S1,S2,S3 strand
+  class sys,data,prg core
+  class net,bin,pers,foot,prob,req,alg,ui idea
+  class info out
+  class sec,priv rule
+```
+
 ## Folders
 
 Materials are stored by year level.

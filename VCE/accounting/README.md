@@ -86,6 +86,37 @@ The unit and area of study titles are from the study design. The topics are shor
   - Strategies to improve performance
   - Ethical considerations
 
+## Concept map
+
+Read along each arrow to see how two ideas connect. Dark blue marks the central ideas, light blue the supporting ideas, green the results, and yellow the rules, protections. This map is a teaching summary, not a VCAA document.
+
+```mermaid
+flowchart TD
+  accTitle: Concept map for VCE Accounting
+  accDescr: Source documents and transactions are recorded in journals and ledgers, summarised in reports, analysed with indicators and budgets, and used to make business decisions.
+  docs[Source documents] -->|give evidence of| trans[Transactions]
+  areas["Inventory, accounts receivable,<br>accounts payable and<br>non-current assets"] -->|are changed by| trans
+  trans -->|affect the| eq["Accounting equation<br>A = L + OE"]
+  trans -->|are recorded in| ledger["Journals and<br>ledgers"]
+  ledger -->|is checked with a| tb[Trial Balance]
+  adj["Balance day adjustments,<br>including depreciation"] -->|update the| tb
+  tb -->|helps prepare the| rep["Income Statement, Balance Sheet<br>and Cash Flow Statement"]
+  rules["Accounting assumptions and<br>qualitative characteristics"] -->|guide| rep
+  bud[Budgets] -->|are compared with| rep
+  rep -->|are analysed using| ind["Financial and non-financial<br>indicators"]
+  ind -->|inform| dec[Business decisions]
+  eth[Ethical considerations] -->|influence| dec
+  dec -->|lead to new| trans
+  classDef core fill:#1f5a99,stroke:#163f6b,color:#ffffff
+  classDef idea fill:#e3eefb,stroke:#1f5a99,color:#10243a
+  classDef out fill:#e2f4e8,stroke:#2b7a46,color:#10301c
+  classDef rule fill:#fdf0d5,stroke:#a86a00,color:#3a2600
+  class trans,rep,dec core
+  class docs,areas,ledger,tb,adj,eq idea
+  class ind,bud out
+  class rules,eth rule
+```
+
 ## Folders
 
 Materials are stored by unit.
