@@ -1,0 +1,7 @@
+# Area of Study 2: Preparing and interpreting accounting reports
+
+The topics are in [Accounting Unit 3: Financial accounting for a trading business](../README.md).
+
+## Materials
+
+No materials yet.
