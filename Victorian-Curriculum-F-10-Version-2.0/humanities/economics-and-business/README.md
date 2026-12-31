@@ -40,6 +40,12 @@ Content description codes by year level:
 | Knowledge and Understanding | VC2HE6K01 to VC2HE6K07 | VC2HE8K01 to VC2HE8K10 | VC2HE10K01 to VC2HE10K09 |
 | Skills | VC2HE6S01 to VC2HE6S07 | VC2HE8S01 to VC2HE8S06 | VC2HE10S01 to VC2HE10S07 |
 
+## Progression
+
+Read across each row to see how learning builds. This map is a teaching summary, not a VCAA document.
+
+![Economics and Business progression map. Four knowledge areas and four skill areas each build across Levels 5 and 6, Levels 7 and 8, and Levels 9 and 10.](progression-map.png)
+
 ## Concept map
 
 Read along each arrow to see how two ideas connect. This map is a teaching summary, not a VCAA document.

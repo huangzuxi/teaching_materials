@@ -34,6 +34,12 @@ Content description codes by year level:
 | Data, Information and Privacy | VC2TDI2D01 to VC2TDI2D04 | VC2TDI4D01 to VC2TDI4D05 | VC2TDI6D01 to VC2TDI6D06 | VC2TDI8D01 to VC2TDI8D06 | VC2TDI10D01 to VC2TDI10D07 |
 | Creating Digital Solutions | VC2TDI2C01 to VC2TDI2C03 | VC2TDI4C01 to VC2TDI4C05 | VC2TDI6C01 to VC2TDI6C05 | VC2TDI8C01 to VC2TDI8C05 | VC2TDI10C01 to VC2TDI10C05 |
 
+## Progression
+
+Read across each row to see how learning builds. This map is a teaching summary, not a VCAA document.
+
+![Digital Technologies progression map. Systems and networks, security, data, privacy, algorithms and programs, and design and evaluation each build across five level bands from Foundation to Level 10.](progression-map.png)
+
 ## Concept map
 
 Read along each arrow to see how two ideas connect. This map is a teaching summary, not a VCAA document.

@@ -105,6 +105,14 @@ The unit and area of study titles are from the study design. The topics are shor
   - Ethical issues in developing software
   - Improving security practices
 
+## Progression
+
+Read across each row to see how learning builds. This map is a teaching summary, not a VCAA document.
+
+There are no prerequisites for Units 1, 2 and 3. Units 3 and 4 must be taken as a sequence, and students can take Data Analytics, Software Development or both.
+
+![VCE Applied Computing progression map. Problem solving, data analytics, software development, cyber security and artificial intelligence each build from Unit 1 to Unit 4, ending in a two-part School-assessed Task across Units 3 and 4.](progression-map.png)
+
 ## Concept map
 
 Read along each arrow to see how two ideas connect. This map is a teaching summary, not a VCAA document.

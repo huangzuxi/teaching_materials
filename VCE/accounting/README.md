@@ -88,6 +88,14 @@ The unit and area of study titles are from the study design. The topics are shor
   - Strategies to improve performance
   - Ethical considerations
 
+## Progression
+
+Read across each row to see how learning builds. This map is a teaching summary, not a VCAA document.
+
+There are no prerequisites for Units 1, 2 and 3. Units 3 and 4 must be taken as a sequence.
+
+![VCE Accounting progression map. Recording, assets, credit and accruals, reporting and decision-making each build from a service business in Unit 1, to a trading business in Unit 2, double entry in Unit 3, and adjustments and budgeting in Unit 4.](progression-map.png)
+
 ## Concept map
 
 Read along each arrow to see how two ideas connect. This map is a teaching summary, not a VCAA document.
