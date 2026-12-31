@@ -4,11 +4,12 @@
 
 ## Areas of study
 
-These are selected points in the wording of the VCE Accounting Study Design, © VCAA. See the [study design](../README.md#curriculum) for the full key knowledge and key skills.
+> [!IMPORTANT]
+> **This is a summary, not the full key knowledge and key skills.** It lists selected points in the wording of the VCE Accounting Study Design, © VCAA. Use the [full study design](../README.md#curriculum) for planning and assessment.
 
 ### Area of Study 1: Recording and analysing financial data
 
-**Key knowledge**
+**Key knowledge (summary)**
 
 - Double entry system
 - The General Journal and General Ledger
@@ -20,7 +21,7 @@ These are selected points in the wording of the VCE Accounting Study Design, © 
 - Financial indicators
 - Ethical considerations
 
-**Key skills**
+**Key skills (summary)**
 
 - Identify and manually record financial data
 - Explain the purpose of a Trial Balance
@@ -30,7 +31,7 @@ These are selected points in the wording of the VCE Accounting Study Design, © 
 
 ### Area of Study 2: Preparing and interpreting accounting reports
 
-**Key knowledge**
+**Key knowledge (summary)**
 
 - Closing entries for revenue and expenses
 - The Profit and Loss Summary account
@@ -40,7 +41,7 @@ These are selected points in the wording of the VCE Accounting Study Design, © 
 - Strategies to improve business performance
 - Ethical considerations
 
-**Key skills**
+**Key skills (summary)**
 
 - Manually prepare accounting reports
 - Construct appropriate graphical representations

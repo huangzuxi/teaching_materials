@@ -20,7 +20,8 @@ The materials in this folder are based on this version. If VCAA has released a n
 
 ![Accounting mind map. Four units: Unit 1 has two areas of study, Unit 2 has three, and Units 3 and 4 have two each. The full list is below.](mind-map.png)
 
-The titles and topics below use the wording of the VCE Accounting Study Design, © VCAA. They are selected topics only, so use the study design for the full key knowledge and key skills.
+> [!IMPORTANT]
+> **This is a summary, not the full key knowledge.** It lists selected points in the wording of the VCE Accounting Study Design, © VCAA. Use the [full study design](#curriculum) for planning and assessment.
 
 ### Unit 1: The role of accounting in business
 

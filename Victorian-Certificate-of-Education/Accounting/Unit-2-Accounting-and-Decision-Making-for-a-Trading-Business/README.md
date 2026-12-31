@@ -4,11 +4,12 @@
 
 ## Areas of study
 
-These are selected points in the wording of the VCE Accounting Study Design, © VCAA. See the [study design](../README.md#curriculum) for the full key knowledge and key skills.
+> [!IMPORTANT]
+> **This is a summary, not the full key knowledge and key skills.** It lists selected points in the wording of the VCE Accounting Study Design, © VCAA. Use the [full study design](../README.md#curriculum) for planning and assessment.
 
 ### Area of Study 1: Accounting for and managing inventory
 
-**Key knowledge**
+**Key knowledge (summary)**
 
 - The characteristics of a trading business
 - Special journals
@@ -17,7 +18,7 @@ These are selected points in the wording of the VCE Accounting Study Design, © 
 - Strategies for effective inventory management
 - Ethical considerations
 
-**Key skills**
+**Key skills (summary)**
 
 - Manually record transactions in the special journals and inventory cards
 - Prepare historical and budgeted accounting reports
@@ -26,7 +27,7 @@ These are selected points in the wording of the VCE Accounting Study Design, © 
 
 ### Area of Study 2: Accounting for and managing accounts receivable and accounts payable
 
-**Key knowledge**
+**Key knowledge (summary)**
 
 - Sales returns
 - Purchase returns
@@ -37,7 +38,7 @@ These are selected points in the wording of the VCE Accounting Study Design, © 
 - Non-financial factors
 - Ethical considerations
 
-**Key skills**
+**Key skills (summary)**
 
 - Identify, classify and manually record financial data
 - Manually prepare accounting reports
@@ -46,7 +47,7 @@ These are selected points in the wording of the VCE Accounting Study Design, © 
 
 ### Area of Study 3: Accounting for and managing non-current assets
 
-**Key knowledge**
+**Key knowledge (summary)**
 
 - Valuation of a non-current asset
 - The straight-line method of depreciation
@@ -56,7 +57,7 @@ These are selected points in the wording of the VCE Accounting Study Design, © 
 - Asset registers
 - Ethical considerations
 
-**Key skills**
+**Key skills (summary)**
 
 - Determine the valuation of a non-current asset
 - Model the potential impact of different options

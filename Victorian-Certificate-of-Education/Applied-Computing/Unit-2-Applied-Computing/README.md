@@ -4,11 +4,12 @@
 
 ## Areas of study
 
-These are selected points in the wording of the VCE Applied Computing Study Design, © VCAA. See the [study design](../README.md#curriculum) for the full key knowledge and key skills.
+> [!IMPORTANT]
+> **This is a summary, not the full key knowledge and key skills.** It lists selected points in the wording of the VCE Applied Computing Study Design, © VCAA. Use the [full study design](../README.md#curriculum) for planning and assessment.
 
 ### Area of Study 1: Innovative solutions
 
-**Key knowledge**
+**Key knowledge (summary)**
 
 - The impact of emerging technologies
 - Creative and innovative solutions
@@ -19,7 +20,7 @@ These are selected points in the wording of the VCE Applied Computing Study Desi
 - Ethical issues arising from the use of artificial intelligence
 - Evaluation criteria
 
-**Key skills**
+**Key skills (summary)**
 
 - Investigate a problem, need or opportunity
 - Collect data for analysis
@@ -30,7 +31,7 @@ These are selected points in the wording of the VCE Applied Computing Study Desi
 
 ### Area of Study 2: Cyber security
 
-**Key knowledge**
+**Key knowledge (summary)**
 
 - Emerging trends in cyber security
 - Hardware and software components of networks
@@ -40,7 +41,7 @@ These are selected points in the wording of the VCE Applied Computing Study Desi
 - Ethical hacking
 - Key legislation and industry frameworks
 
-**Key skills**
+**Key skills (summary)**
 
 - Examine a cyber security incident or a network vulnerability
 - Describe the key components of networks

@@ -4,11 +4,12 @@
 
 ## Areas of study
 
-These are selected points in the wording of the VCE Accounting Study Design, © VCAA. See the [study design](../README.md#curriculum) for the full key knowledge and key skills.
+> [!IMPORTANT]
+> **This is a summary, not the full key knowledge and key skills.** It lists selected points in the wording of the VCE Accounting Study Design, © VCAA. Use the [full study design](../README.md#curriculum) for planning and assessment.
 
 ### Area of Study 1: The role of accounting
 
-**Key knowledge**
+**Key knowledge (summary)**
 
 - Reasons for establishing a business
 - Factors that lead to the success or failure of a business
@@ -18,7 +19,7 @@ These are selected points in the wording of the VCE Accounting Study Design, © 
 - Price-setting methods
 - Ethical considerations
 
-**Key skills**
+**Key skills (summary)**
 
 - Discuss alternative investment opportunities
 - Describe the sources of finance available
@@ -28,7 +29,7 @@ These are selected points in the wording of the VCE Accounting Study Design, © 
 
 ### Area of Study 2: Recording financial data and reporting accounting information for a service business
 
-**Key knowledge**
+**Key knowledge (summary)**
 
 - Accounting assumptions and qualitative characteristics
 - Cash and credit transactions
@@ -40,7 +41,7 @@ These are selected points in the wording of the VCE Accounting Study Design, © 
 - Indicators of business performance (financial and non-financial)
 - Ethical considerations
 
-**Key skills**
+**Key skills (summary)**
 
 - Identify, classify and record financial data
 - Explain and apply appropriate internal control procedures

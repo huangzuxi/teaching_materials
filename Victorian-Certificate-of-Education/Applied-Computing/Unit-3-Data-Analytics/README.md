@@ -4,11 +4,12 @@
 
 ## Areas of study
 
-These are selected points in the wording of the VCE Applied Computing Study Design, © VCAA. See the [study design](../README.md#curriculum) for the full key knowledge and key skills.
+> [!IMPORTANT]
+> **This is a summary, not the full key knowledge and key skills.** It lists selected points in the wording of the VCE Applied Computing Study Design, © VCAA. Use the [full study design](../README.md#curriculum) for planning and assessment.
 
 ### Area of Study 1: Data analytics
 
-**Key knowledge**
+**Key knowledge (summary)**
 
 - Emerging trends in data analytics using artificial intelligence
 - Relational database management systems (RDBMS)
@@ -19,7 +20,7 @@ These are selected points in the wording of the VCE Applied Computing Study Desi
 - Formats and conventions
 - Testing databases and spreadsheets
 
-**Key skills**
+**Key skills (summary)**
 
 - Interpret solution requirements and designs
 - Identify, select, extract and validate relevant data
@@ -30,7 +31,7 @@ These are selected points in the wording of the VCE Applied Computing Study Desi
 
 ### Area of Study 2: Data analytics: analysis and design
 
-**Key knowledge**
+**Key knowledge (summary)**
 
 - Features of a research question
 - Gantt charts
@@ -41,7 +42,7 @@ These are selected points in the wording of the VCE Applied Computing Study Desi
 - Ideation techniques and tools
 - Criteria for evaluating design ideas
 
-**Key skills**
+**Key skills (summary)**
 
 - Propose a research question
 - Create, monitor and modify project plans

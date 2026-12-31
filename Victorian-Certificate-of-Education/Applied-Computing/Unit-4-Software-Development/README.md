@@ -4,11 +4,12 @@
 
 ## Areas of study
 
-These are selected points in the wording of the VCE Applied Computing Study Design, © VCAA. See the [study design](../README.md#curriculum) for the full key knowledge and key skills.
+> [!IMPORTANT]
+> **This is a summary, not the full key knowledge and key skills.** It lists selected points in the wording of the VCE Applied Computing Study Design, © VCAA. Use the [full study design](../README.md#curriculum) for planning and assessment.
 
 ### Area of Study 1: Software development: development and evaluation
 
-**Key knowledge**
+**Key knowledge (summary)**
 
 - Efficient and effective solutions
 - Features of a programming language
@@ -19,7 +20,7 @@ These are selected points in the wording of the VCE Applied Computing Study Desi
 - Evaluation strategies
 - The effectiveness of a project plan
 
-**Key skills**
+**Key skills (summary)**
 
 - Develop a software solution
 - Select and apply debugging and alpha testing techniques
@@ -29,7 +30,7 @@ These are selected points in the wording of the VCE Applied Computing Study Desi
 
 ### Area of Study 2: Cyber security: secure software development practices
 
-**Key knowledge**
+**Key knowledge (summary)**
 
 - Vulnerabilities and risks within insecure development environments
 - Security controls
@@ -39,7 +40,7 @@ These are selected points in the wording of the VCE Applied Computing Study Desi
 - Mitigation measures
 - Strategies for improving the security of software development practices
 
-**Key skills**
+**Key skills (summary)**
 
 - Analyse and describe an organisation’s software development practices
 - Propose and apply criteria

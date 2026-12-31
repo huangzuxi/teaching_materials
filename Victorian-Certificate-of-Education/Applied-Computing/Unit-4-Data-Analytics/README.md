@@ -4,11 +4,12 @@
 
 ## Areas of study
 
-These are selected points in the wording of the VCE Applied Computing Study Design, © VCAA. See the [study design](../README.md#curriculum) for the full key knowledge and key skills.
+> [!IMPORTANT]
+> **This is a summary, not the full key knowledge and key skills.** It lists selected points in the wording of the VCE Applied Computing Study Design, © VCAA. Use the [full study design](../README.md#curriculum) for planning and assessment.
 
 ### Area of Study 1: Data analytics: development and evaluation
 
-**Key knowledge**
+**Key knowledge (summary)**
 
 - Manipulate data using software tools
 - Developing infographics and dynamic data visualisations
@@ -18,7 +19,7 @@ These are selected points in the wording of the VCE Applied Computing Study Desi
 - Evaluation strategies
 - The effectiveness of a project plan
 
-**Key skills**
+**Key skills (summary)**
 
 - Monitor, modify and annotate project plans
 - Implement procedures for securing data
@@ -28,7 +29,7 @@ These are selected points in the wording of the VCE Applied Computing Study Desi
 
 ### Area of Study 2: Cyber security: data security
 
-**Key knowledge**
+**Key knowledge (summary)**
 
 - Data and information security
 - Threats to the integrity and security of data and information
@@ -40,7 +41,7 @@ These are selected points in the wording of the VCE Applied Computing Study Desi
 - Security controls
 - Ethical issues
 
-**Key skills**
+**Key skills (summary)**
 
 - Analyse a data breach
 - Identify and evaluate the threats to the security of data and information
