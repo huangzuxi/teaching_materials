@@ -35,6 +35,9 @@ Students learn to:
 
 Source: Victorian Curriculum F–10 Version 2.0, VCAA, used for non-commercial purposes under [CC BY-NC 3.0 AU](https://creativecommons.org/licenses/by-nc/3.0/au/).
 
-## Materials
+## Folders
 
-No materials yet.
+The curriculum sets these content descriptions for Levels 9 and 10 together. Materials are stored by year.
+
+- [Year 9](year-9/README.md)
+- [Year 10](year-10/README.md)

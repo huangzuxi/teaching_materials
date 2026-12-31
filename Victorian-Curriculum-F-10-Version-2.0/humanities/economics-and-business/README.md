@@ -59,7 +59,11 @@ Read along each arrow to see how two ideas connect. This map is a teaching summa
 Materials are stored by year level.
 
 - [Levels 7 and 8](levels-7-and-8/README.md)
+  - [Year 7](levels-7-and-8/year-7/README.md)
+  - [Year 8](levels-7-and-8/year-8/README.md)
 - [Levels 9 and 10](levels-9-and-10/README.md)
+  - [Year 9](levels-9-and-10/year-9/README.md)
+  - [Year 10](levels-9-and-10/year-10/README.md)
 
 ## Source
 
