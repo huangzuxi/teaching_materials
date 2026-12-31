@@ -6,11 +6,11 @@ Teaching materials for Victorian secondary schools (Years 7 to 12), organised by
 
 ### [Victorian Certificate of Education](Victorian-Certificate-of-Education/README.md)
 
-- [Accounting](Victorian-Certificate-of-Education/accounting/README.md)
-- [Applied Computing](Victorian-Certificate-of-Education/applied-computing/README.md)
+- [Accounting](Victorian-Certificate-of-Education/Accounting/README.md)
+- [Applied Computing](Victorian-Certificate-of-Education/Applied-Computing/README.md)
 
 ### [Victorian Curriculum F–10 Version 2.0](Victorian-Curriculum-F-10-Version-2.0/README.md)
 
-- [Digital Technologies](Victorian-Curriculum-F-10-Version-2.0/digital-technologies/README.md): Levels 7 to 10
-- [Humanities](Victorian-Curriculum-F-10-Version-2.0/humanities/README.md)
-  - [Economics and Business](Victorian-Curriculum-F-10-Version-2.0/humanities/economics-and-business/README.md): Levels 7 to 10
+- [Digital Technologies](Victorian-Curriculum-F-10-Version-2.0/Digital-Technologies/README.md): Levels 7 to 10
+- [Humanities](Victorian-Curriculum-F-10-Version-2.0/Humanities/README.md)
+  - [Economics and Business](Victorian-Curriculum-F-10-Version-2.0/Humanities/Economics-and-Business/README.md): Levels 7 to 10

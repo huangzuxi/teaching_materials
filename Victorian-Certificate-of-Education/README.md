@@ -1,4 +1,4 @@
 # Victorian Certificate of Education
 
-- [Accounting](accounting/README.md)
-- [Applied Computing](applied-computing/README.md)
+- [Accounting](Accounting/README.md)
+- [Applied Computing](Applied-Computing/README.md)
