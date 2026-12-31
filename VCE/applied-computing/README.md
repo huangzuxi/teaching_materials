@@ -16,6 +16,100 @@ The materials in this folder are based on this version. If VCAA has released a n
 | Accreditation period | Units 1–4, from 1 January 2025 |
 | Recorded here | 1 January 2027 |
 
-## Materials
+## Curriculum structure
 
-No materials yet.
+The unit and area of study titles are from the study design. The topics are short summaries, so use the study design for the full key knowledge and key skills.
+
+### Unit 1: Applied computing
+
+- **Area of Study 1: Data analysis**
+  - Data types, data quality, privacy and ethics
+  - Databases, SQL and spreadsheets
+  - Descriptive statistics
+  - Designing and creating data visualisations
+- **Area of Study 2: Programming**
+  - Data types, data structures and control structures
+  - Object-oriented principles: abstraction and encapsulation
+  - Design tools, naming conventions and documentation
+  - Validation, debugging and testing
+  - AI code generators and copyright
+
+### Unit 2: Applied computing
+
+- **Area of Study 1: Innovative solutions**
+  - Emerging technologies and their impact
+  - Finding user needs, ideation and design
+  - Managing, testing and evaluating a project
+  - Legislation and ethics, including AI
+- **Area of Study 2: Cyber security**
+  - Network components, types and communications technology
+  - Malware, threats and ways to reduce risk
+  - Encryption and ciphers
+  - Ethical hacking
+  - Legislation and industry frameworks
+
+### Unit 3: Data analytics
+
+- **Area of Study 1: Data analytics**
+  - Databases and SQL
+  - Extracting, cleansing and manipulating data
+  - Statistical analysis, including correlation
+  - Designing, building and testing data visualisations
+- **Area of Study 2: Data analytics: analysis and design**
+  - Research questions and project plans
+  - Collecting primary and secondary data
+  - Data integrity, privacy and legal requirements
+  - Generating and evaluating design ideas
+
+### Unit 4: Data analytics
+
+- **Area of Study 1: Data analytics: development and evaluation**
+  - Manipulating and analysing data
+  - Developing infographics and dynamic data visualisations
+  - Validation, verification and testing
+  - Evaluating the solution and the project plan
+- **Area of Study 2: Cyber security: data security**
+  - Threats to data and information
+  - Data integrity and security strategies
+  - Legislation, data breaches and ethics
+  - Cryptography and disaster recovery
+
+### Unit 3: Software development
+
+- **Area of Study 1: Software development: programming**
+  - Data types, data structures and data sources
+  - Object-oriented programming
+  - Sorting and searching algorithms
+  - Validation, debugging and testing
+  - Using AI in programming responsibly
+- **Area of Study 2: Software development: analysis and design**
+  - Project briefs and project plans
+  - Requirements, constraints and scope
+  - Context, data flow and use case diagrams
+  - Software requirements specifications
+  - Generating design ideas, user experience and interface design
+
+### Unit 4: Software development
+
+- **Area of Study 1: Software development: development and evaluation**
+  - Building efficient and effective solutions
+  - Code repositories, APIs, libraries and AI assistants
+  - Validation, debugging, and alpha and beta testing
+  - Evaluating the solution and the project plan
+- **Area of Study 2: Cyber security: secure software development practices**
+  - Vulnerabilities and risks in development environments
+  - Security controls and threat modelling
+  - Legislation and industry frameworks
+  - Ethical issues in developing software
+  - Improving security practices
+
+## Folders
+
+Materials are stored by unit.
+
+- [Unit 1: Applied computing](unit-1/README.md)
+- [Unit 2: Applied computing](unit-2/README.md)
+- [Unit 3: Data analytics](unit-3-data-analytics/README.md)
+- [Unit 4: Data analytics](unit-4-data-analytics/README.md)
+- [Unit 3: Software development](unit-3-software-development/README.md)
+- [Unit 4: Software development](unit-4-software-development/README.md)

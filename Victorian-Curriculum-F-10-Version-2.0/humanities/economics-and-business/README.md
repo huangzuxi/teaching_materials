@@ -16,9 +16,35 @@ The materials in this folder are based on this version. If VCAA has released a n
 | Released | June 2024 |
 | Recorded here | 1 January 2027 |
 
-## Materials
+## Curriculum structure
 
-No materials yet.
+The curriculum has two strands, each divided into sub-strands.
+
+- **Knowledge and Understanding**
+  - Economic literacy
+  - Business and entrepreneurship
+  - Work
+  - Consumer and financial literacy
+- **Skills**
+  - Investigating
+  - Interpreting and analysing data and information
+  - Evaluating, concluding and decision-making
+  - Communicating
+
+Content description codes by year level:
+
+| Strand | Levels 5 and 6 | Levels 7 and 8 | Levels 9 and 10 |
+| --- | --- | --- | --- |
+| Knowledge and Understanding | VC2HE6K01 to VC2HE6K07 | VC2HE8K01 to VC2HE8K10 | VC2HE10K01 to VC2HE10K09 |
+| Skills | VC2HE6S01 to VC2HE6S07 | VC2HE8S01 to VC2HE8S06 | VC2HE10S01 to VC2HE10S07 |
+
+## Folders
+
+Materials are stored by year level.
+
+- [Levels 5 and 6](levels-5-and-6/README.md)
+- [Levels 7 and 8](levels-7-and-8/README.md)
+- [Levels 9 and 10](levels-9-and-10/README.md)
 
 ## Source
 
