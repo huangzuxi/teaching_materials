@@ -11,8 +11,8 @@ The materials in this folder are based on this version. If VCAA has released a n
 | | |
 | --- | --- |
 | Document | VCE Applied Computing Study Design |
-| Version | 1.1 |
-| Released | May 2024 |
+| Version | 1.2 |
+| Released | June 2026 |
 | Accreditation period | Units 1–4, from 1 January 2025 |
 | Recorded here | 1 January 2027 |
 
