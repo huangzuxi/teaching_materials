@@ -7,7 +7,7 @@ Teaching materials for Victorian secondary schools (Years 7 to 12), organised by
 ### [Victorian Certificate of Education](Victorian-Certificate-of-Education/README.md)
 
 - [Accounting](Victorian-Certificate-of-Education/Accounting/README.md)
-- [Applied Computing](Victorian-Certificate-of-Education/Applied-Computing/README.md)
+- [Applied Computing](Victorian-Certificate-of-Education/Applied-Computing/README.md): Data Analytics and Software Development pathways
 
 ### [Victorian Curriculum F–10 Version 2.0](Victorian-Curriculum-F-10-Version-2.0/README.md)
 
@@ -19,4 +19,4 @@ Teaching materials for Victorian secondary schools (Years 7 to 12), organised by
 
 Read across each row to see how the Victorian Curriculum F–10 Version 2.0 subjects build towards the Victorian Certificate of Education (VCE) subjects. This map is a teaching summary, not an official VCAA pathway. VCE Units 1, 2 and 3 have no prerequisites, and Units 3 and 4 must be taken as a sequence.
 
-![Progression map from Year 7 to Year 12. Digital Technologies builds towards Applied Computing through problem solving, data, programming and cyber security. Economics and Business builds towards Accounting through business, managing finances, analysing information and making decisions.](progression-map.png)
+![Progression map from Year 7 to Year 12. Digital Technologies builds towards two separate Applied Computing pathways, Data Analytics and Software Development. Economics and Business builds towards Accounting through business, managing finances, analysing information and making decisions.](progression-map.png)
