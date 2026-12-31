@@ -104,9 +104,18 @@ Read along each arrow to see how two ideas connect. This map is a teaching summa
 
 ## Folders
 
-Materials are stored by unit.
+Materials are stored by unit and area of study.
 
 - [Unit 1: The role of accounting in business](unit-1-the-role-of-accounting-in-business/README.md)
+  - [Area of Study 1: The role of accounting](unit-1-the-role-of-accounting-in-business/aos-1-the-role-of-accounting/README.md)
+  - [Area of Study 2: Recording financial data and reporting accounting information for a service business](unit-1-the-role-of-accounting-in-business/aos-2-recording-financial-data-and-reporting-accounting-information-for-a-service-business/README.md)
 - [Unit 2: Accounting and decision-making for a trading business](unit-2-accounting-and-decision-making-for-a-trading-business/README.md)
+  - [Area of Study 1: Accounting for and managing inventory](unit-2-accounting-and-decision-making-for-a-trading-business/aos-1-accounting-for-and-managing-inventory/README.md)
+  - [Area of Study 2: Accounting for and managing accounts receivable and accounts payable](unit-2-accounting-and-decision-making-for-a-trading-business/aos-2-accounting-for-and-managing-accounts-receivable-and-accounts-payable/README.md)
+  - [Area of Study 3: Accounting for and managing non-current assets](unit-2-accounting-and-decision-making-for-a-trading-business/aos-3-accounting-for-and-managing-non-current-assets/README.md)
 - [Unit 3: Financial accounting for a trading business](unit-3-financial-accounting-for-a-trading-business/README.md)
+  - [Area of Study 1: Recording and analysing financial data](unit-3-financial-accounting-for-a-trading-business/aos-1-recording-and-analysing-financial-data/README.md)
+  - [Area of Study 2: Preparing and interpreting accounting reports](unit-3-financial-accounting-for-a-trading-business/aos-2-preparing-and-interpreting-accounting-reports/README.md)
 - [Unit 4: Recording, reporting, budgeting and decision-making](unit-4-recording-reporting-budgeting-and-decision-making/README.md)
+  - [Area of Study 1: Extension of recording and reporting](unit-4-recording-reporting-budgeting-and-decision-making/aos-1-extension-of-recording-and-reporting/README.md)
+  - [Area of Study 2: Budgeting and decision-making](unit-4-recording-reporting-budgeting-and-decision-making/aos-2-budgeting-and-decision-making/README.md)

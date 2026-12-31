@@ -19,6 +19,9 @@
 - Ethical issues in developing software
 - Improving security practices
 
-## Materials
+## Folders
 
-No materials yet.
+Materials are stored by area of study.
+
+- [Area of Study 1: Software development: development and evaluation](aos-1-software-development-development-and-evaluation/README.md)
+- [Area of Study 2: Cyber security: secure software development practices](aos-2-cyber-security-secure-software-development-practices/README.md)

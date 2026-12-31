@@ -19,6 +19,9 @@
 - Ethical hacking
 - Legislation and industry frameworks
 
-## Materials
+## Folders
 
-No materials yet.
+Materials are stored by area of study.
+
+- [Area of Study 1: Innovative solutions](aos-1-innovative-solutions/README.md)
+- [Area of Study 2: Cyber security](aos-2-cyber-security/README.md)

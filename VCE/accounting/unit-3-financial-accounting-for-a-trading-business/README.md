@@ -21,6 +21,9 @@
 - Indicators, graphs and strategies to improve performance
 - Ethical considerations
 
-## Materials
+## Folders
 
-No materials yet.
+Materials are stored by area of study.
+
+- [Area of Study 1: Recording and analysing financial data](aos-1-recording-and-analysing-financial-data/README.md)
+- [Area of Study 2: Preparing and interpreting accounting reports](aos-2-preparing-and-interpreting-accounting-reports/README.md)

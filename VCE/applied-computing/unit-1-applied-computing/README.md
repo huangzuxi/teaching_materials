@@ -19,6 +19,9 @@
 - Validation, debugging and testing
 - AI code generators and copyright
 
-## Materials
+## Folders
 
-No materials yet.
+Materials are stored by area of study.
+
+- [Area of Study 1: Data analysis](aos-1-data-analysis/README.md)
+- [Area of Study 2: Programming](aos-2-programming/README.md)

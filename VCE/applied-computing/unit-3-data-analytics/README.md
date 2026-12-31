@@ -18,6 +18,9 @@
 - Data integrity, privacy and legal requirements
 - Generating and evaluating design ideas
 
-## Materials
+## Folders
 
-No materials yet.
+Materials are stored by area of study.
+
+- [Area of Study 1: Data analytics](aos-1-data-analytics/README.md)
+- [Area of Study 2: Data analytics: analysis and design](aos-2-data-analytics-analysis-and-design/README.md)

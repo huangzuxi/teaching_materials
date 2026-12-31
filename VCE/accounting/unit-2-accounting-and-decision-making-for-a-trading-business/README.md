@@ -27,6 +27,10 @@
 - Asset management, including asset registers
 - Ethical considerations
 
-## Materials
+## Folders
 
-No materials yet.
+Materials are stored by area of study.
+
+- [Area of Study 1: Accounting for and managing inventory](aos-1-accounting-for-and-managing-inventory/README.md)
+- [Area of Study 2: Accounting for and managing accounts receivable and accounts payable](aos-2-accounting-for-and-managing-accounts-receivable-and-accounts-payable/README.md)
+- [Area of Study 3: Accounting for and managing non-current assets](aos-3-accounting-for-and-managing-non-current-assets/README.md)

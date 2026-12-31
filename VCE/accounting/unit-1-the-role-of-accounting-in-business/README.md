@@ -20,6 +20,9 @@
 - Cash Flow Statement, Income Statement and Balance Sheet
 - Performance indicators, graphs and ethical considerations
 
-## Materials
+## Folders
 
-No materials yet.
+Materials are stored by area of study.
+
+- [Area of Study 1: The role of accounting](aos-1-the-role-of-accounting/README.md)
+- [Area of Study 2: Recording financial data and reporting accounting information for a service business](aos-2-recording-financial-data-and-reporting-accounting-information-for-a-service-business/README.md)

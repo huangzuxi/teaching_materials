@@ -20,6 +20,9 @@
 - Strategies to improve performance
 - Ethical considerations
 
-## Materials
+## Folders
 
-No materials yet.
+Materials are stored by area of study.
+
+- [Area of Study 1: Extension of recording and reporting](aos-1-extension-of-recording-and-reporting/README.md)
+- [Area of Study 2: Budgeting and decision-making](aos-2-budgeting-and-decision-making/README.md)

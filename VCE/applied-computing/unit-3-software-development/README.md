@@ -20,6 +20,9 @@
 - Software requirements specifications
 - Generating design ideas, user experience and interface design
 
-## Materials
+## Folders
 
-No materials yet.
+Materials are stored by area of study.
+
+- [Area of Study 1: Software development: programming](aos-1-software-development-programming/README.md)
+- [Area of Study 2: Software development: analysis and design](aos-2-software-development-analysis-and-design/README.md)

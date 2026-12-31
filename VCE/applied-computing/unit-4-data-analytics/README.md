@@ -18,6 +18,9 @@
 - Legislation, data breaches and ethics
 - Cryptography and disaster recovery
 
-## Materials
+## Folders
 
-No materials yet.
+Materials are stored by area of study.
+
+- [Area of Study 1: Data analytics: development and evaluation](aos-1-data-analytics-development-and-evaluation/README.md)
+- [Area of Study 2: Cyber security: data security](aos-2-cyber-security-data-security/README.md)

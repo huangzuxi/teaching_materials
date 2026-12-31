@@ -121,11 +121,23 @@ Read along each arrow to see how two ideas connect. This map is a teaching summa
 
 ## Folders
 
-Materials are stored by unit.
+Materials are stored by unit and area of study.
 
 - [Unit 1: Applied computing](unit-1-applied-computing/README.md)
+  - [Area of Study 1: Data analysis](unit-1-applied-computing/aos-1-data-analysis/README.md)
+  - [Area of Study 2: Programming](unit-1-applied-computing/aos-2-programming/README.md)
 - [Unit 2: Applied computing](unit-2-applied-computing/README.md)
+  - [Area of Study 1: Innovative solutions](unit-2-applied-computing/aos-1-innovative-solutions/README.md)
+  - [Area of Study 2: Cyber security](unit-2-applied-computing/aos-2-cyber-security/README.md)
 - [Unit 3: Data analytics](unit-3-data-analytics/README.md)
+  - [Area of Study 1: Data analytics](unit-3-data-analytics/aos-1-data-analytics/README.md)
+  - [Area of Study 2: Data analytics: analysis and design](unit-3-data-analytics/aos-2-data-analytics-analysis-and-design/README.md)
 - [Unit 4: Data analytics](unit-4-data-analytics/README.md)
+  - [Area of Study 1: Data analytics: development and evaluation](unit-4-data-analytics/aos-1-data-analytics-development-and-evaluation/README.md)
+  - [Area of Study 2: Cyber security: data security](unit-4-data-analytics/aos-2-cyber-security-data-security/README.md)
 - [Unit 3: Software development](unit-3-software-development/README.md)
+  - [Area of Study 1: Software development: programming](unit-3-software-development/aos-1-software-development-programming/README.md)
+  - [Area of Study 2: Software development: analysis and design](unit-3-software-development/aos-2-software-development-analysis-and-design/README.md)
 - [Unit 4: Software development](unit-4-software-development/README.md)
+  - [Area of Study 1: Software development: development and evaluation](unit-4-software-development/aos-1-software-development-development-and-evaluation/README.md)
+  - [Area of Study 2: Cyber security: secure software development practices](unit-4-software-development/aos-2-cyber-security-secure-software-development-practices/README.md)
