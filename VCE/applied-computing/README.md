@@ -18,6 +18,8 @@ The materials in this folder are based on this version. If VCAA has released a n
 
 ## Curriculum structure
 
+![VCE Applied Computing mind map. Units 1 and 2 are Applied Computing. Units 3 and 4 are offered as Data Analytics and as Software Development. Each unit has two areas of study. The full list is below.](mind-map.png)
+
 The unit and area of study titles are from the study design. The topics are short summaries, so use the study design for the full key knowledge and key skills.
 
 ### Unit 1: Applied computing

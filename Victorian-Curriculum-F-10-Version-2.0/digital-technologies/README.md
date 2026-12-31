@@ -18,6 +18,8 @@ The materials in this folder are based on this version. If VCAA has released a n
 
 ## Curriculum structure
 
+![Digital Technologies mind map. Three strands (Digital Systems and Security; Data, Information and Privacy; Creating Digital Solutions) taught across five level bands from Foundation to Level 10.](mind-map.png)
+
 The curriculum has three strands. They have no sub-strands.
 
 - **Digital Systems and Security**

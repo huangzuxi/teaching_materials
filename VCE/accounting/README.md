@@ -18,6 +18,8 @@ The materials in this folder are based on this version. If VCAA has released a n
 
 ## Curriculum structure
 
+![VCE Accounting mind map. Four units: Unit 1 has two areas of study, Unit 2 has three, and Units 3 and 4 have two each. The full list is below.](mind-map.png)
+
 The unit and area of study titles are from the study design. The topics are short summaries, so use the study design for the full key knowledge and key skills.
 
 ### Unit 1: The role of accounting in business

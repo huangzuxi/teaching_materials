@@ -1,6 +1,6 @@
 # Teaching materials
 
-Teaching materials for Victorian schools, organised by curriculum and subject. Each subject folder has its own README with links to the curriculum, the curriculum version the materials are based on, an outline of the curriculum, and a concept map. Materials are stored in a folder for each unit (VCE) or year level (F–10).
+Teaching materials for Victorian schools, organised by curriculum and subject. Each subject folder has its own README with links to the curriculum, the curriculum version the materials are based on, a mind map and outline of the course structure, and a concept map. Materials are stored in a folder for each unit (VCE) or year level (F–10).
 
 ## What is included
 

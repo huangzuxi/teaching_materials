@@ -18,6 +18,8 @@ The materials in this folder are based on this version. If VCAA has released a n
 
 ## Curriculum structure
 
+![Economics and Business mind map. Two strands, Knowledge and Understanding and Skills, each with four sub-strands, taught across Levels 5 to 10.](mind-map.png)
+
 The curriculum has two strands, each divided into sub-strands.
 
 - **Knowledge and Understanding**
