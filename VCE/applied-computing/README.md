@@ -119,6 +119,21 @@ Read along each arrow to see how two ideas connect. This map is a teaching summa
 
 ![Applied Computing concept map. A problem is investigated through analysis, design, development and evaluation to produce data visualisations and software solutions. Cyber security protects data and software, guided by legislation, privacy and ethics.](concept-map.png)
 
+### Problem-solving methodology (PSM)
+
+The PSM has four stages: analysis, design, development and evaluation. It can be used once from start to finish, or repeated for each iteration of an agile project. This map is a teaching summary, not a VCAA document.
+
+![Problem-solving methodology concept map. Analysis identifies requirements, constraints and scope. Design turns ideas into a preferred design. Development builds a working solution. Evaluation judges its efficiency and effectiveness, using evaluation criteria written in the design stage.](psm-concept-map.png)
+
+How each unit uses the stages:
+
+| Unit | Stages |
+| --- | --- |
+| Unit 1 | Development in Area of Study 1, and design and development in Area of Study 2 |
+| Unit 2 | All four stages, in Area of Study 1 |
+| Unit 3 | Development in Area of Study 1, and analysis and design in Area of Study 2 |
+| Unit 4 | Development and evaluation, in Area of Study 1 |
+
 ## Folders
 
 Materials are stored by unit and area of study.
