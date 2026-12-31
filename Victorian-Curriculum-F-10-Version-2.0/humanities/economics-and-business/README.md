@@ -16,7 +16,7 @@ The materials in this folder are based on this version. If VCAA has released a n
 | Document | Economics and Business scope and sequence, Levels 5 to 10 |
 | Version | Victorian Curriculum F–10 Version 2.0 |
 | Released | June 2024 |
-| Recorded here | 1 January 2027 |
+| Updated | 1 January 2027 |
 
 ## Curriculum structure
 

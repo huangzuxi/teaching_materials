@@ -14,7 +14,7 @@ The materials in this folder are based on this version. If VCAA has released a n
 | Version | 1.2 |
 | Released | June 2026 |
 | Accreditation period | Units 1–4, from 1 January 2025 |
-| Recorded here | 1 January 2027 |
+| Updated | 1 January 2027 |
 
 ## Curriculum structure
 
