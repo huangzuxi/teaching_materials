@@ -62,7 +62,7 @@
   image: /assets/images/applied-computing.svg
   vcaa: https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/applied-computing/applied-computing
   stage: VCE
-  curriculum: VCE
+  curriculum: Victorian Certificate of Education
   path: /Victorian-Certificate-of-Education/Applied-Computing/
   sections:
     - name: Unit 1
@@ -130,7 +130,7 @@
   image: /assets/images/accounting.svg
   vcaa: https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/accounting/accounting
   stage: VCE
-  curriculum: VCE
+  curriculum: Victorian Certificate of Education
   path: /Victorian-Certificate-of-Education/Accounting/
   sections:
     - name: Unit 1

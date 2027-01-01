@@ -39,6 +39,7 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 
 .search{display:none;position:relative;align-self:center;flex:0 1 17rem;min-width:13rem}
 .js .search{display:block}
+@media (min-width:60.01rem) and (max-width:82rem){.drop>summary span span{display:block}.drop small{display:none}}
 @media (min-width:60.01rem) and (max-width:68rem){.search{min-width:10rem}.menubar>a,.drop>summary{padding-inline:.6rem;gap:.5rem}.top-row{column-gap:.8rem}}
 .search input{width:100%;font:450 1rem/1.3 Figtree,system-ui,sans-serif;color:var(--ink);background:var(--mist);border:1px solid #8496a6;border-radius:.45rem;padding:.6rem 2.2rem .6rem .8rem;-webkit-appearance:none;appearance:none}
 .search input::placeholder{color:var(--muted);opacity:1}

@@ -42,7 +42,7 @@
     <nav class="menubar" aria-label="Main">
       {%- for c in site.data.curricula %}
       <details class="drop{% if subject.curriculum == c.name %} current{% endif %}">
-        <summary><span>{{ c.name }} <small>{{ c.years }}</small></span></summary>
+        <summary><span>{% for l in c.lines %}<span>{{ l }}</span> {% endfor %}<small>{{ c.years }}</small></span></summary>
         <ul>
           {%- for s in site.data.navigation %}{% if s.curriculum == c.name %}
           <li class="s-{{ s.key }}"><a href="{{ s.path | relative_url }}"{% if s == subject %} aria-current="{% if section %}true{% else %}page{% endif %}"{% endif %}><img src="{{ s.image | relative_url }}" alt="" width="360" height="220">{{ s.name }}</a></li>
