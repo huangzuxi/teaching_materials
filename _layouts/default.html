@@ -79,12 +79,14 @@
       <ul>
         {%- for u in s.sections %}
         <li class="section{% if u == section %} open{% endif %}">
-          <div class="row"><a href="{{ u.path | relative_url }}"{% if u == section and leaf == nil %} aria-current="page"{% endif %}><strong>{{ u.name | remove: " Data Analytics" | remove: " Software Development" }}</strong>{% if u.title != "" %} <span>{{ u.title }}</span>{% endif %}</a></div>
+          <div class="row"><a href="{{ u.path | relative_url }}"{% if u == section and leaf == nil %} aria-current="page"{% endif %}><strong>{{ u.name | remove: " Data Analytics" | remove: " Software Development" }}</strong>{% if u.note %} <span>{{ u.note }}</span>{% elsif u.title != "" and u.title != s.name %} <span>{{ u.title }}</span>{% endif %}</a></div>
+          {%- if u.pages %}
           <ul>
             {%- for p in u.pages %}
             <li><a href="{{ p.path | relative_url }}"{% if p == leaf %} aria-current="page"{% endif %}>{% if p.title == "" %}{{ p.name }}{% else %}<small>{{ p.name }}</small> {{ p.title }}{% endif %}</a></li>
             {%- endfor %}
           </ul>
+          {%- endif %}
         </li>
         {%- endfor %}
       </ul>
@@ -146,7 +148,7 @@
       {%- assign notice = source | split: '<blockquote>' | slice: 1 | first | split: '</blockquote>' | first %}
       <h2 id="topics">Topics</h2>
       <blockquote>{{ notice }}</blockquote>
-      {%- assign wanted = leaf.name | append: ':' -%}
+      {%- assign wanted = leaf.name | append: ': ' | append: leaf.title -%}
       {%- assign chunks = source | split: '<h3' -%}
       {%- for c in chunks offset: 1 -%}
         {%- assign heading = c | split: '</h3>' | first -%}
@@ -164,7 +166,7 @@
     {%- capture order -%}
       {{ subject.path }}|{{ subject.name }} overview
       {%- for u in subject.sections -%}
-        ;;{{ u.path }}|{{ u.name }}{% if u.title != "" %}: {{ u.title }}{% endif %}
+        ;;{{ u.path }}|{{ u.name }}{% if u.title != "" and u.title != subject.name %}: {{ u.title }}{% endif %}
         {%- for p in u.pages -%};;{{ p.path }}|{% if p.title == "" %}{{ p.name }}{% else %}{{ u.name }}, {{ p.name }}: {{ p.title }}{% endif %}{%- endfor -%}
       {%- endfor -%}
     {%- endcapture -%}

@@ -1,6 +1,19 @@
 # Changelog
 
-Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else.
+Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else. A letter after the number, such as `0.3.0a`, makes it a pre-release.
+
+## 0.3.0a: Secondary mathematics
+
+This is a pre-release, so you can look through the new mathematics pages before the full 0.3.0 release.
+
+- **Years 7 to 10:** Mathematics is now included, with a folder for each of Levels 7, 8, 9 and 10, and the optional Level 10A. The curriculum sets mathematics content for each level, not for pairs of levels like the other subjects.
+- **VCE:** Foundation Mathematics, General Mathematics, Mathematical Methods and Specialist Mathematics are now included, each with its own folder.
+- **Units 3 and 4:** these share one folder in three of the studies, because the study design describes them together. General Mathematics has separate Unit 3 and Unit 4 folders.
+- **Maps:** each new subject has a mind map, progression map and concept map. A new Year 7 to 12 map shows how mathematics builds towards each VCE study.
+- **Website:** the new subjects are in the menus, search, home page and footer.
+- **Releases:** a letter after the number now publishes a pre-release.
+
+No lesson materials are included yet.
 
 ## 0.2.5: Tidier release checks
 

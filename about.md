@@ -20,8 +20,8 @@ Have a question, an idea or feedback on the materials? Feel free to [send me a m
 
 ## What is included
 
-- **Years 7 to 10:** Digital Technologies, and Economics and Business, from the Victorian Curriculum F–10 Version 2.0.
-- **Victorian Certificate of Education (VCE):** Accounting, and Applied Computing with its Data Analytics and Software Development pathways.
+- **Years 7 to 10:** Digital Technologies, Economics and Business, and Mathematics, from the Victorian Curriculum F–10 Version 2.0.
+- **Victorian Certificate of Education (VCE):** Accounting, Applied Computing with its Data Analytics and Software Development pathways, and four mathematics studies: Foundation Mathematics, General Mathematics, Mathematical Methods and Specialist Mathematics.
 
 Each subject has an outline of its structure, a progression map showing how learning builds, and a concept map showing how the main ideas connect. Lesson materials are listed under each area of study or year level as they are added.
 
@@ -39,6 +39,11 @@ Each subject states the version of the curriculum its materials are based on:
 - [Applied Computing](Victorian-Certificate-of-Education/Applied-Computing/README.md#curriculum-version)
 - [Digital Technologies](Victorian-Curriculum-F-10-Version-2.0/Digital-Technologies/README.md#curriculum-version)
 - [Economics and Business](Victorian-Curriculum-F-10-Version-2.0/Humanities/Economics-and-Business/README.md#curriculum-version)
+- [Mathematics, Years 7 to 10](Victorian-Curriculum-F-10-Version-2.0/Mathematics/README.md#curriculum-version)
+- [Foundation Mathematics](Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/README.md#curriculum-version)
+- [General Mathematics](Victorian-Certificate-of-Education/Mathematics/General-Mathematics/README.md#curriculum-version)
+- [Mathematical Methods](Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/README.md#curriculum-version)
+- [Specialist Mathematics](Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/README.md#curriculum-version)
 
 If the Victorian Curriculum and Assessment Authority (VCAA) has released a newer version since, check the materials against it.
 
