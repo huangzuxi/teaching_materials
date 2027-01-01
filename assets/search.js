@@ -38,7 +38,7 @@
           // A unit's "Area of Study 2" heading opens that area's own page.
           var area = subject && !overview && el.textContent.match(/^(Area of Study \d):/);
           if (area) subject.pages.forEach(function (p) { if (p.path.indexOf(url) === 0 && p.name === area[1]) target = p.path; });
-          entry = { title: tidy(el.textContent), where: page.title, url: target, lines: [], skip: false };
+          entry = { title: tidy(el.textContent), where: page.title, url: target, lines: [] };
           // Skip help on using this site, lists of folders, and the topic lists that the unit pages already have.
           entry.skip = h2 === 'folders' || h2 === 'find-your-way-around' || (overview && h2 === 'curriculum-structure' && /^(Area of Study|Unit) \d/.test(entry.title));
           entries.push(entry);

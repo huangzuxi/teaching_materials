@@ -167,7 +167,6 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 .prose table{border-collapse:collapse;margin:1rem 0;max-width:100%}
 .prose th,.prose td{text-align:left;vertical-align:top;padding:.6rem 1.5rem .6rem 0;border-bottom:1px solid var(--line)}
 .prose thead th{border-bottom:2px solid var(--c)}
-.prose thead:not(:has(th:not(:empty))){display:none}
 .scroll{overflow-x:auto}
 .prose p:has(>img),.prose .map{max-width:none}
 /* Keep room for a map while it loads, so the page doesn't jump. Its real shape takes over once loaded. */
@@ -186,15 +185,13 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 .contents ul a:hover{color:var(--c);text-decoration:underline}
 
 /* Home page: the Year 7 to 12 pathway */
-.intro{padding-block:clamp(2.25rem,6vw,4.25rem) clamp(1.5rem,4vw,2.5rem)}
-.intro{display:grid;grid-template-columns:1.25fr 1fr;gap:2rem 4rem;align-items:center}
+.intro{padding-block:clamp(2.25rem,6vw,4.25rem) clamp(1.5rem,4vw,2.5rem);display:grid;grid-template-columns:1.25fr 1fr;gap:2rem 4rem;align-items:center}
 .pictures{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
 .pictures div{background:color-mix(in srgb,var(--mid) 24%,#fff);border-radius:.75rem;padding:1rem 1.1rem}
 .pictures img{display:block;width:100%;height:auto}
 .intro h1{font-size:clamp(2.1rem,1.3rem + 3.4vw,3.9rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;color:var(--navy);margin:0 0 1rem}
 .intro p{font-size:1.18rem;max-width:40rem;margin:0;color:var(--muted)}
 .tracks{display:grid;gap:2.75rem}
-.wrap.home-map{max-width:73rem}
 .track{display:grid;grid-template:auto 1fr/2fr 4fr}
 .leg{display:grid;grid-row:span 2;grid-template-rows:subgrid}
 .leg h2{font-size:1.35rem;align-self:end;font-weight:750;margin:0 0 .8rem}
@@ -218,7 +215,7 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 .t-computing .s-computing li:nth-child(2) .step{margin-right:.35rem;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,var(--tip) 50%)}
 .t-computing .s-computing li:is(:nth-child(3),:nth-child(5)) .step{padding-left:1.1rem;clip-path:polygon(0 0,calc(100% - var(--tip)) 0,100% 50%,calc(100% - var(--tip)) 100%,0 100%)}
 .s-accounting li:last-child .step,.t-computing .s-computing li:is(:nth-child(4),:nth-child(6)) .step{margin-right:0}
-.home-map{padding-block:4.5rem 4rem}
+.home-map{max-width:73rem;padding-block:4.5rem 4rem}
 .home-map h2{color:var(--navy)}
 
 .foot{background:var(--navy);color:#dbe4ee;font-size:.98rem;padding-block:2.5rem 3rem}
