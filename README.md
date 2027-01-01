@@ -26,7 +26,7 @@ You can also view this project as a website, with menus and search to help you f
 
 Read across each row to see how the Victorian Curriculum F–10 Version 2.0 subjects build towards the Victorian Certificate of Education (VCE) subjects. This map is a teaching summary, not an official VCAA pathway. There is also a [separate map for each subject](Progression-Maps-Year-7-to-12/README.md). VCE Units 1, 2 and 3 have no prerequisites, and Units 3 and 4 must be taken as a sequence. Specialist Mathematics Units 3 and 4 assume that students are taking, or have completed, Mathematical Methods Units 3 and 4.
 
-![Progression map from Year 7 to Year 12. Digital Technologies builds towards two separate Applied Computing pathways, Data Analytics and Software Development. Economics and Business builds towards Accounting through business, managing finances, analysing information and making decisions. Mathematics builds towards four subjects: Foundation Mathematics, General Mathematics, Mathematical Methods and Specialist Mathematics.](progression-map.png)
+![Progression map from Year 7 to Year 12. Digital Technologies builds towards two separate Applied Computing pathways, Data Analytics and Software Development. Economics and Business builds towards Accounting through business, managing finances, analysing information and making decisions. Mathematics is shown from Level 7 to Level 10A, and then leads to four subjects, each with what it builds on: Foundation Mathematics, General Mathematics, Mathematical Methods and Specialist Mathematics.](progression-map.png)
 
 ## About me
 
