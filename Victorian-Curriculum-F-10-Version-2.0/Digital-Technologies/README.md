@@ -13,10 +13,10 @@ The materials in this folder are based on this version. If VCAA has released a n
 
 | | |
 | --- | --- |
-| Document | Digital Technologies scope and sequence, Foundation to Level 10 |
+| Document | [Digital Technologies scope and sequence, Foundation to Level 10](https://f10.vcaa.vic.edu.au/learning-areas/technologies/digital-technologies/scope-and-sequence) |
 | Version | Victorian Curriculum F–10 Version 2.0 |
-| Released | June 2024 |
-| Updated | 1 January 2027 |
+| Released by VCAA | June 2024 |
+| Updated on this site | 1 January 2027 |
 
 ## Curriculum structure
 

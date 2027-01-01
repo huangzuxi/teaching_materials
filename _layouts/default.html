@@ -50,7 +50,7 @@
         </ul>
       </details>
       {%- endfor %}
-      <a class="s-none" href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About <small>This site</small></a>
+      <a class="s-none" href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
       <a class="s-none" href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact me <small>Message or report</small></a>
     </nav>
     <form class="search" role="search" data-index="{{ '/search.json' | relative_url }}?v={{ site.time | date: '%s' }}" data-base="{{ site.baseurl }}">
@@ -90,7 +90,7 @@
       </ul>
     </li>
     {%- endfor %}
-    <li class="site s-none"><a class="s-none" href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About <small>This site</small></a></li>
+    <li class="site s-none"><a class="s-none" href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a></li>
     <li class="site s-none"><a class="s-none" href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact me <small>Message or report</small></a></li>
   </ul>
 </nav>
@@ -128,7 +128,7 @@
   {%- if first contains '>Back to ' or first contains '<p>The topics are in ' or first contains '<p>The content descriptions are in ' -%}
     {%- assign body = body | remove_first: first -%}
   {%- endif -%}
-  <div class="prose{% if section == nil and subject %} js-sections{% endif %}"{% if subject %} data-levels="{{ subject.stage }}"{% endif %}>
+  <div class="prose{% if section == nil and subject %} js-sections{% endif %}{% if page.centred %} centred{% endif %}"{% if subject %} data-levels="{{ subject.stage }}"{% endif %}>
 {{ body }}
 
   {%- if leaf -%}
