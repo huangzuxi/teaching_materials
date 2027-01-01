@@ -2,6 +2,14 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/huangzuxi/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else. A letter after the number, such as `0.3.0a`, makes it a pre-release.
 
+## 0.5.0: A clearer, calmer look
+
+- **New look:** the website's design now follows the principles in Apple's [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines). The pages, menus, maps and materials are the same as before.
+- **Header and menus:** the page now scrolls under a see-through header that takes on each subject's colour, and a tick in the menu marks the subject you are in.
+- **Home page:** each pathway from Year 7 to Year 12 is now one bar, with colour that deepens as the years go on.
+- **Subject pages:** units and levels are in groups with a row for each page, and the sections are on a single switcher.
+- **Easier to use:** buttons and rows are larger, and subject colours now mark the things you can choose. Light, dark and high contrast all still work.
+
 ## 0.4.3: Faster checks
 
 - **Faster checks:** each action on GitHub now runs only the checks it needs. Pull requests no longer build the preview a second time, and publishing no longer repeats the download check. The website and materials have not changed.

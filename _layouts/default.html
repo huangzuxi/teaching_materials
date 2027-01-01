@@ -14,6 +14,7 @@
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
+<meta name="theme-color" content="#ffffff">
 <script>
 // Set the colours before the page shows, so it doesn't flash. The Display menu in site.js calls setDisplay again.
 document.documentElement.className = "js";
@@ -23,6 +24,7 @@ function setDisplay() {
   try { saved = { theme: localStorage.getItem("display-theme"), contrast: localStorage.getItem("display-contrast") }; } catch (e) {}
   root.theme = saved.theme || (device("(prefers-color-scheme: dark)") ? "dark" : "light");
   root.contrast = saved.contrast || (device("(prefers-contrast: more)") ? "more" : "normal");
+  document.querySelector("meta[name=theme-color]").content = root.theme === "dark" ? "#10161f" : "#ffffff";
   return saved;
 }
 setDisplay();
@@ -40,7 +42,6 @@ setDisplay();
 <meta property="og:image" content="{{ '/assets/images/social.png' | absolute_url }}">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#14213a">
 {%- if site.preview %}
 <meta name="robots" content="noindex">
 {%- endif %}
@@ -81,11 +82,14 @@ setDisplay();
       <div>
         <fieldset>
           <legend>Colour mode</legend>
-          <label><input type="radio" name="display-theme" value=""><span>Auto <small>Matches your device</small></span></label>
-          <label><input type="radio" name="display-theme" value="light">Light</label>
-          <label><input type="radio" name="display-theme" value="dark">Dark</label>
+          <div class="segments">
+            <label><input type="radio" name="display-theme" value="" aria-describedby="display-auto">Auto</label>
+            <label><input type="radio" name="display-theme" value="light">Light</label>
+            <label><input type="radio" name="display-theme" value="dark">Dark</label>
+          </div>
+          <small id="display-auto">Auto matches your device</small>
         </fieldset>
-        <label><input type="checkbox" name="display-contrast"><span>High contrast <small>Stronger colours and outlines</small></span></label>
+        <label><input type="checkbox" role="switch" name="display-contrast"><span>High contrast <small>Stronger colours and outlines</small></span></label>
       </div>
     </details>
     <button class="menu" type="button" aria-expanded="false" aria-controls="panel">Menu</button>
