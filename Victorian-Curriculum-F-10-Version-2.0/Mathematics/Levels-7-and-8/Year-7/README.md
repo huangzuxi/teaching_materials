@@ -1,6 +1,10 @@
-# Mathematics: Level 7
+# Mathematics: Year 7
 
-[Back to Mathematics](../README.md)
+[Back to Levels 7 and 8](../README.md)
+
+## Materials
+
+No materials yet.
 
 ## Content descriptions
 
@@ -66,7 +70,3 @@ Students learn to:
 - conduct repeated chance experiments and run simulations with a large number of trials using digital tools; compare predicted with observed results, explaining the differences and the effect of sample size on the outcomes (VC2M7P02)
 
 Source: Victorian Curriculum F–10 Version 2.0, VCAA, used for non-commercial purposes under [CC BY-NC 3.0 AU](https://creativecommons.org/licenses/by-nc/3.0/au/).
-
-## Materials
-
-No materials yet.

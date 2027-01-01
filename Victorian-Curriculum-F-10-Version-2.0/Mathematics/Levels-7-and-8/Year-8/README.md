@@ -1,6 +1,10 @@
-# Mathematics: Level 8
+# Mathematics: Year 8
 
-[Back to Mathematics](../README.md)
+[Back to Levels 7 and 8](../README.md)
+
+## Materials
+
+No materials yet.
 
 ## Content descriptions
 
@@ -64,7 +68,3 @@ Students learn to:
 - conduct repeated chance experiments and simulations, using digital tools to determine probabilities for compound events, and describe results (VC2M8P03)
 
 Source: Victorian Curriculum F–10 Version 2.0, VCAA, used for non-commercial purposes under [CC BY-NC 3.0 AU](https://creativecommons.org/licenses/by-nc/3.0/au/).
-
-## Materials
-
-No materials yet.

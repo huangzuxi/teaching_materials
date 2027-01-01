@@ -56,13 +56,15 @@ Read along each arrow to see how two ideas connect. This map is a teaching summa
 
 ## Folders
 
-Materials are stored by level, because the curriculum sets mathematics content for each level.
+Materials are stored by year level.
 
-- [Level 7](Level-7/README.md)
-- [Level 8](Level-8/README.md)
-- [Level 9](Level-9/README.md)
-- [Level 10](Level-10/README.md)
-- [Level 10A](Level-10A/README.md)
+- [Levels 7 and 8](Levels-7-and-8/README.md)
+  - [Year 7](Levels-7-and-8/Year-7/README.md)
+  - [Year 8](Levels-7-and-8/Year-8/README.md)
+- [Levels 9 and 10](Levels-9-and-10/README.md)
+  - [Year 9](Levels-9-and-10/Year-9/README.md)
+  - [Year 10](Levels-9-and-10/Year-10/README.md)
+  - [Level 10A (optional)](Levels-9-and-10/Level-10A/README.md)
 
 ## Source
 
