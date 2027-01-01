@@ -40,7 +40,7 @@ Have a question, an idea or feedback on the materials? Feel free to [send me a m
 
 ## Licence
 
-You are welcome to use, share and adapt my materials for free, as long as it is not for commercial use. My work is © Nick Huang and licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). Please:
+You are welcome to use, share and adapt our materials for free, as long as it is not for commercial use. Our work is © Nick Huang and Jacky Huang and licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). Please:
 
 - **Give credit** and link to the licence.
 - **Say if you changed anything.**
@@ -48,13 +48,13 @@ You are welcome to use, share and adapt my materials for free, as long as it is 
 
 You can copy this credit line:
 
-> Teaching materials by Nick Huang, https://huangzuxi.github.io/teaching_materials/, licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
+> Teaching materials by Nick Huang and Jacky Huang, https://huangzuxi.github.io/teaching_materials/, licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
 
 If you changed something, add "Adapted from" at the start.
 
-This licence covers only my own work. It does not cover Victorian Curriculum and Assessment Authority (VCAA) content, which keeps its own terms:
+This licence covers only our own work. It does not cover Victorian Curriculum and Assessment Authority (VCAA) content, which keeps its own terms:
 
 - **Victorian Curriculum F–10 Version 2.0**, including the Word documents and content descriptions, is © VCAA, licensed [CC BY-NC 3.0 AU](https://creativecommons.org/licenses/by-nc/3.0/au/).
 - **VCE study designs**, including the key knowledge and key skills wording quoted here, are © VCAA. Ask VCAA for [permission](https://www.vcaa.vic.edu.au/footer/copyright) before you reuse that wording publicly.
 
-The Figtree font has its own [licence](assets/fonts/Figtree-LICENSE.txt). The full text of my licence is in [LICENSE.txt](LICENSE.txt).
+The Figtree font has its own [licence](assets/fonts/Figtree-LICENSE.txt). The full text of our licence is in [LICENSE.txt](LICENSE.txt).
