@@ -5,6 +5,10 @@ permalink: /about/
 
 This site holds teaching materials for Victorian secondary schools, from Year 7 to Year 12. It is organised the same way as the curriculum, so you can go straight to the unit, area of study or year level you are teaching.
 
+## About me
+
+Hi, I'm Nick Huang, a pre-service teacher in the second year of my Master of Teaching. I made this site to put my digital technologies background to use and make teaching materials easier to share with the community.
+
 ## What is included
 
 - **Years 7 to 10:** Digital Technologies, and Economics and Business, from the Victorian Curriculum F–10 Version 2.0.
