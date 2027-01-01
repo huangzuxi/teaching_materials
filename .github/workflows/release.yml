@@ -1,0 +1,54 @@
+# Publishes a release when a new version is added to the top of CHANGELOG.md
+# and merged into main. The release gets the notes from the changelog, GitHub's
+# list of merged pull requests, and a ZIP of all the files.
+#
+# If the top version already has a release, this does nothing.
+name: Release
+
+on:
+  push:
+    branches: [main]
+    paths: [CHANGELOG.md]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Publish release
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v7
+      - name: Publish the top version in the changelog
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 .github/scripts/release_notes.py CHANGELOG.md "$RUNNER_TEMP"
+          version=$(cat "$RUNNER_TEMP/version.txt")
+          title=$(cat "$RUNNER_TEMP/title.txt")
+
+          if gh release view "$version" >/dev/null 2>&1; then
+            echo "::notice::Release $version already exists, so there is nothing to publish."
+            exit 0
+          fi
+          if [ -n "$(git ls-remote --tags origin "refs/tags/$version")" ]; then
+            echo "::error::The tag $version exists but has no release. Delete the tag or use a new version number."
+            exit 1
+          fi
+
+          # No folder around the files: some paths are close to the Windows length limit.
+          zip="$RUNNER_TEMP/teaching-materials-$version.zip"
+          git archive --format=zip --output="$zip" HEAD
+
+          gh release create "$version" "$zip" \
+            --target "$GITHUB_SHA" \
+            --title "$title" \
+            --notes-file "$RUNNER_TEMP/notes.md" \
+            --generate-notes
