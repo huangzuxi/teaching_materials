@@ -45,7 +45,7 @@ If the Victorian Curriculum and Assessment Authority (VCAA) has released a newer
 
 This is not a VCAA website. The topic lists and maps are teaching summaries.
 
-- **VCE study designs** are © VCAA. This site lists selected points and links to the full documents on the VCAA website.
+- **VCE study designs** are © VCAA. This site lists selected points and links to the full documents on the [VCAA website](https://www.vcaa.vic.edu.au/).
 - **Victorian Curriculum F–10 Version 2.0** content is by VCAA, used for non-commercial purposes under [CC BY-NC 3.0 AU](https://creativecommons.org/licenses/by-nc/3.0/au/).
 
 ## Download or report a problem

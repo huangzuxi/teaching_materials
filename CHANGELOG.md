@@ -2,6 +2,12 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with a ZIP of all the files.
 
+## 0.1.8: Links to the VCAA website
+
+- **Footer and About page:** mentions of the VCAA website now link to it, https://www.vcaa.vic.edu.au/.
+
+No lesson materials are included yet.
+
 ## 0.1.7: Clearer contact form confirmation
 
 - **Menu bar:** "VCE" is now "Victorian Certificate of Education", with the same heading in the footer.
