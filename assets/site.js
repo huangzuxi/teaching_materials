@@ -1,6 +1,41 @@
 (function () {
   'use strict';
 
+  // Contact form: show Google's reply on this page, and keep what was typed in case it needs another go.
+  document.querySelectorAll('form.contact').forEach(function (form) {
+    var reply = document.querySelector('.contact-reply'), holder = reply.querySelector('.reply-frame');
+    var subject = form.querySelector('#c-subject'), tick = form.querySelector('.tick'), marked = document.createElement('input');
+    // A ticked box adds a note to the subject. The email script looks for it, asks for the file, and removes it.
+    marked.type = 'hidden';
+    marked.name = subject.name;
+    subject.removeAttribute('name');
+    form.appendChild(marked);
+    tick.hidden = false;
+    function showNote() {
+      document.querySelectorAll('.file-note').forEach(function (note) { note.hidden = !tick.querySelector('input').checked; });
+    }
+    tick.addEventListener('change', showNote);
+    showNote(); // The browser may keep the box ticked when the page is reloaded.
+    form.action += '?embedded=true';
+    form.target = 'contact-reply';
+    form.addEventListener('submit', function () {
+      marked.value = (tick.querySelector('input').checked ? '[Respond to obtain attachment] ' : '') + subject.value;
+      var frame = document.createElement('iframe');
+      frame.name = 'contact-reply';
+      frame.title = 'Reply from Google Forms';
+      holder.replaceChildren(frame);
+      form.hidden = true;
+      reply.hidden = false;
+      reply.focus();
+    });
+    reply.querySelector('button').addEventListener('click', function () {
+      holder.replaceChildren();
+      reply.hidden = true;
+      form.hidden = false;
+      form.querySelector('textarea').focus();
+    });
+  });
+
   // Maps: let wide images scroll on phones and open at full size.
   document.querySelectorAll('.prose img').forEach(function (img) {
     var map = document.createElement('div'), view = document.createElement('div'), link = document.createElement('a');

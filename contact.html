@@ -1,0 +1,63 @@
+---
+title: Contact
+permalink: /contact/
+image: /assets/images/contact.svg
+form: https://docs.google.com/forms/d/e/1FAIpQLScbe6Q6y44axm6C7bWDMFWKyG3L9PpVk07cveajDtx5-p7Euw
+---
+{%- comment -%}
+  This form sends to a Google Form. The entry numbers are that form's questions: if the
+  questions are replaced there, update the numbers here. Google's own reply is always shown,
+  so visitors are only told a message was sent when Google says so.
+{%- endcomment -%}
+<div class="contact-page">
+<h2 id="contact-me">Contact me</h2>
+<p>Have a question, an idea or feedback on the materials? Send me a message, and leave your email so I can reply.</p>
+
+<form class="contact" action="{{ page.form }}/formResponse" method="post">
+  <div class="field">
+    <label for="c-name">Your name</label>
+    <input id="c-name" name="entry.577300819" autocomplete="name" required>
+  </div>
+  <div class="field">
+    <label for="c-email">Your email</label>
+    <input id="c-email" name="entry.218021326" type="email" autocomplete="email" required aria-describedby="c-email-note">
+    <small id="c-email-note">Only used to reply to you.</small>
+  </div>
+  <div class="field wide">
+    <label for="c-subject">Subject</label>
+    <input id="c-subject" name="entry.900611490" maxlength="150" required>
+  </div>
+  <div class="field wide">
+    <label for="c-message">Message</label>
+    <textarea id="c-message" name="entry.2111571424" rows="7" required aria-describedby="c-message-note"></textarea>
+    <small id="c-message-note">Please leave out student names and other student information.</small>
+  </div>
+  <div class="wide tick" hidden>
+    <input id="c-file" type="checkbox" aria-describedby="c-file-note">
+    <label for="c-file">I have a screenshot or file to send</label>
+    <small id="c-file-note" class="file-note" role="status" hidden>You’ll get an automatic email. Please respond to it to include your attachment.</small>
+  </div>
+  <div class="wide send">
+    <button type="submit">Send message</button>
+    <small>Sent through Google Forms. If it doesn’t work, <a href="{{ page.form }}/viewform">use the form on Google</a>.</small>
+  </div>
+</form>
+
+<section class="contact-reply" tabindex="-1" aria-labelledby="reply-title" hidden>
+  <h3 id="reply-title">Check that your message was sent</h3>
+  <p>Google Forms replies below. When it says “your message has been sent”, I have your message.</p>
+  <div class="reply-frame"></div>
+  <p>After that, you should get an automatic email to confirm it. If you can’t see it, check your spam folder.</p>
+  <p class="file-note" hidden><strong>Your attachment:</strong> please respond to the email sent to you to include your attachment.</p>
+  <p>See something else, or nothing at all? <button type="button">Go back to your message</button> or <a href="{{ page.form }}/viewform">use the form on Google</a>.</p>
+</section>
+
+<h2 id="report-on-github">Report on GitHub</h2>
+<p>Found a mistake, a broken link or something that doesn’t work? You can report it on GitHub, where the website and materials are kept.</p>
+<ul>
+  <li>You need a free GitHub account.</li>
+  <li>Reports are public, so leave out personal details and student information.</li>
+</ul>
+<p><a class="button" href="https://github.com/hzxhzc/teaching_materials/issues/new">Report a problem on GitHub</a></p>
+<p>You can also <a href="https://github.com/hzxhzc/teaching_materials/issues">see what has already been reported</a>. No GitHub account? <a href="#contact-me">Send me a message</a> instead.</p>
+</div>

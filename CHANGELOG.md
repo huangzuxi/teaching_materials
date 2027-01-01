@@ -2,6 +2,13 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with a ZIP of all the files.
 
+## 0.1.5: Contact page
+
+- **Contact page:** a contact form in the website's own design, with a box to tick if you have a file to send, and a section for reporting problems on GitHub.
+- **Menu bar:** a new "Contact me" item opens the page. The About page and the footer link to it too.
+
+No lesson materials are included yet.
+
 ## 0.1.4: About me section
 
 - **About page:** a new "About me" section introduces Nick Huang, who made the site, and "Connect and share" has a contact form for getting in touch.

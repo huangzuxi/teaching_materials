@@ -51,6 +51,7 @@
       </details>
       {%- endfor %}
       <a class="s-none" href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About <small>This site</small></a>
+      <a class="s-none" href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact me <small>Message or report</small></a>
     </nav>
     <form class="search" role="search" data-index="{{ '/search.json' | relative_url }}?v={{ site.time | date: '%s' }}" data-base="{{ site.baseurl }}">
       <input id="search" type="search" placeholder="Search topics and codes" aria-label="Search topics and codes" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list">
@@ -90,6 +91,7 @@
     </li>
     {%- endfor %}
     <li class="site s-none"><a class="s-none" href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About <small>This site</small></a></li>
+    <li class="site s-none"><a class="s-none" href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact me <small>Message or report</small></a></li>
   </ul>
 </nav>
 {%- endcapture %}
@@ -110,7 +112,7 @@
     </nav>
     <h1>{{ page.title }}</h1>
     </div>
-    {% if subject %}<img src="{{ subject.image | relative_url }}" alt="" width="360" height="220">{% endif %}
+    {% if subject %}<img src="{{ subject.image | relative_url }}" alt="" width="360" height="220">{% elsif page.image %}<img src="{{ page.image | relative_url }}" alt="" width="360" height="220">{% endif %}
   </div>
 </div>
 
@@ -206,6 +208,7 @@
       <ul>
         <li><a href="{{ '/' | relative_url }}">Home</a></li>
         <li><a href="{{ '/about/' | relative_url }}">About</a></li>
+        <li><a href="{{ '/contact/' | relative_url }}">Contact me</a></li>
         <li><a href="https://github.com/hzxhzc/teaching_materials/releases">Download the materials</a></li>
         <li><a href="https://github.com/hzxhzc/teaching_materials/issues">Report a problem</a></li>
         <li><a href="https://github.com/hzxhzc/teaching_materials{% if page.name == "README.md" %}/blob/main/{{ page.path }}{% endif %}">View {% if page.name == "README.md" %}this page {% endif %}on GitHub</a></li>
