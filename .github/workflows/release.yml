@@ -1,6 +1,6 @@
 # Publishes a release when a new version is added to the top of CHANGELOG.md
-# and merged into main. The release gets the notes from the changelog, GitHub's
-# list of merged pull requests, and a ZIP of all the files.
+# and merged into main. The release gets the notes from the changelog and GitHub's
+# list of merged pull requests. GitHub adds a ZIP of all the files itself.
 #
 # If the top version already has a release, this does nothing.
 name: Release
@@ -43,11 +43,7 @@ jobs:
             exit 1
           fi
 
-          # No folder around the files: some paths are close to the Windows length limit.
-          zip="$RUNNER_TEMP/teaching-materials-$version.zip"
-          git archive --format=zip --output="$zip" HEAD
-
-          gh release create "$version" "$zip" \
+          gh release create "$version" \
             --target "$GITHUB_SHA" \
             --title "$title" \
             --notes-file "$RUNNER_TEMP/notes.md" \
