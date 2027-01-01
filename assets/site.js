@@ -4,9 +4,17 @@
   // Contact form: show Google's reply on this page, and keep what was typed in case it needs another go.
   document.querySelectorAll('form.contact').forEach(function (form) {
     var reply = document.querySelector('.contact-reply'), holder = reply.querySelector('.reply-frame');
+    var subject = form.querySelector('#c-subject'), tick = form.querySelector('.tick'), marked = document.createElement('input');
+    // A ticked box adds "[Attachment]" to the subject, so it shows in the email without changing the Google Form.
+    marked.type = 'hidden';
+    marked.name = subject.name;
+    subject.removeAttribute('name');
+    form.appendChild(marked);
+    tick.hidden = false;
     form.action += '?embedded=true';
     form.target = 'contact-reply';
     form.addEventListener('submit', function () {
+      marked.value = (tick.querySelector('input').checked ? '[Attachment] ' : '') + subject.value;
       var frame = document.createElement('iframe');
       frame.name = 'contact-reply';
       frame.title = 'Reply from Google Forms';

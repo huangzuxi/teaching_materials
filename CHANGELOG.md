@@ -4,7 +4,7 @@ Every merge into `main` needs a new version here. The newest version goes at the
 
 ## 0.1.5: Contact page
 
-- **Contact page:** a contact form in the website's own design, and a section for reporting problems on GitHub.
+- **Contact page:** a contact form in the website's own design, with a box to tick if you have a file to send, and a section for reporting problems on GitHub.
 - **Menu bar:** a new "Contact me" item opens the page. The About page and the footer link to it too.
 
 No lesson materials are included yet.
