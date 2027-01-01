@@ -65,26 +65,29 @@
   curriculum: Victorian Curriculum 2.0
   path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/
   sections:
-    - name: Level 7
+    - name: Levels 7 and 8
       title: ""
-      note: Year 7
-      path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Level-7/
-    - name: Level 8
+      path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Levels-7-and-8/
+      pages:
+        - name: Year 7
+          title: ""
+          path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Levels-7-and-8/Year-7/
+        - name: Year 8
+          title: ""
+          path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Levels-7-and-8/Year-8/
+    - name: Levels 9 and 10
       title: ""
-      note: Year 8
-      path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Level-8/
-    - name: Level 9
-      title: ""
-      note: Year 9
-      path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Level-9/
-    - name: Level 10
-      title: ""
-      note: Year 10
-      path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Level-10/
-    - name: Level 10A
-      title: ""
-      note: Optional extension
-      path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Level-10A/
+      path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Levels-9-and-10/
+      pages:
+        - name: Year 9
+          title: ""
+          path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Levels-9-and-10/Year-9/
+        - name: Year 10
+          title: ""
+          path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Levels-9-and-10/Year-10/
+        - name: Level 10A
+          title: ""
+          path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Levels-9-and-10/Level-10A/
 - name: Applied Computing
   key: computing
   image: /assets/images/applied-computing.svg
@@ -204,8 +207,18 @@
         - name: Area of Study 2
           title: "Budgeting and decision-making"
           path: /Victorian-Certificate-of-Education/Accounting/Unit-4-Recording-Reporting-Budgeting-and-Decision-Making/AOS-2-Budgeting-and-Decision-Making/
+# VCE Mathematics is one subject with four studies. Each study has "parent: vcemaths".
+- name: Mathematics
+  key: vcemaths
+  image: /assets/images/vce-mathematics.svg
+  vcaa: https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/general-mathematics/vce-general-mathematics
+  stage: VCE
+  curriculum: Victorian Certificate of Education
+  path: /Victorian-Certificate-of-Education/Mathematics/
+  sections: []
 - name: Foundation Mathematics
   key: foundation
+  parent: vcemaths
   image: /assets/images/foundation-mathematics.svg
   vcaa: https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/foundation-mathematics/vce-foundation-mathematics
   stage: VCE
@@ -262,6 +275,7 @@
           path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/Units-3-and-4-Foundation-Mathematics/AOS-4-Space-and-Measurement/
 - name: General Mathematics
   key: general
+  parent: vcemaths
   image: /assets/images/general-mathematics.svg
   vcaa: https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/general-mathematics/vce-general-mathematics
   stage: VCE
@@ -322,6 +336,7 @@
           path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-4-General-Mathematics/AOS-2-Discrete-Mathematics-Networks-and-Decision-Mathematics/
 - name: Mathematical Methods
   key: methods
+  parent: vcemaths
   image: /assets/images/mathematical-methods.svg
   vcaa: https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/mathematical-methods/vce-mathematical-methods
   stage: VCE
@@ -378,6 +393,7 @@
           path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/Units-3-and-4-Mathematical-Methods/AOS-4-Data-Analysis-Probability-and-Statistics/
 - name: Specialist Mathematics
   key: specialist
+  parent: vcemaths
   image: /assets/images/specialist-mathematics.svg
   vcaa: https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/specialist-mathematics/vce-specialist-mathematics
   stage: VCE

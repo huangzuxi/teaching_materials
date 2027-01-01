@@ -130,7 +130,7 @@
   // Navigation panel: arrows that open and close each subject and unit.
   var panel = document.getElementById('panel'), menu = document.querySelector('.menu'), top = document.querySelector('.top');
   panel.querySelectorAll('.row').forEach(function (row) {
-    if (!row.nextElementSibling) return; // Mathematics levels have no pages below them.
+    if (!row.nextElementSibling) return;
     var item = row.parentNode, button = document.createElement('button'), link = row.querySelector('a');
     button.type = 'button';
     button.className = 'toggle';
@@ -193,9 +193,9 @@
   // Subject overviews: turn the README's sections into tabs.
   var root = document.querySelector('.js-sections');
   if (!root) return;
-  var vce = root.dataset.levels === 'VCE';
+  var vce = root.dataset.levels === 'VCE', studies = root.dataset.levels === 'Studies';
   var groups = [
-    { label: vce ? 'Units' : 'Year levels', ids: ['folders'] },
+    { label: studies ? 'Studies' : vce ? 'Units' : 'Year levels', ids: ['folders'] },
     { label: 'Curriculum structure', ids: ['curriculum-structure'] },
     { label: 'Progression', ids: ['progression'] },
     { label: document.getElementById('concept-maps') ? 'Concept maps' : 'Concept map', ids: ['concept-map', 'concept-maps'] },
@@ -247,7 +247,7 @@
 
   var folders = document.getElementById('folders');
   if (folders) {
-    folders.textContent = vce ? 'Units and areas of study' : 'Year levels';
+    folders.textContent = studies ? 'Studies and units' : vce ? 'Units and areas of study' : 'Year levels';
     folders.parentNode.querySelectorAll('.panel > ul').forEach(function (ul) { ul.classList.add('contents'); });
   }
 

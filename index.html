@@ -8,15 +8,15 @@ title: Teaching materials
   <p>Curriculum outlines, maps and teaching materials for Victorian secondary schools. Follow a subject from Year 7 to the end of the Victorian Certificate of Education (VCE), and choose any step to open it.</p>
   </div>
   <div class="pictures">
-    {%- for s in site.data.navigation %}<div class="s-{{ s.key }}"><img src="{{ s.image | relative_url }}" alt="" width="360" height="220"></div>{% endfor -%}
+    {%- for s in site.data.navigation %}{% unless s.parent %}<div class="s-{{ s.key }}"><img src="{{ s.image | relative_url }}" alt="" width="360" height="220"></div>{% endunless %}{% endfor -%}
   </div>
 </section>
 
 <section class="wrap tracks" aria-label="Subjects from Year 7 to Year 12">
-{%- assign pairs = "digital,computing|economics,accounting|mathematics,foundation,general,methods,specialist" | split: "|" -%}
+{%- assign pairs = "digital,computing|economics,accounting|mathematics,vcemaths" | split: "|" -%}
 {%- for pair in pairs -%}
   {%- assign keys = pair | split: "," %}
-  <div class="track t-{% if keys.size > 2 %}{{ keys[0] }}{% else %}{{ keys[1] }}{% endif %}">
+  <div class="track t-{{ keys[1] }}">
   {%- for key in keys -%}
     {%- assign s = site.data.navigation | where: "key", key | first %}
     <div class="leg s-{{ s.key }}">
@@ -24,8 +24,13 @@ title: Teaching materials
       <ol>
       {%- for u in s.sections %}
         <li><a class="step" href="{{ u.path | relative_url }}"><strong>{{ u.name | remove: " Data Analytics" | remove: " Software Development" }}</strong>
-          <span>{% if u.note %}{{ u.note }}{% elsif u.title == "" %}{{ u.pages[0].name }} and {{ u.pages[1].name }}{% elsif u.title != s.name %}{{ u.title }}{% endif %}</span></a></li>
+          <span>{% if u.title == "" %}{{ u.pages | map: "name" | array_to_sentence_string | replace: ", and", " and" }}{% elsif u.title != s.name %}{{ u.title }}{% endif %}</span></a></li>
       {%- endfor %}
+      {%- assign parts = site.data.navigation | where: "parent", s.key -%}
+      {%- for part in parts %}{% for u in part.sections %}
+        <li class="{% if forloop.first %}first{% endif %}{% if forloop.last %} last{% endif %}{% if u.name contains "Units" %} wide{% endif %}{% cycle part.key: "", " dark" %}"><a class="step" href="{{ u.path | relative_url }}"><strong>{{ u.name }}</strong>
+          <span>{{ part.name }}</span></a></li>
+      {%- endfor %}{% endfor %}
       </ol>
     </div>
   {%- endfor %}
@@ -35,9 +40,6 @@ title: Teaching materials
 
 <section class="wrap prose home-map">
   <h2>What builds from year to year</h2>
-  <p>Read across each row to see how the Years 7 to 10 subjects build towards the VCE subjects. This map is a teaching summary, not an official VCAA pathway. VCE Units 1, 2 and 3 have no prerequisites, and Units 3 and 4 must be taken as a sequence.</p>
-  <p><img loading="lazy" src="{{ '/progression-map.png' | relative_url }}" width="3400" height="4322" alt="Progression map from Year 7 to Year 12. Digital Technologies builds towards two separate Applied Computing pathways, Data Analytics and Software Development. Economics and Business builds towards Accounting through business, managing finances, analysing information and making decisions."></p>
-  <h2>Mathematics from year to year</h2>
-  <p>Years 7 to 10 Mathematics builds towards four separate VCE studies. Specialist Mathematics Units 3 and 4 assume that students are taking, or have completed, Mathematical Methods Units 3 and 4.</p>
-  <p><img loading="lazy" src="{{ '/progression-map-mathematics.png' | relative_url }}" width="3400" height="4500" alt="Mathematics progression map from Year 7 to Year 12. Mathematics builds towards four separate VCE studies: Foundation Mathematics, General Mathematics, Mathematical Methods and Specialist Mathematics."></p>
+  <p>Read across each row to see how the Years 7 to 10 subjects build towards the VCE subjects. This map is a teaching summary, not an official VCAA pathway. VCE Units 1, 2 and 3 have no prerequisites, and Units 3 and 4 must be taken as a sequence. Specialist Mathematics Units 3 and 4 assume that students are taking, or have completed, Mathematical Methods Units 3 and 4.</p>
+  <p><img loading="lazy" src="{{ '/progression-map.png' | relative_url }}" width="3400" height="8416" alt="Progression map from Year 7 to Year 12. Digital Technologies builds towards two separate Applied Computing pathways, Data Analytics and Software Development. Economics and Business builds towards Accounting through business, managing finances, analysing information and making decisions. Mathematics builds towards four separate studies: Foundation Mathematics, General Mathematics, Mathematical Methods and Specialist Mathematics."></p>
 </section>

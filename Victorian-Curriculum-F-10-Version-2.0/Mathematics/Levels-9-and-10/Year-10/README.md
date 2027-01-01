@@ -1,6 +1,10 @@
-# Mathematics: Level 10
+# Mathematics: Year 10
 
-[Back to Mathematics](../README.md)
+[Back to Levels 9 and 10](../README.md)
+
+## Materials
+
+No materials yet.
 
 ## Content descriptions
 
@@ -65,7 +69,3 @@ Students learn to:
 - describe the results of two- and three-step chance experiments, both with and without replacements, assign probabilities to outcomes and determine probabilities of events; investigate the concept of independence (VC2M10P02)
 
 Source: Victorian Curriculum F–10 Version 2.0, VCAA, used for non-commercial purposes under [CC BY-NC 3.0 AU](https://creativecommons.org/licenses/by-nc/3.0/au/).
-
-## Materials
-
-No materials yet.
