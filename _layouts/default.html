@@ -14,6 +14,7 @@
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.className = "js"</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {%- capture full_title -%}
   {%- if page.home -%}{{ site.title }} for Years 7 to 12
@@ -24,6 +25,9 @@
 <meta name="description" content="{{ site.description }}">
 <meta property="og:title" content="{{ full_title | strip }}">
 <meta property="og:description" content="{{ site.description }}">
+<meta property="og:image" content="{{ '/assets/images/social.png' | absolute_url }}">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#14213a">
 <link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="preload" href="{{ '/assets/fonts/figtree-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
@@ -39,38 +43,70 @@
       {%- for s in site.data.navigation %}
       <a class="s-{{ s.key }}" href="{{ s.path | relative_url }}"{% if s == subject %} aria-current="{% if section %}true{% else %}page{% endif %}"{% endif %}>{{ s.name }} <small>{{ s.stage }}</small></a>
       {%- endfor %}
+      <a class="s-none" href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About <small>This site</small></a>
     </nav>
+    <form class="search" role="search" data-index="{{ '/search.json' | relative_url }}?v={{ site.time | date: '%s' }}" data-base="{{ site.baseurl }}">
+      <input id="search" type="search" placeholder="Search topics and codes" aria-label="Search topics and codes" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list">
+      <kbd aria-hidden="true">/</kbd>
+      <div id="results" class="results" role="listbox" aria-label="Search results" hidden></div>
+      <p class="sr" role="status"></p>
+    </form>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="panel">Menu</button>
   </div>
 </header>
 
+{% comment %}
+  One panel does two jobs. On wide screens it shows the current subject, because the tabs above
+  switch subject. On small screens it opens from the Menu button and lists every subject.
+{% endcomment %}
+{%- capture panel -%}
+<nav id="panel" class="panel-nav" aria-label="Units and year levels">
+  <ul>
+    {%- for s in site.data.navigation %}
+    <li class="subject s-{{ s.key }}{% if s == subject %} open{% endif %}">
+      <div class="row"><a href="{{ s.path | relative_url }}"{% if s == subject and section == nil %} aria-current="page"{% endif %}>{{ s.name }} <small>{{ s.stage }}</small></a></div>
+      <ul>
+        {%- for u in s.sections %}
+        <li class="section{% if u == section %} open{% endif %}">
+          <div class="row"><a href="{{ u.path | relative_url }}"{% if u == section and leaf == nil %} aria-current="page"{% endif %}><strong>{{ u.name | remove: " Data Analytics" | remove: " Software Development" }}</strong>{% if u.title != "" %} <span>{{ u.title }}</span>{% endif %}</a></div>
+          <ul>
+            {%- for p in u.pages %}
+            <li><a href="{{ p.path | relative_url }}"{% if p == leaf %} aria-current="page"{% endif %}>{% if p.title == "" %}{{ p.name }}{% else %}<small>{{ p.name }}</small> {{ p.title }}{% endif %}</a></li>
+            {%- endfor %}
+          </ul>
+        </li>
+        {%- endfor %}
+      </ul>
+    </li>
+    {%- endfor %}
+    <li class="site s-none"><a class="s-none" href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About <small>This site</small></a></li>
+  </ul>
+</nav>
+{%- endcapture %}
+
 {% if page.home %}
+{{ panel }}
 <main id="main">{{ content }}</main>
 {% else %}
 <div class="band">
-  <div class="wrap">
-    {% if leaf %}<p class="where"><a href="{{ section.path | relative_url }}">{{ subject.name }} {{ section.name }}{% if section.title != "" %}: {{ section.title }}{% endif %}</a></p>{% endif %}
-    <h1>{{ page.title }}</h1>
-    {% if subject %}
-    <nav class="sections" aria-label="{{ subject.name }}">
-      <a href="{{ subject.path | relative_url }}"{% unless section %} aria-current="page"{% endunless %}>Overview</a>
-      {%- for u in subject.sections %}
-      <a href="{{ u.path | relative_url }}"{% if u == section %} aria-current="{% if leaf %}true{% else %}page{% endif %}"{% endif %}>{{ u.name | replace: " Data Analytics", " <small>Data Analytics</small>" | replace: " Software Development", " <small>Software Development</small>" }}</a>
-      {%- endfor %}
+  <div class="wrap band-row">
+    <div>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="{{ '/' | relative_url }}">Home</a></li>
+        {%- if section %}<li><a href="{{ subject.path | relative_url }}">{{ subject.name }}</a></li>{% endif %}
+        {%- if leaf %}<li><a href="{{ section.path | relative_url }}">{{ section.name }}</a></li>{% endif %}
+      </ol>
     </nav>
-    {% endif %}
+    <h1>{{ page.title }}</h1>
+    </div>
+    {% if subject %}<img src="{{ subject.image | relative_url }}" alt="" width="360" height="220">{% endif %}
   </div>
 </div>
 
-<main id="main" class="wrap page">
-  {% if section %}
-  <nav class="tabs" aria-label="{{ section.name }}">
-    <a href="{{ section.path | relative_url }}"{% unless leaf %} aria-current="page"{% endunless %}>{% if section.title == "" %}Content descriptions{% else %}All topics{% endif %}</a>
-    {%- for p in section.pages %}
-    <a href="{{ p.path | relative_url }}"{% if p == leaf %} aria-current="page"{% endif %}>{{ p.name }}</a>
-    {%- endfor %}
-  </nav>
-  {% endif %}
-
+<div class="wrap page{% if subject %} with-panel{% endif %}">
+{{ panel }}
+<main id="main">
   {%- comment -%}
     READMEs start with a line such as "Back to Accounting" or "The topics are in Unit 2".
     Those help on GitHub; here the tabs and the topics below replace them.
@@ -110,15 +146,65 @@
     {%- endif -%}
   {%- endif -%}
   </div>
+
+  {%- if subject -%}
+    {%- comment -%} Previous and next, in the same order as the panel. {%- endcomment -%}
+    {%- capture order -%}
+      {{ subject.path }}|{{ subject.name }} overview
+      {%- for u in subject.sections -%}
+        ;;{{ u.path }}|{{ u.name }}{% if u.title != "" %}: {{ u.title }}{% endif %}
+        {%- for p in u.pages -%};;{{ p.path }}|{% if p.title == "" %}{{ p.name }}{% else %}{{ u.name }}, {{ p.name }}: {{ p.title }}{% endif %}{%- endfor -%}
+      {%- endfor -%}
+    {%- endcapture -%}
+    {%- assign before = nil -%}{%- assign after = nil -%}{%- assign last = nil -%}{%- assign found = false -%}
+    {%- assign stops = order | strip | split: ";;" -%}
+    {%- for stop in stops -%}
+      {%- assign parts = stop | split: "|" -%}
+      {%- if found and after == nil -%}{%- assign after = parts -%}{%- endif -%}
+      {%- if parts[0] == page.url -%}{%- assign found = true -%}{%- assign before = last -%}{%- endif -%}
+      {%- assign last = parts -%}
+    {%- endfor %}
+  <nav class="pager" aria-label="Previous and next">
+    {% if before %}<a class="prev" href="{{ before[0] | relative_url }}"><small>Previous</small> {{ before[1] }}</a>{% endif %}
+    {% if after %}<a class="next" href="{{ after[0] | relative_url }}"><small>Next</small> {{ after[1] }}</a>{% endif %}
+  </nav>
+  {%- endif %}
 </main>
+</div>
 {% endif %}
 
 <footer class="foot">
-  <div class="wrap">
-    <p>Topic lists and maps are teaching summaries, not VCAA documents. Check the VCAA website for the current curriculum before planning or assessing.</p>
-    <p><a href="https://github.com/hzxhzc/teaching_materials/releases">Download the materials</a> <a href="https://github.com/hzxhzc/teaching_materials">View on GitHub</a></p>
+  <div class="wrap foot-cols">
+    <section>
+      <h2>{{ site.title }}</h2>
+      <p>For Victorian secondary schools, Years 7 to 12.</p>
+      <p>Topic lists and maps are teaching summaries, not VCAA documents. Check the VCAA website for the current curriculum before planning or assessing.</p>
+    </section>
+    <section>
+      <h2>Subjects</h2>
+      <ul>{% for s in site.data.navigation %}<li><a href="{{ s.path | relative_url }}">{{ s.name }}</a></li>{% endfor %}</ul>
+    </section>
+    <section>
+      <h2>Official curriculum (VCAA)</h2>
+      <ul>{% for s in site.data.navigation %}<li><a href="{{ s.vcaa }}">{{ s.name }}{% if s.stage == "VCE" %} study design{% else %} curriculum{% endif %}</a></li>{% endfor %}</ul>
+    </section>
+    <section>
+      <h2>This site</h2>
+      <ul>
+        <li><a href="{{ '/' | relative_url }}">Home</a></li>
+        <li><a href="{{ '/about/' | relative_url }}">About</a></li>
+        <li><a href="https://github.com/hzxhzc/teaching_materials/releases">Download the materials</a></li>
+        <li><a href="https://github.com/hzxhzc/teaching_materials/issues">Report a problem</a></li>
+        <li><a href="https://github.com/hzxhzc/teaching_materials{% if page.name == "README.md" %}/blob/main/{{ page.path }}{% endif %}">View {% if page.name == "README.md" %}this page {% endif %}on GitHub</a></li>
+      </ul>
+    </section>
+  </div>
+  <div class="wrap country">
+    <h2>Acknowledgement of Country</h2>
+    <p>We acknowledge the Traditional Owners of the lands across Victoria where we teach and learn. We pay our respects to their Elders past and present, and to all Aboriginal and Torres Strait Islander peoples.</p>
   </div>
 </footer>
+<script src="{{ '/assets/search.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script src="{{ '/assets/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </body>
 </html>

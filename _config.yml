@@ -6,6 +6,8 @@ lang: en-AU
 url: https://hzxhzc.github.io
 baseurl: /teaching_materials
 
+# Search reads search.json, which is built from the READMEs too.
+
 # Each README's first heading becomes its page title.
 titles_from_headings:
   enabled: true

@@ -1,0 +1,11 @@
+---
+layout: null
+---
+{%- comment -%} The search index: every README, and the About page, as HTML. assets/search.js splits it into topics. {%- endcomment -%}
+[
+{%- assign first = true -%}
+{%- for p in site.pages -%}{%- if p.name == "README.md" or p.url == "/about/" -%}
+{%- unless first -%},{%- endunless -%}{%- assign first = false %}
+{"title":{{ p.title | jsonify }},"url":{{ p.url | jsonify }},"html":{{ p.content | markdownify | jsonify }}}
+{%- endif -%}{%- endfor %}
+]

@@ -24,6 +24,56 @@
     box.appendChild(table);
   });
 
+  // Navigation panel: arrows that open and close each subject and unit.
+  var panel = document.getElementById('panel'), menu = document.querySelector('.menu'), top = document.querySelector('.top');
+  panel.querySelectorAll('.row').forEach(function (row) {
+    var item = row.parentNode, button = document.createElement('button'), link = row.querySelector('a');
+    button.type = 'button';
+    button.className = 'toggle';
+    button.setAttribute('aria-label', 'Show pages in ' + link.textContent.replace(/\s+/g, ' ').trim());
+    button.setAttribute('aria-expanded', item.classList.contains('open'));
+    button.addEventListener('click', function () {
+      button.setAttribute('aria-expanded', item.classList.toggle('open'));
+    });
+    row.appendChild(button);
+  });
+  function setMenu(on) {
+    document.body.style.setProperty('--head', top.offsetHeight + 'px');
+    document.body.classList.toggle('menu-open', on);
+    menu.setAttribute('aria-expanded', on);
+    menu.textContent = on ? 'Close' : 'Menu';
+  }
+  menu.addEventListener('click', function () {
+    window.scrollTo(0, window.scrollY);
+    setMenu(!document.body.classList.contains('menu-open'));
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && document.body.classList.contains('menu-open')) { setMenu(false); menu.focus(); }
+  });
+  document.getElementById('search').addEventListener('focus', function () { setMenu(false); });
+  window.matchMedia('(min-width: 60.01rem)').addEventListener('change', function () { setMenu(false); });
+
+  // On this page: a list of headings for longer pages.
+  var grid = document.querySelector('.with-panel'), text = document.querySelector('.prose:not(.js-sections)');
+  var heads = grid && text ? Array.prototype.filter.call(text.querySelectorAll('h2, h3'), function (h) { return h.id; }) : [];
+  if (heads.length > 2) {
+    var toc = document.createElement('nav'), ul = document.createElement('ul');
+    toc.className = 'toc';
+    toc.setAttribute('aria-labelledby', 'toc-title');
+    toc.innerHTML = '<h2 id="toc-title">On this page</h2>';
+    heads.forEach(function (h) {
+      var li = document.createElement('li'), a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.textContent = h.textContent;
+      if (h.nodeName === 'H3') li.className = 'sub';
+      li.appendChild(a);
+      ul.appendChild(li);
+    });
+    toc.appendChild(ul);
+    grid.appendChild(toc);
+    grid.classList.add('has-toc');
+  }
+
   // Subject overviews: turn the README's sections into tabs.
   var root = document.querySelector('.js-sections');
   if (!root) return;
