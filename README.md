@@ -36,7 +36,33 @@ I have a background in digital technologies, and I wanted to put it to good use 
 
 Sharing matters to me too. Good materials are more useful when they don't stay on one person's computer, so everything here is open for the teaching community to look through and download.
 
+## About Contributor
+
+Hi, I'm Jacky Huang, a pre-service teacher in the first year of my Master of Teaching in Secondary Education at the University of Melbourne. My teaching method is Mathematics.
+
+## Connect and share
+
 Have a question, an idea or feedback on the materials? Feel free to [send me a message](https://huangzuxi.github.io/teaching_materials/contact/). If you find something useful here, please share it with other teachers too.
+
+## Curriculum versions
+
+Each subject states the version of the curriculum its materials are based on:
+
+- [Accounting](Victorian-Certificate-of-Education/Accounting/README.md#curriculum-version)
+- [Applied Computing](Victorian-Certificate-of-Education/Applied-Computing/README.md#curriculum-version)
+- [Digital Technologies](Victorian-Curriculum-F-10-Version-2.0/Digital-Technologies/README.md#curriculum-version)
+- [Economics and Business](Victorian-Curriculum-F-10-Version-2.0/Humanities/Economics-and-Business/README.md#curriculum-version)
+- [Mathematics](Victorian-Curriculum-F-10-Version-2.0/Mathematics/README.md#curriculum-version)
+- [Foundation Mathematics](Victorian-Certificate-of-Education/Foundation-Mathematics/README.md#curriculum-version)
+- [General Mathematics](Victorian-Certificate-of-Education/General-Mathematics/README.md#curriculum-version)
+- [Mathematical Methods](Victorian-Certificate-of-Education/Mathematical-Methods/README.md#curriculum-version)
+- [Specialist Mathematics](Victorian-Certificate-of-Education/Specialist-Mathematics/README.md#curriculum-version)
+
+If the Victorian Curriculum and Assessment Authority (VCAA) has released a newer version since, check the materials against it.
+
+## Download or report a problem
+
+You can [download all the materials](https://github.com/huangzuxi/teaching_materials/releases) as a ZIP file, with separate ones for Windows and for everything else, or [report a problem](https://github.com/huangzuxi/teaching_materials/issues) on GitHub.
 
 ## Licence
 
@@ -52,9 +78,15 @@ You can copy this credit line:
 
 If you changed something, add "Adapted from" at the start.
 
-This licence covers only our own work. It does not cover Victorian Curriculum and Assessment Authority (VCAA) content, which keeps its own terms:
+This licence covers only our own work, not the VCAA content described below. The full text of our licence is in [LICENSE.txt](LICENSE.txt). The Figtree font has its own [licence](assets/fonts/Figtree-LICENSE.txt).
+
+## Sources and copyright
+
+This is not a Victorian Curriculum and Assessment Authority (VCAA) project. The topic lists and maps are teaching summaries.
 
 - **Victorian Curriculum F–10 Version 2.0**, including the Word documents and content descriptions, is © VCAA, licensed [CC BY-NC 3.0 AU](https://creativecommons.org/licenses/by-nc/3.0/au/).
 - **VCE study designs**, including the key knowledge and key skills wording quoted here, are © VCAA. Ask VCAA for [permission](https://www.vcaa.vic.edu.au/footer/copyright) before you reuse that wording publicly.
 
-The Figtree font has its own [licence](assets/fonts/Figtree-LICENSE.txt). The full text of our licence is in [LICENSE.txt](LICENSE.txt).
+## Acknowledgement of Country
+
+We acknowledge the Traditional Owners of the lands across Victoria where we teach and learn. We pay our respects to their Elders past and present, and to all Aboriginal and Torres Strait Islander peoples.
