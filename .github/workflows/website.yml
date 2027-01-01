@@ -34,6 +34,11 @@ jobs:
           source: ./
           destination: ./_site
           verbose: false
+      - name: Add map downloads
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq pngquant
+          sudo chown -R "$USER" _site
+          python3 .github/scripts/map_downloads.py _site /teaching_materials
       - name: Check pages, links and images
         run: python3 .github/scripts/check_site.py _site /teaching_materials
       - name: Check the changelog can be read for the next release
