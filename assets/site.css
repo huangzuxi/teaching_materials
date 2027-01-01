@@ -6,7 +6,10 @@
 .s-computing{--c:#47389c;--mid:#6a5cb8;--soft:#eeebf9}
 .s-accounting{--c:#0f4c5c;--mid:#356b78;--soft:#e4f0f3}
 .s-mathematics{--c:#1e5b3a;--mid:#3f7a58;--soft:#e6f3ea}
-.s-vcemaths,.s-foundation,.s-general,.s-methods,.s-specialist{--c:#8a3b12;--mid:#a45a33;--soft:#fbeee6}
+.s-foundation{--c:#645a0c;--mid:#7d7226;--soft:#f5f2dd}
+.s-general{--c:#8a3b12;--mid:#a45a33;--soft:#fbeee6}
+.s-methods{--c:#3d4b5c;--mid:#627083;--soft:#ebeff4}
+.s-specialist{--c:#86246f;--mid:#9f4a8b;--soft:#fae9f6}
 *{box-sizing:border-box}
 html{scroll-padding-top:6rem;-webkit-text-size-adjust:100%}
 body{margin:0;font:400 1.0625rem/1.6 Figtree,system-ui,sans-serif;color:var(--ink);background:#fff}
@@ -36,8 +39,6 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 .drop li a:hover,.drop li a[aria-current]{background:var(--soft)}
 .drop li a[aria-current]{box-shadow:inset 4px 0 var(--c)}
 .drop img{width:4.2rem;height:auto}
-.drop li ul{list-style:none;margin:0 0 .3rem;padding:0 0 0 5.1rem}
-.drop li li a{padding:.32rem .7rem;font-weight:500}
 .menu{display:none;font:600 1rem Figtree,system-ui,sans-serif;color:#fff;background:var(--navy);border:0;border-radius:.45rem;padding:.6rem 1rem;align-self:center;cursor:pointer}
 
 .search{display:none;position:relative;align-self:center;flex:0 1 17rem;min-width:13rem}
@@ -130,8 +131,6 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 .row{display:flex;align-items:flex-start;gap:.15rem}
 .subject>.row small{white-space:nowrap}
 .subject>.row a{font-weight:700;font-size:1.1rem;color:var(--c)}
-.part>.row a{font-size:1.02rem}
-.part{border-top:1px solid var(--line);padding-block:.3rem}
 .section>.row strong{display:block;font-weight:700}
 .section>.row span{display:block;font-size:.94rem}
 .section{border-top:1px solid var(--line);padding-block:.3rem}
@@ -145,8 +144,7 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 .js .section:not(.open)>ul{display:none}
 @media (min-width:60.01rem){
   .wrap>.panel-nav{position:sticky;top:5.5rem;align-self:start;max-height:calc(100vh - 7rem);overflow-y:auto;scrollbar-width:thin}
-  body>.panel-nav,.wrap:not(.with-panel)>.panel-nav,.subject:not(.open,.near),.near:not(.open)>ul,.subject>.row>.toggle{display:none}
-  .part>ul{margin-left:.7rem}
+  body>.panel-nav,.wrap:not(.with-panel)>.panel-nav,.subject:not(.open),.subject>.row>.toggle{display:none}
 }
 
 /* On this page */
@@ -232,17 +230,37 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 .t-computing .s-computing li:nth-child(2) .step{margin-right:.35rem;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,var(--tip) 50%)}
 .t-computing .s-computing li:is(:nth-child(3),:nth-child(5)) .step{padding-left:1.1rem;clip-path:polygon(0 0,calc(100% - var(--tip)) 0,100% 50%,calc(100% - var(--tip)) 100%,0 100%)}
 .s-accounting li:last-child .step,.t-computing .s-computing li:is(:nth-child(4),:nth-child(6)) .step{margin-right:0}
-/* VCE Mathematics has a row for each study. Units 3 and 4 share a step in three of them. */
-.t-vcemaths .s-mathematics li:last-child .step{margin-right:.35rem;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,var(--tip) 50%)}
-.t-vcemaths .s-vcemaths ol{grid-template-columns:repeat(4,1fr);grid-auto-flow:row}
-.t-vcemaths .s-vcemaths .step{min-height:4.9rem}
-.t-vcemaths .s-vcemaths .wide{grid-column:span 2}
-.t-vcemaths .s-vcemaths li .step{background:var(--mid)}
-.t-vcemaths .s-vcemaths .dark .step{background:var(--c)}
-.t-vcemaths .s-vcemaths .first .step{padding-left:1.1rem;clip-path:polygon(0 0,calc(100% - var(--tip)) 0,100% 50%,calc(100% - var(--tip)) 100%,0 100%)}
-.t-vcemaths .s-vcemaths .last .step{margin-right:0}
+/* Mathematics leads to four VCE subjects, each with its own row. Units 3 and 4 share a step in three of them. */
+@media (min-width:44.01rem){
+.t-mathematics{grid-template-rows:none}
+.t-mathematics .s-mathematics{grid-row:1/span 4;grid-template-rows:auto 1fr}
+.t-mathematics .leg:not(.s-mathematics){grid-column:2;grid-row:auto;display:block}
+.t-mathematics .leg:nth-child(n+3){margin-top:1.1rem}
+.t-mathematics .leg:not(.s-mathematics) ol{grid-template-columns:repeat(4,1fr)}
+.t-mathematics .leg:not(.s-mathematics) .step{min-height:4.4rem}
+.t-mathematics .wide{grid-column:span 2}
+.t-mathematics .leg:not(.s-mathematics) li:first-child .step{padding-left:1.1rem;clip-path:polygon(0 0,calc(100% - var(--tip)) 0,100% 50%,calc(100% - var(--tip)) 100%,0 100%)}
+.t-mathematics .leg:not(.s-mathematics) li:last-child .step{margin-right:0}
+/* Years 7 to 10 is set for each level, so its five steps run down the page beside the VCE subjects */
+.t-mathematics .s-mathematics ol{grid-auto-flow:row;grid-auto-rows:1fr;grid-auto-columns:auto;gap:0}
+.t-mathematics .s-mathematics .step{--tip:1.1rem;min-height:4.4rem;margin:0 .35rem calc(var(--tip)*-1 + .35rem) 0;padding:calc(var(--tip) + .5rem) 1.1rem calc(var(--tip) + .2rem);align-items:center;text-align:center;clip-path:polygon(0 0,50% var(--tip),100% 0,100% calc(100% - var(--tip)),50% 100%,0 calc(100% - var(--tip)))}
+.t-mathematics .s-mathematics .step span{padding:0}
+.t-mathematics .s-mathematics li:last-child .step{margin-bottom:0}
+}
 .home-map{max-width:73rem;padding-block:4.5rem 4rem}
 .home-map h2{color:var(--navy)}
+.map-menu{position:relative;margin:1.25rem 0}
+.map-menu summary{display:inline-flex;align-items:center;gap:.8rem;font-weight:650;color:#fff;background:var(--navy);border-radius:.45rem;padding:.75rem 1.3rem;cursor:pointer;list-style:none}
+.map-menu summary::-webkit-details-marker{display:none}
+.map-menu summary:hover{background:var(--mid)}
+.map-menu summary::after{content:"";width:.5rem;height:.5rem;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-.15rem) rotate(45deg)}
+.map-menu[open] summary::after{transform:translateY(.1rem) rotate(225deg)}
+.prose .map-menu ul{position:absolute;z-index:3;top:calc(100% + .4rem);left:0;width:min(52rem,100%);margin:0;padding:.4rem 1.2rem;list-style:none;background:#fff;border:1px solid #8496a6;border-radius:.6rem;box-shadow:0 12px 32px rgb(20 33 58/.22)}
+.prose .map-menu li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.1rem 1.5rem;max-width:none;margin:0;padding:.6rem 0}
+.map-menu li+li{border-top:1px solid var(--line)}
+.map-menu li>span:first-child{font-weight:600}
+.map-menu .downloads{margin:0}
+.map-menu .downloads a{padding:.2rem 0}
 
 .foot{background:var(--navy);color:#dbe4ee;font-size:.98rem;padding-block:2.5rem 3rem}
 .foot .wrap{max-width:none}
@@ -302,4 +320,4 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
   .band-row img{display:none}
   .map img{width:56rem;max-width:none}
 }
-@media print{.top,.panel-nav,.toc,.tabs,.foot,.pager,.crumbs,.map>a,.downloads{display:none!important}.page{display:block!important}.band{background:none;color:#000;padding:0}[hidden]{display:block!important}}
+@media print{.top,.panel-nav,.toc,.tabs,.foot,.pager,.crumbs,.map>a,.downloads,.map-menu{display:none!important}.page{display:block!important}.band{background:none;color:#000;padding:0}[hidden]{display:block!important}}

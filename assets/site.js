@@ -130,7 +130,7 @@
   // Navigation panel: arrows that open and close each subject and unit.
   var panel = document.getElementById('panel'), menu = document.querySelector('.menu'), top = document.querySelector('.top');
   panel.querySelectorAll('.row').forEach(function (row) {
-    if (!row.nextElementSibling) return;
+    if (!row.nextElementSibling) return; // Mathematics levels have no pages below them.
     var item = row.parentNode, button = document.createElement('button'), link = row.querySelector('a');
     button.type = 'button';
     button.className = 'toggle';
@@ -157,8 +157,8 @@
   document.getElementById('search').addEventListener('focus', function () { setMenu(false); });
   window.matchMedia('(min-width: 60.01rem)').addEventListener('change', function () { setMenu(false); });
 
-  // Menu bar: one dropdown open at a time. Escape or a click elsewhere closes it.
-  var drops = document.querySelectorAll('.drop');
+  // Menu bar and map downloads: one dropdown open at a time. Escape or a click elsewhere closes it.
+  var drops = document.querySelectorAll('.drop, .map-menu');
   function closeDrops(except) { drops.forEach(function (d) { if (d !== except) d.open = false; }); }
   drops.forEach(function (d) {
     d.addEventListener('toggle', function () { if (d.open) closeDrops(d); });
@@ -167,7 +167,7 @@
       if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); }
     });
   });
-  document.addEventListener('pointerdown', function (e) { closeDrops(e.target.closest('.drop')); });
+  document.addEventListener('pointerdown', function (e) { closeDrops(e.target.closest('.drop, .map-menu')); });
 
   // On this page: a list of headings for longer pages.
   var grid = document.querySelector('.with-panel'), text = document.querySelector('.prose:not(.js-sections)');
@@ -193,9 +193,9 @@
   // Subject overviews: turn the README's sections into tabs.
   var root = document.querySelector('.js-sections');
   if (!root) return;
-  var vce = root.dataset.levels === 'VCE', studies = root.dataset.levels === 'Studies';
+  var vce = root.dataset.levels === 'VCE';
   var groups = [
-    { label: studies ? 'Studies' : vce ? 'Units' : 'Year levels', ids: ['folders'] },
+    { label: vce ? 'Units' : 'Year levels', ids: ['folders'] },
     { label: 'Curriculum structure', ids: ['curriculum-structure'] },
     { label: 'Progression', ids: ['progression'] },
     { label: document.getElementById('concept-maps') ? 'Concept maps' : 'Concept map', ids: ['concept-map', 'concept-maps'] },
@@ -247,7 +247,7 @@
 
   var folders = document.getElementById('folders');
   if (folders) {
-    folders.textContent = studies ? 'Studies and units' : vce ? 'Units and areas of study' : 'Year levels';
+    folders.textContent = vce ? 'Units and areas of study' : 'Year levels';
     folders.parentNode.querySelectorAll('.panel > ul').forEach(function (ul) { ul.classList.add('contents'); });
   }
 

@@ -10,8 +10,6 @@
     {%- endfor -%}
   {%- endif -%}
 {%- endfor -%}
-{%- assign family = subject.parent | default: subject.key -%}
-{%- assign hub = site.data.navigation | where: "key", family | first -%}
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
@@ -46,12 +44,8 @@
       <details class="drop{% if subject.curriculum == c.name %} current{% endif %}">
         <summary><span>{% for l in c.lines %}<span>{{ l }}</span> {% endfor %}<small>{{ c.years }}</small></span></summary>
         <ul>
-          {%- for s in site.data.navigation %}{% if s.curriculum == c.name and s.parent == nil %}
-          <li class="s-{{ s.key }}"><a href="{{ s.path | relative_url }}"{% if s.key == family %} aria-current="{% if page.url == s.path %}page{% else %}true{% endif %}"{% endif %}><img src="{{ s.image | relative_url }}" alt="" width="360" height="220">{{ s.name }}</a>
-            {%- assign parts = site.data.navigation | where: "parent", s.key -%}
-            {%- if parts.size > 0 %}
-            <ul>{% for p in parts %}<li><a href="{{ p.path | relative_url }}"{% if p == subject %} aria-current="{% if section %}true{% else %}page{% endif %}"{% endif %}>{{ p.name }}</a></li>{% endfor %}</ul>
-            {%- endif %}</li>
+          {%- for s in site.data.navigation %}{% if s.curriculum == c.name %}
+          <li class="s-{{ s.key }}"><a href="{{ s.path | relative_url }}"{% if s == subject %} aria-current="{% if section %}true{% else %}page{% endif %}"{% endif %}><img src="{{ s.image | relative_url }}" alt="" width="360" height="220">{{ s.name }}</a></li>
           {%- endif %}{% endfor %}
         </ul>
       </details>
@@ -80,13 +74,12 @@
     {%- if s.curriculum != group %}{% assign group = s.curriculum %}
     <li class="group">{{ group }}</li>
     {%- endif %}
-    <li class="subject s-{{ s.key }}{% if s == subject %} open{% endif %}{% if s.parent %} part{% endif %}{% if subject %}{% if s.key == family or s.parent == family %} near{% endif %}{% endif %}">
-      <div class="row"><a href="{{ s.path | relative_url }}"{% if s == subject and section == nil %} aria-current="page"{% endif %}>{{ s.name }}{% unless s.parent %} <small>{{ s.stage }}</small>{% endunless %}</a></div>
-      {%- if s.sections.size > 0 %}
+    <li class="subject s-{{ s.key }}{% if s == subject %} open{% endif %}">
+      <div class="row"><a href="{{ s.path | relative_url }}"{% if s == subject and section == nil %} aria-current="page"{% endif %}>{{ s.name }} <small>{{ s.stage }}</small></a></div>
       <ul>
         {%- for u in s.sections %}
         <li class="section{% if u == section %} open{% endif %}">
-          <div class="row"><a href="{{ u.path | relative_url }}"{% if u == section and leaf == nil %} aria-current="page"{% endif %}><strong>{{ u.name | remove: " Data Analytics" | remove: " Software Development" }}</strong>{% if u.title != "" and u.title != s.name %} <span>{{ u.title }}</span>{% endif %}</a></div>
+          <div class="row"><a href="{{ u.path | relative_url }}"{% if u == section and leaf == nil %} aria-current="page"{% endif %}><strong>{{ u.name | remove: " Data Analytics" | remove: " Software Development" }}</strong>{% if u.note %} <span>{{ u.note }}</span>{% elsif u.title != "" and u.title != s.name %} <span>{{ u.title }}</span>{% endif %}</a></div>
           {%- if u.pages %}
           <ul>
             {%- for p in u.pages %}
@@ -97,7 +90,6 @@
         </li>
         {%- endfor %}
       </ul>
-      {%- endif %}
     </li>
     {%- endfor %}
     <li class="site"><a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a></li>
@@ -116,7 +108,6 @@
     <nav class="crumbs" aria-label="Breadcrumb">
       <ol>
         <li><a href="{{ '/' | relative_url }}">Home</a></li>
-        {%- if subject.parent %}<li><a href="{{ hub.path | relative_url }}">{{ hub.name }}</a></li>{% endif %}
         {%- if section %}<li><a href="{{ subject.path | relative_url }}">{{ subject.name }}</a></li>{% endif %}
         {%- if leaf %}<li><a href="{{ section.path | relative_url }}">{{ section.name }}</a></li>{% endif %}
       </ol>
@@ -139,11 +130,9 @@
   {%- if first contains '>Back to ' or first contains '<p>The topics are in ' or first contains '<p>The content descriptions are in ' -%}
     {%- assign body = body | remove_first: first -%}
   {%- endif -%}
-  <div class="prose{% if section == nil and subject %} js-sections{% endif %}{% if page.centred %} centred{% endif %}"{% if subject %} data-levels="{% if subject.sections.size == 0 %}Studies{% else %}{{ subject.stage }}{% endif %}"{% endif %}>
+  <div class="prose{% if section == nil and subject %} js-sections{% endif %}{% if page.centred %} centred{% endif %}"{% if subject %} data-levels="{{ subject.stage }}"{% endif %}>
 {{ body }}
 
-  {%- comment -%} Mathematics has separate content for each year, so its year pages already hold their own. {%- endcomment -%}
-  {%- unless body contains 'id="content-descriptions"' -%}
   {%- if leaf -%}
     {%- comment -%}
       Show this page's topics here too, taken from the unit or level README so they are only
@@ -170,18 +159,12 @@
       {%- endfor -%}
     {%- endif -%}
   {%- endif -%}
-  {%- endunless -%}
   </div>
 
   {%- if subject -%}
     {%- comment -%} Previous and next, in the same order as the panel. {%- endcomment -%}
     {%- capture order -%}
-      {%- if subject.parent -%}{{ hub.path }}|{{ hub.name }} overview;;{%- endif -%}
       {{ subject.path }}|{{ subject.name }} overview
-      {%- if subject.sections.size == 0 -%}
-        {%- assign first_part = site.data.navigation | where: "parent", subject.key | first -%}
-        ;;{{ first_part.path }}|{{ first_part.name }} overview
-      {%- endif -%}
       {%- for u in subject.sections -%}
         ;;{{ u.path }}|{{ u.name }}{% if u.title != "" and u.title != subject.name %}: {{ u.title }}{% endif %}
         {%- for p in u.pages -%};;{{ p.path }}|{% if p.title == "" %}{{ p.name }}{% else %}{{ u.name }}, {{ p.name }}: {{ p.title }}{% endif %}{%- endfor -%}
@@ -213,14 +196,14 @@
     </section>
     <section>
       <h2>Subjects</h2>
-      <ul>{% for s in site.data.navigation %}{% unless s.parent %}<li><a href="{{ s.path | relative_url }}">{{ s.name }}{% if s.name == "Mathematics" %}, {{ s.stage }}{% endif %}</a></li>{% endunless %}{% endfor %}</ul>
+      <ul>{% for s in site.data.navigation %}<li><a href="{{ s.path | relative_url }}">{{ s.name }}</a></li>{% endfor %}</ul>
     </section>
     <section>
       <h2>Official curriculum</h2>
       <p><a href="https://www.vcaa.vic.edu.au/">Victorian Curriculum and Assessment Authority</a></p>
       {%- for c in site.data.curricula %}
       <h3>{{ c.name }}</h3>
-      <ul>{% for s in site.data.navigation %}{% if s.curriculum == c.name and s.parent == nil %}<li><a href="{{ s.vcaa }}">{{ s.name }}</a></li>{% endif %}{% endfor %}</ul>
+      <ul>{% for s in site.data.navigation %}{% if s.curriculum == c.name %}<li><a href="{{ s.vcaa }}">{{ s.name }}</a></li>{% endif %}{% endfor %}</ul>
       {%- endfor %}
     </section>
     <section>
