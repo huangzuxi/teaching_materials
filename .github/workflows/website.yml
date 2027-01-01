@@ -1,0 +1,64 @@
+# Builds the website, checks it, and publishes it to
+# https://hzxhzc.github.io/teaching_materials/
+#
+# - Pull request into main: build and check only. Nothing is published.
+# - Merge into main: build, check, then publish. If a check fails, the
+#   website stays as it was.
+#
+# Based on GitHub's "GitHub Pages Jekyll" starter workflow. It needs
+# Settings > Pages > Source to be "GitHub Actions".
+name: Website
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  # Adds a "Run workflow" button on the Actions tab, to publish again by hand.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Build and check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v7
+      - name: Build with Jekyll
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+          verbose: false
+      - name: Check pages, links and images
+        run: python3 .github/scripts/check_site.py _site /teaching_materials
+      - name: Check the changelog can be read for the next release
+        run: python3 .github/scripts/release_notes.py CHANGELOG.md
+      - name: Save the built website
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./_site
+
+  publish:
+    name: Publish
+    needs: check
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    # One publish at a time, and never stop one part way through.
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
