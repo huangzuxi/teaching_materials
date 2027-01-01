@@ -2,6 +2,11 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/huangzuxi/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else. A letter after the number, such as `0.3.0a`, makes it a pre-release.
 
+## 0.4.1: Licence on every page
+
+- **Licence:** the bottom of every page now says the materials are free to use, share and adapt with credit, but not for commercial use (CC BY-NC 4.0). It links to the full details on the About page. The licence itself has not changed.
+- **Credit:** Nick Huang and Jacky Huang are now both credited, at the bottom of every page and in the credit line to copy on the About page and in the main README.
+
 ## 0.4.0: Light, dark and high contrast
 
 - **Display menu:** a new button at the top of every page sets the website to light or dark. On Auto, it matches your device.

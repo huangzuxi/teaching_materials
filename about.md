@@ -53,7 +53,7 @@ If the Victorian Curriculum and Assessment Authority (VCAA) has released a newer
 
 ## Use and share these materials
 
-You are welcome to use, share and adapt my materials for free, as long as it is not for commercial use. My work is © Nick Huang and licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). Please:
+You are welcome to use, share and adapt our materials for free, as long as it is not for commercial use. Our work is © Nick Huang and Jacky Huang and licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). Please:
 
 - **Give credit** and link to the licence.
 - **Say if you changed anything.**
@@ -61,11 +61,11 @@ You are welcome to use, share and adapt my materials for free, as long as it is 
 
 You can copy this credit line:
 
-> Teaching materials by Nick Huang, https://huangzuxi.github.io/teaching_materials/, licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
+> Teaching materials by Nick Huang and Jacky Huang, https://huangzuxi.github.io/teaching_materials/, licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
 
 If you changed something, add "Adapted from" at the start.
 
-This licence covers only my own work, not the VCAA content described below.
+This licence covers only our own work, not the VCAA content described below.
 
 ## Sources and copyright
 
