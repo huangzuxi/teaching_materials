@@ -1,6 +1,23 @@
 # Changelog
 
-The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with a ZIP of all the files.
+Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with a ZIP of all the files.
+
+## 0.1.2: Navigation, search and curriculum menus
+
+This release turns https://hzxhzc.github.io/teaching_materials/ into a complete website.
+
+### What is new
+
+- **Menu bar:** Victorian Curriculum 2.0 and VCE each open a list of their subjects. On phones, a Menu button lists everything.
+- **Navigation panel:** every subject page lists its units, areas of study and year levels.
+- **Search:** find topics, units and content description codes on any page.
+- **Finding your way:** breadcrumbs, a list of headings on longer pages, and previous and next links.
+- **New pages:** an About page and a "Page not found" page.
+- **Footer:** links to the official curriculum, grouped by curriculum, and an Acknowledgement of Country.
+- **Illustrations:** an original picture for each subject.
+- **Publishing:** the website and releases are now checked and published automatically.
+
+No lesson materials are included yet. The maps and topic lists are teaching summaries, not VCAA documents.
 
 ## 0.1.1: Redesigned website
 
