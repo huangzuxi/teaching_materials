@@ -2,6 +2,10 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/huangzuxi/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else. A letter after the number, such as `0.3.0a`, makes it a pre-release.
 
+## 0.4.2: README matches the website
+
+- **Main README:** now includes the About Contributor section for Jacky Huang, links to the curriculum version each subject is based on, links to download the materials or report a problem, and the Acknowledgement of Country, all as on the website.
+
 ## 0.4.1: Licence on every page
 
 - **Licence:** the bottom of every page now says the materials are free to use, share and adapt with credit, but not for commercial use (CC BY-NC 4.0). It links to the full details on the About page. The licence itself has not changed.
