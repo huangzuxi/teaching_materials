@@ -2,6 +2,12 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else. A letter after the number, such as `0.3.0a`, makes it a pre-release.
 
+## 0.3.2: A clearer mathematics progression
+
+- **Progression map:** mathematics now runs from Level 7 to Level 10A once, then leads to the four VCE subjects. Each VCE topic starts with the Years 7 to 10 work it builds on, level by level, followed by its units.
+- **Downloads:** the four mathematics maps on the home page match the new layout.
+- **Home page:** the button for downloading a map is now below the map.
+
 ## 0.3.1: Mathematics across the home page
 
 This includes everything from the 0.3.0 pre-releases below, which added mathematics for Years 7 to 12.
