@@ -2,6 +2,12 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with a ZIP of all the files.
 
+## 0.1.6: Contact form without Google Forms
+
+- **Contact form:** messages now go straight from the website, and the page confirms them in its own design with a reference number and a "Send another message" button. If a message can't be sent, the page says so and keeps what was typed.
+
+No lesson materials are included yet.
+
 ## 0.1.5: Contact page
 
 - **Contact page:** a contact form in the website's own design, with a box to tick if you have a file to send, and a section for reporting problems on GitHub.

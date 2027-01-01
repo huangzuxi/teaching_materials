@@ -1,38 +1,73 @@
 (function () {
   'use strict';
 
-  // Contact form: show Google's reply on this page, and keep what was typed in case it needs another go.
+  // Contact form: send to the script, and only say "Message sent" when it confirms that.
   document.querySelectorAll('form.contact').forEach(function (form) {
-    var reply = document.querySelector('.contact-reply'), holder = reply.querySelector('.reply-frame');
-    var subject = form.querySelector('#c-subject'), tick = form.querySelector('.tick'), marked = document.createElement('input');
-    // A ticked box adds a note to the subject. The email script looks for it, asks for the file, and removes it.
-    marked.type = 'hidden';
-    marked.name = subject.name;
-    subject.removeAttribute('name');
-    form.appendChild(marked);
-    tick.hidden = false;
-    function showNote() {
-      document.querySelectorAll('.file-note').forEach(function (note) { note.hidden = !tick.querySelector('input').checked; });
-    }
-    tick.addEventListener('change', showNote);
+    var sent = document.querySelector('.contact-sent'), problem = form.querySelector('.problem'), button = form.querySelector('.send button');
+    var box = form.elements, label = button.textContent, newId = function () { return Date.now() + '-' + Math.random(); }, id = newId();
+    var problems = {
+      check: 'Your message wasn’t sent. Please check each box and your email address, then try again.',
+      wait: 'Your message wasn’t sent, because this email address has sent several in the last hour. Please try again later.',
+      full: 'Your message wasn’t sent, because the form has reached its limit for now. Please try again tomorrow.',
+      unknown: 'I couldn’t confirm that your message was sent. Please check your connection and try again.'
+    };
+    function showNote() { form.querySelector('.file-note').hidden = !box.hasFile.checked; }
+    box.hasFile.addEventListener('change', showNote);
     showNote(); // The browser may keep the box ticked when the page is reloaded.
-    form.action += '?embedded=true';
-    form.target = 'contact-reply';
-    form.addEventListener('submit', function () {
-      marked.value = (tick.querySelector('input').checked ? '[Respond to obtain attachment] ' : '') + subject.value;
-      var frame = document.createElement('iframe');
-      frame.name = 'contact-reply';
-      frame.title = 'Reply from Google Forms';
-      holder.replaceChildren(frame);
+    button.disabled = false;
+
+    function busy(on) {
+      form.setAttribute('aria-busy', on);
+      button.setAttribute('aria-disabled', on);
+      button.textContent = on ? 'Sending…' : label;
+    }
+    function showProblem(reason) {
+      var text = document.createElement('p'), other = document.createElement('p'), link = document.createElement('a');
+      text.textContent = problems[reason] || problems.unknown;
+      link.href = '#report-on-github';
+      link.textContent = 'report it on GitHub';
+      other.append('What you typed is still here. If it keeps happening, you can ', link, ' instead. Reports there are public.');
+      problem.replaceChildren(text, other);
+      problem.scrollIntoView({ block: 'nearest' });
+    }
+    function showSent(answer, data) {
+      sent.querySelector('.ref').textContent = answer.ref;
+      sent.querySelector('.to').textContent = data.email;
+      sent.querySelector('.replied').hidden = !answer.replied;
+      sent.querySelector('.not-replied').hidden = answer.replied;
+      sent.querySelector('.file-replied').hidden = !(data.hasFile && answer.replied);
+      sent.querySelector('.file-not-replied').hidden = !(data.hasFile && !answer.replied);
       form.hidden = true;
-      reply.hidden = false;
-      reply.focus();
+      sent.hidden = false;
+      sent.focus();
+    }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (form.getAttribute('aria-busy') === 'true') return;
+      // The id lets the script spot the same message sent twice, such as after a lost connection.
+      var data = { id: id, name: box.name.value, email: box.email.value, subject: box.subject.value, message: box.message.value, hasFile: box.hasFile.checked, extra: box.extra.value };
+      var stop = new AbortController(), timer = setTimeout(function () { stop.abort(); }, 45000);
+      problem.replaceChildren();
+      busy(true);
+      // Sent as plain text, because Google's scripts can't answer the extra check browsers make for JSON.
+      fetch(form.getAttribute('action'), { method: 'POST', body: JSON.stringify(data), credentials: 'omit', signal: stop.signal })
+        .then(function (r) { return r.json(); })
+        .then(function (answer) {
+          if (answer.ok === true && answer.ref) showSent(answer, data);
+          else showProblem(answer.reason);
+        })
+        .catch(function () { showProblem('unknown'); })
+        .then(function () { clearTimeout(timer); busy(false); });
     });
-    reply.querySelector('button').addEventListener('click', function () {
-      holder.replaceChildren();
-      reply.hidden = true;
+    sent.querySelector('button').addEventListener('click', function () {
+      id = newId();
+      box.subject.value = box.message.value = '';
+      box.hasFile.checked = false;
+      showNote();
+      sent.hidden = true;
       form.hidden = false;
-      form.querySelector('textarea').focus();
+      box.subject.focus();
     });
   });
 
