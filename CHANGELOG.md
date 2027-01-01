@@ -5,6 +5,7 @@ Every merge into `main` needs a new version here. The newest version goes at the
 ## 0.4.2: README matches the website
 
 - **Main README:** now includes the About Contributor section for Jacky Huang, links to the curriculum version each subject is based on, links to download the materials or report a problem, and the Acknowledgement of Country, all as on the website.
+- **Faster checks:** pull requests no longer run steps they don't need, such as building the preview a second time.
 
 ## 0.4.1: Licence on every page
 
