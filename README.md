@@ -1,8 +1,8 @@
 # Teaching materials
 
-**[Open the website](https://hzxhzc.github.io/teaching_materials/)**
-
 Teaching materials for Victorian secondary schools (Years 7 to 12), organised by curriculum and subject. Each subject folder has its own README with links to the curriculum, the curriculum version the materials are based on, a mind map and outline of the course structure, a progression map showing how learning builds, and a concept map. Materials are stored in a folder for each unit (Victorian Certificate of Education) or year level (F–10).
+
+You can also view this project as a website, with menus and search to help you find things: **[Open the website](https://hzxhzc.github.io/teaching_materials/)**
 
 ## What is included
 
