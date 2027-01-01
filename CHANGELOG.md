@@ -2,6 +2,12 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else.
 
+## 0.2.1: About me in the README
+
+- **Main README:** it now has the "About me" section from the website, with a link to send me a message.
+
+No lesson materials are included yet.
+
 ## 0.2.0: Map downloads and tidier code
 
 - **Maps:** each map on the website now has two downloads, "Original" and "Smaller file", with their sizes. The smaller file is the same width, with slightly simplified colours.
