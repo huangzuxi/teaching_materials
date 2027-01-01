@@ -1,13 +1,13 @@
 # Changelog
 
-Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically.
+Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else.
 
 ## 0.2.0: Map downloads and tidier code
 
 - **Maps:** each map on the website now has two downloads, "Original" and "Smaller file", with their sizes. The smaller file is the same width, with slightly simplified colours.
 - **Subject pages:** space is now kept for each map while it loads, so the page moves much less.
 - **Website code:** unused and repeated code is removed, including a default style sheet no page used. Pages look and work the same.
-- **Releases:** the download is now GitHub's own "Source code (zip)", so a second copy is no longer attached.
+- **Release downloads:** there are now four ZIPs to choose from: one set for Windows and one for everything else, each with the original maps or smaller ones. The Windows set has shorter folder names, because Windows can refuse very long ones.
 
 No lesson materials are included yet.
 
