@@ -2,6 +2,12 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/huangzuxi/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else. A letter after the number, such as `0.3.0a`, makes it a pre-release.
 
+## 0.4.0: Light, dark and high contrast
+
+- **Display menu:** a new button at the top of every page sets the website to light or dark. On Auto, it matches your device.
+- **High contrast:** a separate option, for either mode, with stronger text colours, outlines and underlined links. It starts on if your device asks for more contrast.
+- **Your choice is remembered** in the browser you are using. Printed pages always use the light colours.
+
 ## 0.3.5: Teaching methods
 
 - **About page:** the introductions now give each person's teaching methods: Accounting and Digital Technologies for Nick Huang, and Mathematics for Jacky Huang. Nick's are in the main README too.
