@@ -1,6 +1,28 @@
 (function () {
   'use strict';
 
+  // Contact form: show Google's reply on this page, and keep what was typed in case it needs another go.
+  document.querySelectorAll('form.contact').forEach(function (form) {
+    var reply = document.querySelector('.contact-reply'), holder = reply.querySelector('.reply-frame');
+    form.action += '?embedded=true';
+    form.target = 'contact-reply';
+    form.addEventListener('submit', function () {
+      var frame = document.createElement('iframe');
+      frame.name = 'contact-reply';
+      frame.title = 'Reply from Google Forms';
+      holder.replaceChildren(frame);
+      form.hidden = true;
+      reply.hidden = false;
+      reply.focus();
+    });
+    reply.querySelector('button').addEventListener('click', function () {
+      holder.replaceChildren();
+      reply.hidden = true;
+      form.hidden = false;
+      form.querySelector('textarea').focus();
+    });
+  });
+
   // Maps: let wide images scroll on phones and open at full size.
   document.querySelectorAll('.prose img').forEach(function (img) {
     var map = document.createElement('div'), view = document.createElement('div'), link = document.createElement('a');
