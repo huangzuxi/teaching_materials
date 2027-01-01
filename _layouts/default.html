@@ -1,0 +1,124 @@
+{%- assign subject = nil -%}{%- assign section = nil -%}{%- assign leaf = nil -%}
+{%- for s in site.data.navigation -%}
+  {%- if page.url contains s.path -%}
+    {%- assign subject = s -%}
+    {%- for u in s.sections -%}
+      {%- if page.url contains u.path -%}
+        {%- assign section = u -%}
+        {%- for p in u.pages -%}{%- if page.url == p.path -%}{%- assign leaf = p -%}{%- endif -%}{%- endfor -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+{%- endfor -%}
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- capture full_title -%}
+  {%- if page.home -%}{{ site.title }} for Years 7 to 12
+  {%- elsif leaf -%}{{ page.title }} | {{ subject.name }} {{ section.name }}
+  {%- else -%}{{ page.title }} | {{ site.title }}{%- endif -%}
+{%- endcapture %}
+<title>{{ full_title | strip }}</title>
+<meta name="description" content="{{ site.description }}">
+<meta property="og:title" content="{{ full_title | strip }}">
+<meta property="og:description" content="{{ site.description }}">
+<meta name="theme-color" content="#14213a">
+<link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preload" href="{{ '/assets/fonts/figtree-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body class="{% if subject %}s-{{ subject.key }}{% else %}s-none{% endif %}">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="{{ '/' | relative_url }}"{% if page.home %} aria-current="page"{% endif %}>{{ site.title }}</a>
+    <nav class="subjects" aria-label="Subjects">
+      {%- for s in site.data.navigation %}
+      <a class="s-{{ s.key }}" href="{{ s.path | relative_url }}"{% if s == subject %} aria-current="{% if section %}true{% else %}page{% endif %}"{% endif %}>{{ s.name }} <small>{{ s.stage }}</small></a>
+      {%- endfor %}
+    </nav>
+  </div>
+</header>
+
+{% if page.home %}
+<main id="main">{{ content }}</main>
+{% else %}
+<div class="band">
+  <div class="wrap">
+    {% if leaf %}<p class="where"><a href="{{ section.path | relative_url }}">{{ subject.name }} {{ section.name }}{% if section.title != "" %}: {{ section.title }}{% endif %}</a></p>{% endif %}
+    <h1>{{ page.title }}</h1>
+    {% if subject %}
+    <nav class="sections" aria-label="{{ subject.name }}">
+      <a href="{{ subject.path | relative_url }}"{% unless section %} aria-current="page"{% endunless %}>Overview</a>
+      {%- for u in subject.sections %}
+      <a href="{{ u.path | relative_url }}"{% if u == section %} aria-current="{% if leaf %}true{% else %}page{% endif %}"{% endif %}>{{ u.name | replace: " Data Analytics", " <small>Data Analytics</small>" | replace: " Software Development", " <small>Software Development</small>" }}</a>
+      {%- endfor %}
+    </nav>
+    {% endif %}
+  </div>
+</div>
+
+<main id="main" class="wrap page">
+  {% if section %}
+  <nav class="tabs" aria-label="{{ section.name }}">
+    <a href="{{ section.path | relative_url }}"{% unless leaf %} aria-current="page"{% endunless %}>{% if section.title == "" %}Content descriptions{% else %}All topics{% endif %}</a>
+    {%- for p in section.pages %}
+    <a href="{{ p.path | relative_url }}"{% if p == leaf %} aria-current="page"{% endif %}>{{ p.name }}</a>
+    {%- endfor %}
+  </nav>
+  {% endif %}
+
+  {%- comment -%}
+    READMEs start with a line such as "Back to Accounting" or "The topics are in Unit 2".
+    Those help on GitHub; here the tabs and the topics below replace them.
+  {%- endcomment -%}
+  {%- assign body = content | replace: '[!IMPORTANT]', '' | replace: '<img src', '<img loading="lazy" src' -%}
+  {%- assign first = body | split: '</p>' | first | append: '</p>' -%}
+  {%- if first contains '>Back to ' or first contains '<p>The topics are in ' or first contains '<p>The content descriptions are in ' -%}
+    {%- assign body = body | remove_first: first -%}
+  {%- endif -%}
+  <div class="prose{% if section == nil and subject %} js-sections{% endif %}"{% if subject %} data-levels="{{ subject.stage }}"{% endif %}>
+{{ body }}
+
+  {%- if leaf -%}
+    {%- comment -%}
+      Show this page's topics here too, taken from the unit or level README so they are only
+      written once. The README may not have been converted yet, hence markdownify.
+    {%- endcomment -%}
+    {%- for p in site.pages -%}{%- if p.url == section.path -%}
+      {%- assign source = p.content | markdownify | replace: '[!IMPORTANT]', '' -%}
+    {%- endif -%}{%- endfor -%}
+    {%- if section.title == "" -%}
+      {%- assign topics = source | split: '<h2 id="content-descriptions">' | last | split: '<h2' | first %}
+      <h2 id="content-descriptions">{{ topics }}
+    {%- else -%}
+      {%- assign notice = source | split: '<blockquote>' | slice: 1 | first | split: '</blockquote>' | first %}
+      <h2 id="topics">Topics</h2>
+      <blockquote>{{ notice }}</blockquote>
+      {%- assign wanted = leaf.name | append: ':' -%}
+      {%- assign chunks = source | split: '<h3' -%}
+      {%- for c in chunks offset: 1 -%}
+        {%- assign heading = c | split: '</h3>' | first -%}
+        {%- if heading contains wanted -%}
+          {%- assign h = heading | append: '</h3>' -%}
+          {{ c | remove_first: h | split: '<h2' | first }}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endif -%}
+  {%- endif -%}
+  </div>
+</main>
+{% endif %}
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Topic lists and maps are teaching summaries, not VCAA documents. Check the VCAA website for the current curriculum before planning or assessing.</p>
+    <p><a href="https://github.com/hzxhzc/teaching_materials/releases">Download the materials</a> <a href="https://github.com/hzxhzc/teaching_materials">View on GitHub</a></p>
+  </div>
+</footer>
+<script src="{{ '/assets/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+</body>
+</html>

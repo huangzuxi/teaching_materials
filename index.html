@@ -1,0 +1,35 @@
+---
+home: true
+title: Teaching materials
+---
+<section class="intro wrap">
+  <h1>Find your subject and year level</h1>
+  <p>Curriculum outlines, maps and teaching materials for Victorian secondary schools. Follow a subject from Year 7 to the end of the Victorian Certificate of Education (VCE), and choose any step to open it.</p>
+</section>
+
+<section class="wrap tracks" aria-label="Subjects from Year 7 to Year 12">
+{%- assign pairs = "digital,computing|economics,accounting" | split: "|" -%}
+{%- for pair in pairs -%}
+  {%- assign keys = pair | split: "," %}
+  <div class="track t-{{ keys[1] }}">
+  {%- for key in keys -%}
+    {%- assign s = site.data.navigation | where: "key", key | first %}
+    <div class="leg s-{{ s.key }}">
+      <h2><a href="{{ s.path | relative_url }}">{{ s.name }}</a> <small>{{ s.stage }}</small></h2>
+      <ol>
+      {%- for u in s.sections %}
+        <li><a class="step" href="{{ u.path | relative_url }}"><strong>{{ u.name | remove: " Data Analytics" | remove: " Software Development" }}</strong>
+          <span>{% if u.title == "" %}{{ u.pages[0].name }} and {{ u.pages[1].name }}{% else %}{{ u.title }}{% endif %}</span></a></li>
+      {%- endfor %}
+      </ol>
+    </div>
+  {%- endfor %}
+  </div>
+{%- endfor %}
+</section>
+
+<section class="wrap prose home-map">
+  <h2>What builds from year to year</h2>
+  <p>Read across each row to see how the Years 7 to 10 subjects build towards the VCE subjects. This map is a teaching summary, not an official VCAA pathway. VCE Units 1, 2 and 3 have no prerequisites, and Units 3 and 4 must be taken as a sequence.</p>
+  <p><img loading="lazy" src="{{ '/progression-map.png' | relative_url }}" width="3400" height="4322" alt="Progression map from Year 7 to Year 12. Digital Technologies builds towards two separate Applied Computing pathways, Data Analytics and Software Development. Economics and Business builds towards Accounting through business, managing finances, analysing information and making decisions."></p>
+</section>
