@@ -2,6 +2,12 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else.
 
+## 0.2.5: Tidier release checks
+
+- **Checks:** the release number check now has its own file, so it no longer shows as "skipped" after each merge into `main`. It still has to pass before anything can be merged.
+
+No lesson materials are included yet.
+
 ## 0.2.4: Clearer contact form wording
 
 - **Contact form:** the page no longer promises a confirmation email when there might not be one, and it explains more clearly when an address has already had one in the last hour.

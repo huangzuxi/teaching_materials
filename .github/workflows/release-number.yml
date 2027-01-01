@@ -1,0 +1,26 @@
+# Checks that a pull request into main adds a new release number at the top of
+# CHANGELOG.md.
+#
+# The branch rule on main requires this check by its job name, "New release
+# number". If you rename the job, update the rule to match, or nothing can merge.
+name: Release number
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  release-number:
+    name: New release number
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v7
+      - name: Compare the changelog with main
+        run: |
+          git fetch --depth=1 origin main
+          git show FETCH_HEAD:CHANGELOG.md > "$RUNNER_TEMP/main-changelog.md"
+          python3 .github/scripts/release_notes.py CHANGELOG.md --newer-than "$RUNNER_TEMP/main-changelog.md"
