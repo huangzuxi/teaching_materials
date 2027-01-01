@@ -2,7 +2,7 @@
 
 Teaching materials for Victorian secondary schools (Years 7 to 12), organised by curriculum and subject. Each subject folder has its own README with links to the curriculum, the curriculum version the materials are based on, a mind map and outline of the course structure, a progression map showing how learning builds, and a concept map. Materials are stored in a folder for each unit (Victorian Certificate of Education) or year level (F–10).
 
-You can also view this project as a website, with menus and search to help you find things: **[Open the website](https://hzxhzc.github.io/teaching_materials/)**
+You can also view this project as a website, with menus and search to help you find things: **[Open the website](https://huangzuxi.github.io/teaching_materials/)**
 
 ## What is included
 
@@ -36,7 +36,7 @@ I have a background in digital technologies, and I wanted to put it to good use 
 
 Sharing matters to me too. Good materials are more useful when they don't stay on one person's computer, so everything here is open for the teaching community to look through and download.
 
-Have a question, an idea or feedback on the materials? Feel free to [send me a message](https://hzxhzc.github.io/teaching_materials/contact/). If you find something useful here, please share it with other teachers too.
+Have a question, an idea or feedback on the materials? Feel free to [send me a message](https://huangzuxi.github.io/teaching_materials/contact/). If you find something useful here, please share it with other teachers too.
 
 ## Licence
 
@@ -48,7 +48,7 @@ You are welcome to use, share and adapt my materials for free, as long as it is 
 
 You can copy this credit line:
 
-> Teaching materials by Nick Huang, https://hzxhzc.github.io/teaching_materials/, licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
+> Teaching materials by Nick Huang, https://huangzuxi.github.io/teaching_materials/, licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
 
 If you changed something, add "Adapted from" at the start.
 

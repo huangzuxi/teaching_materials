@@ -61,7 +61,7 @@ You are welcome to use, share and adapt my materials for free, as long as it is 
 
 You can copy this credit line:
 
-> Teaching materials by Nick Huang, https://hzxhzc.github.io/teaching_materials/, licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
+> Teaching materials by Nick Huang, https://huangzuxi.github.io/teaching_materials/, licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
 
 If you changed something, add "Adapted from" at the start.
 
@@ -76,4 +76,4 @@ This is not a VCAA website. The topic lists and maps are teaching summaries.
 
 ## Download or report a problem
 
-You can [download all the materials](https://github.com/hzxhzc/teaching_materials/releases) as a ZIP file, with separate ones for Windows and for everything else, or [report a problem](https://github.com/hzxhzc/teaching_materials/issues) on GitHub.
+You can [download all the materials](https://github.com/huangzuxi/teaching_materials/releases) as a ZIP file, with separate ones for Windows and for everything else, or [report a problem](https://github.com/huangzuxi/teaching_materials/issues) on GitHub.
