@@ -2,6 +2,12 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with a ZIP of all the files.
 
+## 0.1.9: Full-width menu bar
+
+- **Menu bar:** it now uses the full width of the window, with a bigger site name and the search box at the far right. The full curriculum names fit on one line on more laptops.
+
+No lesson materials are included yet.
+
 ## 0.1.8: Links to the VCAA website
 
 - **Footer and About page:** mentions of the VCAA website now link to it, https://www.vcaa.vic.edu.au/.
