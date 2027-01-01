@@ -8,7 +8,7 @@ This site holds teaching materials for Victorian secondary schools, from Year 7 
 
 ## About me
 
-Hi, I'm Nick Huang, a pre-service teacher in the second year of my Master of Teaching in Secondary Education at Monash University.
+Hi, I'm Nick Huang, a pre-service teacher in the second year of my Master of Teaching in Secondary Education at Monash University. My teaching methods are Accounting and Digital Technologies.
 
 I have a background in digital technologies, and I wanted to put it to good use in my teaching. I made this site to bring teaching materials together in one place, organised by curriculum, subject and year level, so they're easy to find and use.
 
@@ -16,7 +16,7 @@ Sharing matters to me too. Good materials are more useful when they don't stay o
 
 ## About Contributor
 
-Hi, I'm Jacky Huang, a pre-service teacher in the first year of my Master of Teaching in Secondary Education at the University of Melbourne.
+Hi, I'm Jacky Huang, a pre-service teacher in the first year of my Master of Teaching in Secondary Education at the University of Melbourne. My teaching method is Mathematics.
 
 ## Connect and share
 
