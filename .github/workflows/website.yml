@@ -2,6 +2,7 @@
 # https://hzxhzc.github.io/teaching_materials/
 #
 # - Pull request into main: build and check only. Nothing is published.
+#   CHANGELOG.md must also have a new release number at the top.
 # - Merge into main: build, check, then publish. If a check fails, the
 #   website stays as it was.
 #
@@ -42,6 +43,19 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: ./_site
+
+  release-number:
+    name: New release number
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v7
+      - name: Compare the changelog with main
+        run: |
+          git fetch --depth=1 origin main
+          git show FETCH_HEAD:CHANGELOG.md > "$RUNNER_TEMP/main-changelog.md"
+          python3 .github/scripts/release_notes.py CHANGELOG.md --newer-than "$RUNNER_TEMP/main-changelog.md"
 
   publish:
     name: Publish

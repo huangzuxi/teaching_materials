@@ -53,6 +53,18 @@
   document.getElementById('search').addEventListener('focus', function () { setMenu(false); });
   window.matchMedia('(min-width: 60.01rem)').addEventListener('change', function () { setMenu(false); });
 
+  // Menu bar: one dropdown open at a time. Escape or a click elsewhere closes it.
+  var drops = document.querySelectorAll('.drop');
+  function closeDrops(except) { drops.forEach(function (d) { if (d !== except) d.open = false; }); }
+  drops.forEach(function (d) {
+    d.addEventListener('toggle', function () { if (d.open) closeDrops(d); });
+    d.addEventListener('focusout', function (e) { if (e.relatedTarget && !d.contains(e.relatedTarget)) d.open = false; });
+    d.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); }
+    });
+  });
+  document.addEventListener('pointerdown', function (e) { closeDrops(e.target.closest('.drop')); });
+
   // On this page: a list of headings for longer pages.
   var grid = document.querySelector('.with-panel'), text = document.querySelector('.prose:not(.js-sections)');
   var heads = grid && text ? Array.prototype.filter.call(text.querySelectorAll('h2, h3'), function (h) { return h.id; }) : [];

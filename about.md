@@ -15,7 +15,7 @@ Each subject has an outline of its structure, a progression map showing how lear
 ## Find your way around
 
 - **Search** for a topic, such as depreciation, or a content description code, such as VC2TDI8C02. Press <kbd>/</kbd> on a keyboard to start.
-- **Choose a subject** at the top of the page. On a phone, open the menu.
+- **Choose a subject** from the Victorian Curriculum 2.0 or VCE menu at the top of the page. On a phone, open the menu.
 - **Use the navigation panel** to move between units, areas of study and year levels.
 
 ## Curriculum versions
