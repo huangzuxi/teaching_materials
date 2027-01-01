@@ -5,7 +5,7 @@
   document.querySelectorAll('form.contact').forEach(function (form) {
     var reply = document.querySelector('.contact-reply'), holder = reply.querySelector('.reply-frame');
     var subject = form.querySelector('#c-subject'), tick = form.querySelector('.tick'), marked = document.createElement('input');
-    // A ticked box adds a note to the subject, so it shows in the email without changing the Google Form.
+    // A ticked box adds a note to the subject. The email script looks for it, asks for the file, and removes it.
     marked.type = 'hidden';
     marked.name = subject.name;
     subject.removeAttribute('name');
