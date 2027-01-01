@@ -10,11 +10,10 @@ You can also view this project as a website, with menus and search to help you f
 
 - [Accounting](Victorian-Certificate-of-Education/Accounting/README.md)
 - [Applied Computing](Victorian-Certificate-of-Education/Applied-Computing/README.md): Data Analytics and Software Development pathways
-- [Mathematics](Victorian-Certificate-of-Education/Mathematics/README.md): four separate studies
-  - [Foundation Mathematics](Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/README.md)
-  - [General Mathematics](Victorian-Certificate-of-Education/Mathematics/General-Mathematics/README.md)
-  - [Mathematical Methods](Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/README.md)
-  - [Specialist Mathematics](Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/README.md)
+- [Foundation Mathematics](Victorian-Certificate-of-Education/Foundation-Mathematics/README.md)
+- [General Mathematics](Victorian-Certificate-of-Education/General-Mathematics/README.md)
+- [Mathematical Methods](Victorian-Certificate-of-Education/Mathematical-Methods/README.md)
+- [Specialist Mathematics](Victorian-Certificate-of-Education/Specialist-Mathematics/README.md)
 
 ### [Victorian Curriculum F–10 Version 2.0](Victorian-Curriculum-F-10-Version-2.0/README.md)
 
@@ -25,9 +24,9 @@ You can also view this project as a website, with menus and search to help you f
 
 ## Progression from Year 7 to Year 12
 
-Read across each row to see how the Victorian Curriculum F–10 Version 2.0 subjects build towards the Victorian Certificate of Education (VCE) subjects. This map is a teaching summary, not an official VCAA pathway. VCE Units 1, 2 and 3 have no prerequisites, and Units 3 and 4 must be taken as a sequence. Specialist Mathematics Units 3 and 4 assume that students are taking, or have completed, Mathematical Methods Units 3 and 4.
+Read across each row to see how the Victorian Curriculum F–10 Version 2.0 subjects build towards the Victorian Certificate of Education (VCE) subjects. This map is a teaching summary, not an official VCAA pathway. There is also a [separate map for each subject](Progression-Maps-Year-7-to-12/README.md). VCE Units 1, 2 and 3 have no prerequisites, and Units 3 and 4 must be taken as a sequence. Specialist Mathematics Units 3 and 4 assume that students are taking, or have completed, Mathematical Methods Units 3 and 4.
 
-![Progression map from Year 7 to Year 12. Digital Technologies builds towards two separate Applied Computing pathways, Data Analytics and Software Development. Economics and Business builds towards Accounting through business, managing finances, analysing information and making decisions. Mathematics builds towards four separate studies: Foundation Mathematics, General Mathematics, Mathematical Methods and Specialist Mathematics.](progression-map.png)
+![Progression map from Year 7 to Year 12. Digital Technologies builds towards two separate Applied Computing pathways, Data Analytics and Software Development. Economics and Business builds towards Accounting through business, managing finances, analysing information and making decisions. Mathematics builds towards four subjects: Foundation Mathematics, General Mathematics, Mathematical Methods and Specialist Mathematics.](progression-map.png)
 
 ## About me
 

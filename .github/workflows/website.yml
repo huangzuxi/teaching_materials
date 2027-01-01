@@ -1,10 +1,18 @@
 # Builds the website, checks it, and publishes it to
 # https://hzxhzc.github.io/teaching_materials/
+# with a preview of the developing branch at
+# https://hzxhzc.github.io/teaching_materials/preview/
 #
 # - Pull request into main: build and check only. Nothing is published.
 #   release-number.yml checks the release number separately.
 # - Merge into main: build, check, then publish. If a check fails, the
 #   website stays as it was.
+# - Change to developing (through preview.yml): publish the same website from
+#   main again, with the new preview. If the preview fails its checks, nothing
+#   is published, so the last preview stays.
+#
+# The preview is built in its own job, so files on developing can't change the
+# published website.
 #
 # Based on GitHub's "GitHub Pages Jekyll" starter workflow. It needs
 # Settings > Pages > Source to be "GitHub Actions".
@@ -15,11 +23,21 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_run:
+    workflows: [Update preview]
+    types: [completed]
+    branches: [developing]
   # Adds a "Run workflow" button on the Actions tab, to publish again by hand.
   workflow_dispatch:
 
 permissions:
   contents: read
+
+# Publish one change at a time and in order, so an older website never
+# replaces a newer one.
+concurrency:
+  group: website-${{ github.event_name == 'pull_request' && github.ref || 'publish' }}
+  cancel-in-progress: false
 
 jobs:
   check:
@@ -28,33 +46,50 @@ jobs:
     steps:
       - name: Get the files
         uses: actions/checkout@v7
-      - name: Build with Jekyll
-        uses: actions/jekyll-build-pages@v1
-        with:
-          source: ./
-          destination: ./_site
-          verbose: false
-      - name: Add map downloads
-        run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq pngquant
-          sudo chown -R "$USER" _site
-          python3 .github/scripts/map_downloads.py _site /teaching_materials
-      - name: Check pages, links and images
-        run: python3 .github/scripts/check_site.py _site /teaching_materials
+      - name: Build and check the website
+        uses: ./.github/actions/build-website
       - name: Check the changelog can be read for the next release
         run: python3 .github/scripts/release_notes.py CHANGELOG.md
       - name: Check the release downloads can be made
         run: python3 .github/scripts/package_release.py test "$RUNNER_TEMP/downloads"
       - name: Save the built website
         if: github.ref == 'refs/heads/main'
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
+          name: website
           path: ./_site
+          retention-days: 1
+
+  preview:
+    name: Build the preview
+    runs-on: ubuntu-latest
+    steps:
+      # A pull request tests its own files. Otherwise this uses developing.
+      - name: Get the files
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.ref || 'developing' }}
+          persist-credentials: false
+      - name: Build and check the preview
+        uses: ./.github/actions/build-website
+        with:
+          base: /teaching_materials/preview
+          preview: "true"
+      - name: Save the built preview
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v7
+        with:
+          name: preview
+          path: ./_site
+          retention-days: 1
 
   publish:
     name: Publish
-    needs: check
-    if: github.ref == 'refs/heads/main'
+    needs: [check, preview]
+    # A merge into main still publishes if only the preview has failed.
+    if: >-
+      !cancelled() && github.ref == 'refs/heads/main' && needs.check.result == 'success'
+      && (needs.preview.result == 'success' || github.event_name != 'workflow_run')
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -62,11 +97,22 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    # One publish at a time, and never stop one part way through.
-    concurrency:
-      group: pages
-      cancel-in-progress: false
     steps:
+      - name: Get the website
+        uses: actions/download-artifact@v8
+        with:
+          name: website
+          path: _site
+      - name: Add the preview
+        if: needs.preview.result == 'success'
+        uses: actions/download-artifact@v8
+        with:
+          name: preview
+          path: _site/preview
+      - name: Save both for publishing
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./_site
       - name: Publish to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5

@@ -1,0 +1,18 @@
+# A change to developing starts this, which then starts website.yml.
+#
+# website.yml can only publish when it runs from main, so this small step is
+# how it hears about a change to developing. It has no access to anything.
+name: Update preview
+
+on:
+  push:
+    branches: [developing]
+
+permissions: {}
+
+jobs:
+  start:
+    name: Start the preview
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "The Website workflow now publishes the preview."

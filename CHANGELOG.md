@@ -2,6 +2,21 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else. A letter after the number, such as `0.3.0a`, makes it a pre-release.
 
+## 0.3.0c: Mathematics set out like the curriculum
+
+This is a pre-release.
+
+- **VCE:** Foundation Mathematics, General Mathematics, Mathematical Methods and Specialist Mathematics are now separate subjects, like Accounting and Applied Computing, instead of sitting under one Mathematics subject.
+- **Years 7 to 10:** Levels 7, 8, 9, 10 and 10A each have their own folder and page again, because the curriculum sets mathematics for each level. The Levels 7 and 8, and Levels 9 and 10 groups are gone.
+- **Content descriptions:** each level's page shows the curriculum's own wording, like the other Years 7 to 10 subjects. The Mathematics overview now says what students learn at each level, not only the codes.
+- **Folders:** each VCE one has moved up a level, straight into the Victorian Certificate of Education folder. Links to their old pages no longer work.
+- **Website:** each VCE subject has its own place in the menu and footer, and its own row on the home page beside Years 7 to 10 Mathematics.
+- **Progression maps:** the home page has a drop-down menu for choosing which Year 7 to 12 map to download: every subject on one map, or one subject at a time. Each comes as the original or a smaller file.
+- **Colours:** each VCE mathematics subject has its own colour on the website and its maps.
+- **Preview:** the newest version that isn’t published yet can now be seen at https://hzxhzc.github.io/teaching_materials/preview/. Every page there is marked as a preview.
+
+No lesson materials are included yet.
+
 ## 0.3.0b: Mathematics that matches the other subjects
 
 This is a pre-release. Mathematics now looks and works like the other subjects, instead of an extra section.
