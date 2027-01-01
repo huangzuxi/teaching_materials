@@ -4,7 +4,7 @@ Every merge into `main` needs a new version here. The newest version goes at the
 
 ## 0.1.4: About me section
 
-- **About page:** a new "About me" section introduces Nick Huang, who made the site.
+- **About page:** a new "About me" section introduces Nick Huang, who made the site, with a LinkedIn link for getting in touch.
 
 No lesson materials are included yet.
 

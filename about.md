@@ -7,7 +7,9 @@ This site holds teaching materials for Victorian secondary schools, from Year 7 
 
 ## About me
 
-Hi, I'm Nick Huang, a pre-service teacher in the second year of my Master of Teaching. I made this site to put my digital technologies background to use and make teaching materials easier to share with the community.
+Hi, I'm Nick Huang, a pre-service teacher in the second year of my Master of Teaching in Secondary Education at Monash University. I made this site to put my digital technologies background to use and make teaching materials easier to share with the community.
+
+To get in touch, [contact me on LinkedIn](https://www.linkedin.com/in/zuxi-huang-436385232).
 
 ## What is included
 
