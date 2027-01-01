@@ -3,6 +3,9 @@
 Usage: release_notes.py CHANGELOG.md [OUTPUT_FOLDER]
        release_notes.py CHANGELOG.md --newer-than OLD_CHANGELOG.md
 
+A letter after the number, such as 0.3.0a, marks a pre-release. It comes before
+0.3.0b, and both come before 0.3.0.
+
 With an output folder, writes version.txt, title.txt and notes.md there.
 Without one, it only checks that the newest entry can be read.
 With --newer-than, it also checks that the newest version is higher than the
@@ -12,7 +15,7 @@ import re
 import sys
 from pathlib import Path
 
-HEADING = re.compile(r"^## (\d+\.\d+\.\d+): (\S.*)$")
+HEADING = re.compile(r"^## (\d+\.\d+\.\d+)([a-z]?): (\S.*)$")
 
 
 def newest(path):
@@ -27,10 +30,12 @@ def newest(path):
         heading, _, notes = entry.partition("\n")
         match = HEADING.match(heading.rstrip())
         if not match:
-            sys.exit(f'::error::Write changelog headings like "## 0.1.2: Short title", not "{heading}".')
+            sys.exit(f'::error::Write changelog headings like "## 0.1.2: Short title" or "## 0.2.0a: Short title", not "{heading}".')
         if not notes.strip():
-            sys.exit(f"::error::Version {match[1]} has no notes in CHANGELOG.md.")
-        versions.append((tuple(map(int, match[1].split("."))), match, notes.strip()))
+            sys.exit(f"::error::Version {match[1]}{match[2]} has no notes in CHANGELOG.md.")
+        # "~" sorts after every letter, so a pre-release comes before its full release.
+        number = (*map(int, match[1].split(".")), match[2] or "~")
+        versions.append((number, match[1] + match[2], match[3], notes.strip()))
 
     numbers = [v[0] for v in versions]
     if numbers != sorted(set(numbers), reverse=True):
@@ -40,19 +45,19 @@ def newest(path):
 
 
 def main():
-    number, match, notes = newest(sys.argv[1])
-    print(f"Newest version: {match[1]}: {match[2]}")
+    number, version, title, notes = newest(sys.argv[1])
+    print(f"Newest version: {version}: {title}")
     if sys.argv[2:3] == ["--newer-than"]:
-        old_number, old, _ = newest(sys.argv[3])
+        old_number, old, _, _ = newest(sys.argv[3])
         if number <= old_number:
             sys.exit(
-                f"::error::Every merge into main needs a new release number. CHANGELOG.md still starts at {match[1]}, "
-                f"and main is at {old[1]}. Ask Nick which number to use, then add it to the top."
+                f"::error::Every merge into main needs a new release number. CHANGELOG.md still starts at {version}, "
+                f"and main is at {old}. Ask Nick which number to use, then add it to the top."
             )
     elif len(sys.argv) > 2:
         out = Path(sys.argv[2])
-        (out / "version.txt").write_text(match[1], encoding="utf-8")
-        (out / "title.txt").write_text(f"{match[1]}: {match[2]}", encoding="utf-8")
+        (out / "version.txt").write_text(version, encoding="utf-8")
+        (out / "title.txt").write_text(f"{version}: {title}", encoding="utf-8")
         (out / "notes.md").write_text(notes + "\n", encoding="utf-8")
 
 

@@ -57,6 +57,34 @@
         - name: Year 10
           title: ""
           path: /Victorian-Curriculum-F-10-Version-2.0/Humanities/Economics-and-Business/Levels-9-and-10/Year-10/
+- name: Mathematics
+  key: mathematics
+  image: /assets/images/mathematics.svg
+  vcaa: https://f10.vcaa.vic.edu.au/learning-areas/mathematics/introduction
+  stage: Years 7 to 10
+  curriculum: Victorian Curriculum 2.0
+  path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/
+  sections:
+    - name: Level 7
+      title: ""
+      note: Year 7
+      path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Level-7/
+    - name: Level 8
+      title: ""
+      note: Year 8
+      path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Level-8/
+    - name: Level 9
+      title: ""
+      note: Year 9
+      path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Level-9/
+    - name: Level 10
+      title: ""
+      note: Year 10
+      path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Level-10/
+    - name: Level 10A
+      title: ""
+      note: Optional extension
+      path: /Victorian-Curriculum-F-10-Version-2.0/Mathematics/Level-10A/
 - name: Applied Computing
   key: computing
   image: /assets/images/applied-computing.svg
@@ -176,3 +204,231 @@
         - name: Area of Study 2
           title: "Budgeting and decision-making"
           path: /Victorian-Certificate-of-Education/Accounting/Unit-4-Recording-Reporting-Budgeting-and-Decision-Making/AOS-2-Budgeting-and-Decision-Making/
+- name: Foundation Mathematics
+  key: foundation
+  image: /assets/images/foundation-mathematics.svg
+  vcaa: https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/foundation-mathematics/vce-foundation-mathematics
+  stage: VCE
+  curriculum: Victorian Certificate of Education
+  path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/
+  sections:
+    - name: Unit 1
+      title: "Foundation Mathematics"
+      path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/Unit-1-Foundation-Mathematics/
+      pages:
+        - name: Area of Study 1
+          title: "Algebra, number and structure"
+          path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/Unit-1-Foundation-Mathematics/AOS-1-Algebra-Number-and-Structure/
+        - name: Area of Study 2
+          title: "Data analysis, probability and statistics"
+          path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/Unit-1-Foundation-Mathematics/AOS-2-Data-Analysis-Probability-and-Statistics/
+        - name: Area of Study 3
+          title: "Discrete mathematics: financial and consumer mathematics"
+          path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/Unit-1-Foundation-Mathematics/AOS-3-Discrete-Mathematics-Financial-and-Consumer-Mathematics/
+        - name: Area of Study 4
+          title: "Space and measurement"
+          path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/Unit-1-Foundation-Mathematics/AOS-4-Space-and-Measurement/
+    - name: Unit 2
+      title: "Foundation Mathematics"
+      path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/Unit-2-Foundation-Mathematics/
+      pages:
+        - name: Area of Study 1
+          title: "Algebra, number and structure"
+          path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/Unit-2-Foundation-Mathematics/AOS-1-Algebra-Number-and-Structure/
+        - name: Area of Study 2
+          title: "Data analysis, probability and statistics"
+          path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/Unit-2-Foundation-Mathematics/AOS-2-Data-Analysis-Probability-and-Statistics/
+        - name: Area of Study 3
+          title: "Discrete mathematics: financial and consumer mathematics"
+          path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/Unit-2-Foundation-Mathematics/AOS-3-Discrete-Mathematics-Financial-and-Consumer-Mathematics/
+        - name: Area of Study 4
+          title: "Space and measurement"
+          path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/Unit-2-Foundation-Mathematics/AOS-4-Space-and-Measurement/
+    - name: Units 3 and 4
+      title: "Foundation Mathematics"
+      path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/Units-3-and-4-Foundation-Mathematics/
+      pages:
+        - name: Area of Study 1
+          title: "Algebra, number and structure"
+          path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/Units-3-and-4-Foundation-Mathematics/AOS-1-Algebra-Number-and-Structure/
+        - name: Area of Study 2
+          title: "Data analysis, probability and statistics"
+          path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/Units-3-and-4-Foundation-Mathematics/AOS-2-Data-Analysis-Probability-and-Statistics/
+        - name: Area of Study 3
+          title: "Discrete mathematics: financial and consumer mathematics"
+          path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/Units-3-and-4-Foundation-Mathematics/AOS-3-Discrete-Mathematics-Financial-and-Consumer-Mathematics/
+        - name: Area of Study 4
+          title: "Space and measurement"
+          path: /Victorian-Certificate-of-Education/Mathematics/Foundation-Mathematics/Units-3-and-4-Foundation-Mathematics/AOS-4-Space-and-Measurement/
+- name: General Mathematics
+  key: general
+  image: /assets/images/general-mathematics.svg
+  vcaa: https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/general-mathematics/vce-general-mathematics
+  stage: VCE
+  curriculum: Victorian Certificate of Education
+  path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/
+  sections:
+    - name: Unit 1
+      title: "General Mathematics"
+      path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-1-General-Mathematics/
+      pages:
+        - name: Area of Study 1
+          title: "Data analysis, probability and statistics"
+          path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-1-General-Mathematics/AOS-1-Data-Analysis-Probability-and-Statistics/
+        - name: Area of Study 2
+          title: "Algebra, number and structure"
+          path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-1-General-Mathematics/AOS-2-Algebra-Number-and-Structure/
+        - name: Area of Study 3
+          title: "Functions, relations and graphs"
+          path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-1-General-Mathematics/AOS-3-Functions-Relations-and-Graphs/
+        - name: Area of Study 4
+          title: "Discrete mathematics"
+          path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-1-General-Mathematics/AOS-4-Discrete-Mathematics/
+    - name: Unit 2
+      title: "General Mathematics"
+      path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-2-General-Mathematics/
+      pages:
+        - name: Area of Study 1
+          title: "Data analysis, probability and statistics"
+          path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-2-General-Mathematics/AOS-1-Data-Analysis-Probability-and-Statistics/
+        - name: Area of Study 2
+          title: "Discrete mathematics"
+          path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-2-General-Mathematics/AOS-2-Discrete-Mathematics/
+        - name: Area of Study 3
+          title: "Functions, relations and graphs"
+          path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-2-General-Mathematics/AOS-3-Functions-Relations-and-Graphs/
+        - name: Area of Study 4
+          title: "Space and measurement"
+          path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-2-General-Mathematics/AOS-4-Space-and-Measurement/
+    - name: Unit 3
+      title: "General Mathematics"
+      path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-3-General-Mathematics/
+      pages:
+        - name: Area of Study 1
+          title: "Data analysis, probability and statistics"
+          path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-3-General-Mathematics/AOS-1-Data-Analysis-Probability-and-Statistics/
+        - name: Area of Study 2
+          title: "Discrete mathematics: recursion and financial modelling"
+          path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-3-General-Mathematics/AOS-2-Discrete-Mathematics-Recursion-and-Financial-Modelling/
+    - name: Unit 4
+      title: "General Mathematics"
+      path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-4-General-Mathematics/
+      pages:
+        - name: Area of Study 2
+          title: "Discrete mathematics: matrices"
+          path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-4-General-Mathematics/AOS-2-Discrete-Mathematics-Matrices/
+        - name: Area of Study 2
+          title: "Discrete mathematics: networks and decision mathematics"
+          path: /Victorian-Certificate-of-Education/Mathematics/General-Mathematics/Unit-4-General-Mathematics/AOS-2-Discrete-Mathematics-Networks-and-Decision-Mathematics/
+- name: Mathematical Methods
+  key: methods
+  image: /assets/images/mathematical-methods.svg
+  vcaa: https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/mathematical-methods/vce-mathematical-methods
+  stage: VCE
+  curriculum: Victorian Certificate of Education
+  path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/
+  sections:
+    - name: Unit 1
+      title: "Mathematical Methods"
+      path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/Unit-1-Mathematical-Methods/
+      pages:
+        - name: Area of Study 1
+          title: "Functions, relations and graphs"
+          path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/Unit-1-Mathematical-Methods/AOS-1-Functions-Relations-and-Graphs/
+        - name: Area of Study 2
+          title: "Algebra, number and structure"
+          path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/Unit-1-Mathematical-Methods/AOS-2-Algebra-Number-and-Structure/
+        - name: Area of Study 3
+          title: "Calculus"
+          path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/Unit-1-Mathematical-Methods/AOS-3-Calculus/
+        - name: Area of Study 4
+          title: "Data analysis, probability and statistics"
+          path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/Unit-1-Mathematical-Methods/AOS-4-Data-Analysis-Probability-and-Statistics/
+    - name: Unit 2
+      title: "Mathematical Methods"
+      path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/Unit-2-Mathematical-Methods/
+      pages:
+        - name: Area of Study 1
+          title: "Functions, relations and graphs"
+          path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/Unit-2-Mathematical-Methods/AOS-1-Functions-Relations-and-Graphs/
+        - name: Area of Study 2
+          title: "Algebra, number and structure"
+          path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/Unit-2-Mathematical-Methods/AOS-2-Algebra-Number-and-Structure/
+        - name: Area of Study 3
+          title: "Calculus"
+          path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/Unit-2-Mathematical-Methods/AOS-3-Calculus/
+        - name: Area of Study 4
+          title: "Data analysis, probability and statistics"
+          path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/Unit-2-Mathematical-Methods/AOS-4-Data-Analysis-Probability-and-Statistics/
+    - name: Units 3 and 4
+      title: "Mathematical Methods"
+      path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/Units-3-and-4-Mathematical-Methods/
+      pages:
+        - name: Area of Study 1
+          title: "Functions, relations and graphs"
+          path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/Units-3-and-4-Mathematical-Methods/AOS-1-Functions-Relations-and-Graphs/
+        - name: Area of Study 2
+          title: "Algebra, number and structure"
+          path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/Units-3-and-4-Mathematical-Methods/AOS-2-Algebra-Number-and-Structure/
+        - name: Area of Study 3
+          title: "Calculus"
+          path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/Units-3-and-4-Mathematical-Methods/AOS-3-Calculus/
+        - name: Area of Study 4
+          title: "Data analysis, probability and statistics"
+          path: /Victorian-Certificate-of-Education/Mathematics/Mathematical-Methods/Units-3-and-4-Mathematical-Methods/AOS-4-Data-Analysis-Probability-and-Statistics/
+- name: Specialist Mathematics
+  key: specialist
+  image: /assets/images/specialist-mathematics.svg
+  vcaa: https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/specialist-mathematics/vce-specialist-mathematics
+  stage: VCE
+  curriculum: Victorian Certificate of Education
+  path: /Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/
+  sections:
+    - name: Unit 1
+      title: "Specialist Mathematics"
+      path: /Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/Unit-1-Specialist-Mathematics/
+      pages:
+        - name: Area of Study 1
+          title: "Algebra, number and structure"
+          path: /Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/Unit-1-Specialist-Mathematics/AOS-1-Algebra-Number-and-Structure/
+        - name: Area of Study 2
+          title: "Discrete mathematics"
+          path: /Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/Unit-1-Specialist-Mathematics/AOS-2-Discrete-Mathematics/
+    - name: Unit 2
+      title: "Specialist Mathematics"
+      path: /Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/Unit-2-Specialist-Mathematics/
+      pages:
+        - name: Area of Study 1
+          title: "Data analysis, probability and statistics"
+          path: /Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/Unit-2-Specialist-Mathematics/AOS-1-Data-Analysis-Probability-and-Statistics/
+        - name: Area of Study 2
+          title: "Space and measurement"
+          path: /Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/Unit-2-Specialist-Mathematics/AOS-2-Space-and-Measurement/
+        - name: Area of Study 3
+          title: "Algebra, number and structure"
+          path: /Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/Unit-2-Specialist-Mathematics/AOS-3-Algebra-Number-and-Structure/
+        - name: Area of Study 4
+          title: "Functions, relations and graphs"
+          path: /Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/Unit-2-Specialist-Mathematics/AOS-4-Functions-Relations-and-Graphs/
+    - name: Units 3 and 4
+      title: "Specialist Mathematics"
+      path: /Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/Units-3-and-4-Specialist-Mathematics/
+      pages:
+        - name: Area of Study 1
+          title: "Discrete mathematics: logic and proof"
+          path: /Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/Units-3-and-4-Specialist-Mathematics/AOS-1-Discrete-Mathematics-Logic-and-Proof/
+        - name: Area of Study 2
+          title: "Functions, relations and graphs"
+          path: /Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/Units-3-and-4-Specialist-Mathematics/AOS-2-Functions-Relations-and-Graphs/
+        - name: Area of Study 3
+          title: "Algebra, number and structure: complex numbers"
+          path: /Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/Units-3-and-4-Specialist-Mathematics/AOS-3-Algebra-Number-and-Structure-Complex-Numbers/
+        - name: Area of Study 4
+          title: "Calculus"
+          path: /Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/Units-3-and-4-Specialist-Mathematics/AOS-4-Calculus/
+        - name: Area of Study 5
+          title: "Space and measurement: vectors"
+          path: /Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/Units-3-and-4-Specialist-Mathematics/AOS-5-Space-and-Measurement-Vectors/
+        - name: Area of Study 6
+          title: "Data analysis, probability and statistics"
+          path: /Victorian-Certificate-of-Education/Mathematics/Specialist-Mathematics/Units-3-and-4-Specialist-Mathematics/AOS-6-Data-Analysis-Probability-and-Statistics/

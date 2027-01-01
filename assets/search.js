@@ -11,7 +11,7 @@
     var a = li.querySelector('.row a');
     return {
       path: a.pathname, key: li.className.match(/s-(\w+)/)[0], name: a.firstChild.textContent.trim(),
-      pages: Array.prototype.map.call(li.querySelectorAll('.section ul a'), function (p) { return { path: p.pathname, name: p.querySelector('small') ? p.querySelector('small').textContent : p.textContent }; }),
+      pages: Array.prototype.map.call(li.querySelectorAll('.section ul a'), function (p) { return { path: p.pathname, name: tidy(p.querySelector('small') ? p.textContent.replace(/^(\s*Area of Study \d)/, '$1:') : p.textContent) }; }),
       sections: Array.prototype.map.call(li.querySelectorAll('.section > .row a'), function (s) { return s.pathname; })
     };
   });
@@ -36,8 +36,8 @@
           if (level === 2) h2 = el.id;
           var target = url + '#' + el.id;
           // A unit's "Area of Study 2" heading opens that area's own page.
-          var area = subject && !overview && el.textContent.match(/^(Area of Study \d):/);
-          if (area) subject.pages.forEach(function (p) { if (p.path.indexOf(url) === 0 && p.name === area[1]) target = p.path; });
+          var area = subject && !overview && /^Area of Study \d:/.test(el.textContent);
+          if (area) subject.pages.forEach(function (p) { if (p.path.indexOf(url) === 0 && p.name === tidy(el.textContent)) target = p.path; });
           entry = { title: tidy(el.textContent), where: page.title, url: target, lines: [] };
           // Skip help on using this site, lists of folders, and the topic lists that the unit pages already have.
           entry.skip = h2 === 'folders' || h2 === 'find-your-way-around' || (overview && h2 === 'curriculum-structure' && /^(Area of Study|Unit) \d/.test(entry.title));

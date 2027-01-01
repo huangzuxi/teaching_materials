@@ -130,6 +130,7 @@
   // Navigation panel: arrows that open and close each subject and unit.
   var panel = document.getElementById('panel'), menu = document.querySelector('.menu'), top = document.querySelector('.top');
   panel.querySelectorAll('.row').forEach(function (row) {
+    if (!row.nextElementSibling) return; // Mathematics levels have no pages below them.
     var item = row.parentNode, button = document.createElement('button'), link = row.querySelector('a');
     button.type = 'button';
     button.className = 'toggle';
