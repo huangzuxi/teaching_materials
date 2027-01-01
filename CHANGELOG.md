@@ -2,6 +2,17 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else. A letter after the number, such as `0.3.0a`, makes it a pre-release.
 
+## 0.3.0b: Mathematics that matches the other subjects
+
+This is a pre-release. Mathematics now looks and works like the other subjects, instead of an extra section.
+
+- **Home page:** Mathematics has the same Year 7 to 12 row as the other subjects, with Years 7 to 10 on the left and VCE on the right. One map now shows how every subject builds from Year 7 to Year 12.
+- **VCE Mathematics:** the four studies now sit together under one subject, with its own overview page. You can move between them from the menu and the side panel.
+- **Years 7 to 10:** year folders now sit inside Levels 7 and 8, and Levels 9 and 10, like the other subjects. Links to the old level pages from 0.3.0a no longer work.
+- **Colours:** VCE Mathematics has its own colour on the website and its maps, as the other VCE subjects do.
+
+No lesson materials are included yet.
+
 ## 0.3.0a: Secondary mathematics
 
 This is a pre-release, so you can look through the new mathematics pages before the full 0.3.0 release.

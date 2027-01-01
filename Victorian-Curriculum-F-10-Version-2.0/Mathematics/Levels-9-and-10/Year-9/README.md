@@ -1,6 +1,10 @@
-# Mathematics: Level 9
+# Mathematics: Year 9
 
-[Back to Mathematics](../README.md)
+[Back to Levels 9 and 10](../README.md)
+
+## Materials
+
+No materials yet.
 
 ## Content descriptions
 
@@ -59,7 +63,3 @@ Students learn to:
 - design and conduct repeated chance experiments and simulations using digital tools to estimate probabilities that cannot be determined exactly (VC2M9P03)
 
 Source: Victorian Curriculum F–10 Version 2.0, VCAA, used for non-commercial purposes under [CC BY-NC 3.0 AU](https://creativecommons.org/licenses/by-nc/3.0/au/).
-
-## Materials
-
-No materials yet.

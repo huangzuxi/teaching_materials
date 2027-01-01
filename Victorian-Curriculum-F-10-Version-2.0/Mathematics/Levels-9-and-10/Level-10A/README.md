@@ -1,8 +1,12 @@
 # Mathematics: Level 10A
 
-[Back to Mathematics](../README.md)
+[Back to Levels 9 and 10](../README.md)
 
 Level 10A is optional content that extends Level 10. It has no achievement standard.
+
+## Materials
+
+No materials yet.
 
 ## Content descriptions
 
@@ -63,7 +67,3 @@ Students learn to:
 - investigate reports of studies in digital media and elsewhere for information on their planning and implementation (VC2M10AP02)
 
 Source: Victorian Curriculum F–10 Version 2.0, VCAA, used for non-commercial purposes under [CC BY-NC 3.0 AU](https://creativecommons.org/licenses/by-nc/3.0/au/).
-
-## Materials
-
-No materials yet.

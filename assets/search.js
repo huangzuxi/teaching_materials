@@ -25,7 +25,7 @@
     pages.forEach(function (page) {
       var doc = new DOMParser().parseFromString(page.html, 'text/html');
       var url = base + page.url;
-      var subject = subjects.filter(function (s) { return url.indexOf(s.path) === 0; })[0];
+      var subject = subjects.filter(function (s) { return url.indexOf(s.path) === 0; }).pop(); // The last match is a study inside VCE Mathematics.
       var overview = subject && subject.path === url;
       var h2 = '', entry = { title: page.title, where: '', url: url, lines: [] };
       var entries = [entry];
