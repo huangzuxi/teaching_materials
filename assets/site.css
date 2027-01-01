@@ -232,22 +232,16 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 .t-computing .s-computing li:nth-child(2) .step{margin-right:.35rem;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,var(--tip) 50%)}
 .t-computing .s-computing li:is(:nth-child(3),:nth-child(5)) .step{padding-left:1.1rem;clip-path:polygon(0 0,calc(100% - var(--tip)) 0,100% 50%,calc(100% - var(--tip)) 100%,0 100%)}
 .s-accounting li:last-child .step,.t-computing .s-computing li:is(:nth-child(4),:nth-child(6)) .step{margin-right:0}
-/* Mathematics leads to four VCE subjects, each with its own row. Units 3 and 4 share a step in three of them. */
+/* Mathematics leads to four VCE subjects, so its levels run across the top with a row for each subject below. Units 3 and 4 share a step in three of them. */
 @media (min-width:44.01rem){
-.t-mathematics{grid-template-rows:none}
-.t-mathematics .s-mathematics{grid-row:1/span 4;grid-template-rows:auto 1fr}
-.t-mathematics .leg:not(.s-mathematics){grid-column:2;grid-row:auto;display:block}
-.t-mathematics .leg:nth-child(n+3){margin-top:1.1rem}
+.t-mathematics{display:block}
+.t-mathematics .leg{display:block}
+.t-mathematics .leg+.leg{margin-top:1.4rem}
 .t-mathematics .leg:not(.s-mathematics) ol{grid-template-columns:repeat(4,1fr)}
-.t-mathematics .leg:not(.s-mathematics) .step{min-height:4.4rem}
+.t-mathematics .step{min-height:5.6rem}
 .t-mathematics .wide{grid-column:span 2}
-.t-mathematics .leg:not(.s-mathematics) li:first-child .step{padding-left:1.1rem;clip-path:polygon(0 0,calc(100% - var(--tip)) 0,100% 50%,calc(100% - var(--tip)) 100%,0 100%)}
-.t-mathematics .leg:not(.s-mathematics) li:last-child .step{margin-right:0}
-/* Years 7 to 10 is set for each level, so its five steps run down the page beside the VCE subjects */
-.t-mathematics .s-mathematics ol{grid-auto-flow:row;grid-auto-rows:1fr;grid-auto-columns:auto;gap:0}
-.t-mathematics .s-mathematics .step{--tip:1.1rem;min-height:4.4rem;margin:0 .35rem calc(var(--tip)*-1 + .35rem) 0;padding:calc(var(--tip) + .5rem) 1.1rem calc(var(--tip) + .2rem);align-items:center;text-align:center;clip-path:polygon(0 0,50% var(--tip),100% 0,100% calc(100% - var(--tip)),50% 100%,0 calc(100% - var(--tip)))}
-.t-mathematics .s-mathematics .step span{padding:0}
-.t-mathematics .s-mathematics li:last-child .step{margin-bottom:0}
+.t-mathematics li:first-child .step{padding-left:1.1rem;clip-path:polygon(0 0,calc(100% - var(--tip)) 0,100% 50%,calc(100% - var(--tip)) 100%,0 100%)}
+.t-mathematics li:last-child .step{margin-right:0}
 }
 .home-map{max-width:73rem;padding-block:4.5rem 4rem}
 .home-map h2{color:var(--navy)}
@@ -257,11 +251,13 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 .map-menu summary:hover{background:var(--mid)}
 .map-menu summary::after{content:"";width:.5rem;height:.5rem;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-.15rem) rotate(45deg)}
 .map-menu[open] summary::after{transform:translateY(.1rem) rotate(225deg)}
-.prose .map-menu ul{position:absolute;z-index:3;top:calc(100% + .4rem);left:0;width:min(52rem,100%);margin:0;padding:.4rem 1.2rem;list-style:none;background:#fff;border:1px solid #8496a6;border-radius:.6rem;box-shadow:0 12px 32px rgb(20 33 58/.22)}
-.prose .map-menu li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.1rem 1.5rem;max-width:none;margin:0;padding:.6rem 0}
+.prose .map-menu ul{position:absolute;z-index:3;top:calc(100% + .4rem);left:0;width:min(60rem,100%);margin:0;padding:.4rem 1.2rem;list-style:none;background:#fff;border:1px solid #8496a6;border-radius:.6rem;box-shadow:0 12px 32px rgb(20 33 58/.22)}
+.prose .map-menu li{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.1rem 1.5rem;max-width:none;margin:0;padding:.6rem 0}
 .map-menu li+li{border-top:1px solid var(--line)}
 .map-menu li>span:first-child{font-weight:600}
 .map-menu .downloads{margin:0}
+/* Too narrow for one line each, so put every row on two */
+@media (max-width:60rem){.prose .map-menu li{flex-direction:column}}
 .map-menu .downloads a{padding:.2rem 0}
 
 .foot{background:var(--navy);color:#dbe4ee;font-size:.98rem;padding-block:2.5rem 3rem}
