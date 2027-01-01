@@ -15,7 +15,7 @@ Sharing matters to me too. Good materials are more useful when they don't stay o
 
 ## Connect and share
 
-Feel free to [send me a message](https://docs.google.com/forms/d/e/1FAIpQLScbe6Q6y44axm6C7bWDMFWKyG3L9PpVk07cveajDtx5-p7Euw/viewform) or [connect with me on LinkedIn](https://www.linkedin.com/in/zuxi-huang-436385232), whether you have a question, an idea or feedback on the materials. If you find something useful here, please share it with other teachers too.
+Have a question, an idea or feedback on the materials? Feel free to [send me a message](https://docs.google.com/forms/d/e/1FAIpQLScbe6Q6y44axm6C7bWDMFWKyG3L9PpVk07cveajDtx5-p7Euw/viewform). If you find something useful here, please share it with other teachers too.
 
 ## What is included
 
