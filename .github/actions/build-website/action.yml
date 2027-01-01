@@ -20,6 +20,12 @@ runs:
       run: |
         sed -i "s#^baseurl:.*#baseurl: $BASE#" _config.yml
         echo "preview: true" >> _config.yml
+    - name: Get the version number for the footer
+      shell: bash
+      run: |
+        mkdir -p "$RUNNER_TEMP/version"
+        python3 .github/scripts/release_notes.py CHANGELOG.md "$RUNNER_TEMP/version"
+        echo "version: \"$(cat "$RUNNER_TEMP/version/version.txt")\"" >> _config.yml
     - name: Build with Jekyll
       uses: actions/jekyll-build-pages@v1
       with:
