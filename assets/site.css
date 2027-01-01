@@ -22,6 +22,8 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 .skip:focus{left:.5rem;top:.5rem}
 
 /* Header: menu bar and search */
+.preview-note{margin:0;padding:.55rem 1.25rem;background:#ffe9a8;color:var(--navy);text-align:center;font-size:.95rem}
+.preview-note a{color:inherit}
 .top{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:10}
 .top .top-row{display:flex;align-items:stretch;gap:0 1.25rem;max-width:none}
 .brand{font-weight:750;font-size:1.6rem;letter-spacing:-.01em;color:var(--navy);text-decoration:none;align-self:center;padding:.5rem 0;white-space:nowrap}

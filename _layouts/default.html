@@ -29,6 +29,9 @@
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#14213a">
+{%- if site.preview %}
+<meta name="robots" content="noindex">
+{%- endif %}
 <link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="preload" href="{{ '/assets/fonts/figtree-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
@@ -36,7 +39,9 @@
 <body{% if subject %} class="s-{{ subject.key }}"{% endif %}>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="top">
+{% if site.preview %}<p class="preview-note"><strong>Preview.</strong> This version isn’t published yet and may change. <a href="/teaching_materials/">Go to the published website</a></p>
+
+{% endif %}<header class="top">
   <div class="wrap top-row">
     <a class="brand" href="{{ '/' | relative_url }}"{% if page.home %} aria-current="page"{% endif %}>{{ site.title }}</a>
     <nav class="menubar" aria-label="Main">

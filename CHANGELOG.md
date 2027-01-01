@@ -13,6 +13,7 @@ This is a pre-release.
 - **Website:** each VCE subject has its own place in the menu and footer, and its own row on the home page beside Years 7 to 10 Mathematics.
 - **Progression maps:** the home page has a drop-down menu for choosing which Year 7 to 12 map to download: every subject on one map, or one subject at a time. Each comes as the original or a smaller file.
 - **Colours:** each VCE mathematics subject has its own colour on the website and its maps.
+- **Preview:** the newest version that isn’t published yet can now be seen at https://hzxhzc.github.io/teaching_materials/preview/. Every page there is marked as a preview.
 
 No lesson materials are included yet.
 
