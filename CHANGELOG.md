@@ -2,6 +2,14 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else. A letter after the number, such as `0.3.0a`, makes it a pre-release.
 
+## 0.3.0d: Mathematics across the home page
+
+This is a pre-release.
+
+- **Home page:** Levels 7, 8, 9, 10 and 10A now run from left to right, with the four VCE mathematics subjects in rows below.
+- **VCE mathematics:** each unit on the home page shows a few of its topics, so you can see what it covers before you open it.
+- **Map downloads:** the drop-down box is wider, so each map and its links fit on one line.
+
 ## 0.3.0c: Mathematics set out like the curriculum
 
 This is a pre-release.

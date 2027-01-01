@@ -1,5 +1,6 @@
 # The navigation on the website. When you add, rename or remove a unit, area of study or
 # year level folder, change it here too: the tabs, navigation panel, home page and footer use it. Paths start and end with a slash.
+# `topics` is a short preview of a unit, shown only on the home page.
 
 - name: Digital Technologies
   key: digital
@@ -214,6 +215,7 @@
   sections:
     - name: Unit 1
       title: "Foundation Mathematics"
+      topics: "Ratios and percentages, payslips and tax, charts and averages"
       path: /Victorian-Certificate-of-Education/Foundation-Mathematics/Unit-1-Foundation-Mathematics/
       pages:
         - name: Area of Study 1
@@ -230,6 +232,7 @@
           path: /Victorian-Certificate-of-Education/Foundation-Mathematics/Unit-1-Foundation-Mathematics/AOS-4-Space-and-Measurement/
     - name: Unit 2
       title: "Foundation Mathematics"
+      topics: "Formulas, comparing data, credit and spending, maps and plans"
       path: /Victorian-Certificate-of-Education/Foundation-Mathematics/Unit-2-Foundation-Mathematics/
       pages:
         - name: Area of Study 1
@@ -246,6 +249,7 @@
           path: /Victorian-Certificate-of-Education/Foundation-Mathematics/Unit-2-Foundation-Mathematics/AOS-4-Space-and-Measurement/
     - name: Units 3 and 4
       title: "Foundation Mathematics"
+      topics: "Break-even points, investments and loans, data from surveys, scale and accuracy"
       path: /Victorian-Certificate-of-Education/Foundation-Mathematics/Units-3-and-4-Foundation-Mathematics/
       pages:
         - name: Area of Study 1
@@ -270,6 +274,7 @@
   sections:
     - name: Unit 1
       title: "General Mathematics"
+      topics: "Boxplots, sequences and interest, linear models, matrices"
       path: /Victorian-Certificate-of-Education/General-Mathematics/Unit-1-General-Mathematics/
       pages:
         - name: Area of Study 1
@@ -286,6 +291,7 @@
           path: /Victorian-Certificate-of-Education/General-Mathematics/Unit-1-General-Mathematics/AOS-4-Discrete-Mathematics/
     - name: Unit 2
       title: "General Mathematics"
+      topics: "Scatterplots, networks, variation, trigonometry"
       path: /Victorian-Certificate-of-Education/General-Mathematics/Unit-2-General-Mathematics/
       pages:
         - name: Area of Study 1
@@ -302,6 +308,7 @@
           path: /Victorian-Certificate-of-Education/General-Mathematics/Unit-2-General-Mathematics/AOS-4-Space-and-Measurement/
     - name: Unit 3
       title: "General Mathematics"
+      topics: "Correlation and time series, loans and annuities"
       path: /Victorian-Certificate-of-Education/General-Mathematics/Unit-3-General-Mathematics/
       pages:
         - name: Area of Study 1
@@ -312,6 +319,7 @@
           path: /Victorian-Certificate-of-Education/General-Mathematics/Unit-3-General-Mathematics/AOS-2-Discrete-Mathematics-Recursion-and-Financial-Modelling/
     - name: Unit 4
       title: "General Mathematics"
+      topics: "Matrices, networks and critical paths"
       path: /Victorian-Certificate-of-Education/General-Mathematics/Unit-4-General-Mathematics/
       pages:
         - name: Area of Study 2
@@ -330,6 +338,7 @@
   sections:
     - name: Unit 1
       title: "Mathematical Methods"
+      topics: "Polynomials, rates of change, counting and probability"
       path: /Victorian-Certificate-of-Education/Mathematical-Methods/Unit-1-Mathematical-Methods/
       pages:
         - name: Area of Study 1
@@ -346,6 +355,7 @@
           path: /Victorian-Certificate-of-Education/Mathematical-Methods/Unit-1-Mathematical-Methods/AOS-4-Data-Analysis-Probability-and-Statistics/
     - name: Unit 2
       title: "Mathematical Methods"
+      topics: "Circular and exponential functions, derivatives, conditional probability"
       path: /Victorian-Certificate-of-Education/Mathematical-Methods/Unit-2-Mathematical-Methods/
       pages:
         - name: Area of Study 1
@@ -362,6 +372,7 @@
           path: /Victorian-Certificate-of-Education/Mathematical-Methods/Unit-2-Mathematical-Methods/AOS-4-Data-Analysis-Probability-and-Statistics/
     - name: Units 3 and 4
       title: "Mathematical Methods"
+      topics: "Functions and their graphs, differentiation and integration, probability distributions, confidence intervals"
       path: /Victorian-Certificate-of-Education/Mathematical-Methods/Units-3-and-4-Mathematical-Methods/
       pages:
         - name: Area of Study 1
@@ -386,6 +397,7 @@
   sections:
     - name: Unit 1
       title: "Specialist Mathematics"
+      topics: "Proof, logic and algorithms, graph theory, matrices"
       path: /Victorian-Certificate-of-Education/Specialist-Mathematics/Unit-1-Specialist-Mathematics/
       pages:
         - name: Area of Study 1
@@ -396,6 +408,7 @@
           path: /Victorian-Certificate-of-Education/Specialist-Mathematics/Unit-1-Specialist-Mathematics/AOS-2-Discrete-Mathematics/
     - name: Unit 2
       title: "Specialist Mathematics"
+      topics: "Complex numbers, vectors, trigonometric identities, sampling"
       path: /Victorian-Certificate-of-Education/Specialist-Mathematics/Unit-2-Specialist-Mathematics/
       pages:
         - name: Area of Study 1
@@ -412,6 +425,7 @@
           path: /Victorian-Certificate-of-Education/Specialist-Mathematics/Unit-2-Specialist-Mathematics/AOS-4-Functions-Relations-and-Graphs/
     - name: Units 3 and 4
       title: "Specialist Mathematics"
+      topics: "Proof, complex numbers, vectors, differential equations, hypothesis testing"
       path: /Victorian-Certificate-of-Education/Specialist-Mathematics/Units-3-and-4-Specialist-Mathematics/
       pages:
         - name: Area of Study 1

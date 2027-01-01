@@ -24,7 +24,7 @@ title: Teaching materials
       <ol>
       {%- for u in s.sections %}
         <li{% if u.name contains "Units" %} class="wide"{% endif %}><a class="step" href="{{ u.path | relative_url }}"><strong>{{ u.name | remove: " Data Analytics" | remove: " Software Development" }}</strong>
-          <span>{% if u.note %}{{ u.note }}{% elsif u.title == "" %}{{ u.pages | map: "name" | array_to_sentence_string | replace: ", and", " and" }}{% elsif u.title != s.name %}{{ u.title }}{% endif %}</span></a></li>
+          <span>{% if u.topics %}{{ u.topics }}{% elsif u.note %}{{ u.note }}{% elsif u.title == "" %}{{ u.pages | map: "name" | array_to_sentence_string | replace: ", and", " and" }}{% elsif u.title != s.name %}{{ u.title }}{% endif %}</span></a></li>
       {%- endfor %}
       </ol>
     </div>
