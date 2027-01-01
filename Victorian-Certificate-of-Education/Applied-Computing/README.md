@@ -10,7 +10,7 @@ The materials in this folder are based on this version. If VCAA has released a n
 
 | | |
 | --- | --- |
-| Document | VCE Applied Computing Study Design |
+| Document | [VCE Applied Computing Study Design](https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/applied-computing/applied-computing) |
 | Version | 1.2 |
 | Released by VCAA | June 2026 |
 | Accreditation period | Units 1–4, from 1 January 2025 |

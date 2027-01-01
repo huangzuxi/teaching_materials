@@ -7,7 +7,7 @@ Every merge into `main` needs a new version here. The newest version goes at the
 - **Home page:** the Year 7 to 12 progression map is now centred.
 - **About page:** "About this site" is now just "About", on the page and in the menus, and its text is centred on the page.
 - **Footer:** it now uses the full width of the window, in line with the menu bar.
-- **Curriculum version tables:** the dates are now labelled "Released by VCAA" and "Updated on this site".
+- **Curriculum version tables:** the dates are now labelled "Released by VCAA" and "Updated on this site". The document name links to its VCAA page.
 
 No lesson materials are included yet.
 
