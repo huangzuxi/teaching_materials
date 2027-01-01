@@ -1,0 +1,41 @@
+# Builds the website from the files that are checked out, and checks it.
+# website.yml uses this for the published website and for the preview.
+name: Build the website
+description: Builds the website into _site, adds the map downloads, and checks every page and link.
+inputs:
+  base:
+    description: The part of the address after https://hzxhzc.github.io
+    default: /teaching_materials
+  preview:
+    description: Set to true to mark every page as a preview
+    default: "false"
+runs:
+  using: composite
+  steps:
+    - name: Set up the preview
+      if: inputs.preview == 'true'
+      shell: bash
+      env:
+        BASE: ${{ inputs.base }}
+      run: |
+        sed -i "s#^baseurl:.*#baseurl: $BASE#" _config.yml
+        echo "preview: true" >> _config.yml
+    - name: Build with Jekyll
+      uses: actions/jekyll-build-pages@v1
+      with:
+        source: ./
+        destination: ./_site
+        verbose: false
+    - name: Add map downloads
+      shell: bash
+      env:
+        BASE: ${{ inputs.base }}
+      run: |
+        sudo apt-get update -qq && sudo apt-get install -y -qq pngquant
+        sudo chown -R "$USER" _site
+        python3 .github/scripts/map_downloads.py _site "$BASE"
+    - name: Check pages, links and images
+      shell: bash
+      env:
+        BASE: ${{ inputs.base }}
+      run: python3 .github/scripts/check_site.py _site "$BASE"
