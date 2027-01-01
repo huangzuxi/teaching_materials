@@ -43,6 +43,17 @@ script: https://script.google.com/macros/s/AKfycbxaUy-rQ1VyaPQES5VIFIl6prE7T69Dh
     <input id="c-extra" name="extra" tabindex="-1" autocomplete="off">
   </div>
   <div class="wide problem" role="alert"></div>
+  <div class="wide question" role="group" tabindex="-1" aria-labelledby="c-question" aria-describedby="c-question-note" hidden>
+    <p id="c-question">This email address has been used here with a different name. Did you send the earlier message?</p>
+    <div>
+      <button type="button" value="yes">Yes, that was me</button>
+      <button type="button" value="no">No, that wasn’t me</button>
+    </div>
+    <div id="c-question-note">
+      <p>If yes, your message keeps the earlier reference number. If no, or if you close this page, it’s sent with a new one.</p>
+      <p>To fix your name or email, change it above and send again.</p>
+    </div>
+  </div>
   <div class="wide send">
     <button type="submit" disabled>Send message</button>
     <small role="status">Your message is emailed to me. It isn’t published on this website.</small>
