@@ -3,6 +3,8 @@
 # list of merged pull requests, and four ZIPs made by package_release.py: two for
 # Windows and two for everything else, with original or smaller maps.
 #
+# A letter after the number, such as 0.3.0a, publishes it as a pre-release.
+#
 # If the top version already has a release, this does nothing.
 name: Release
 
@@ -48,8 +50,12 @@ jobs:
           python3 .github/scripts/package_release.py "$version" "$RUNNER_TEMP/downloads"
           cat "$RUNNER_TEMP/downloads/downloads.md" >> "$RUNNER_TEMP/notes.md"
 
+          prerelease=()
+          if [[ "$version" == *[a-z] ]]; then prerelease=(--prerelease); fi
+
           gh release create "$version" "$RUNNER_TEMP"/downloads/*.zip \
             --target "$GITHUB_SHA" \
             --title "$title" \
+            "${prerelease[@]}" \
             --notes-file "$RUNNER_TEMP/notes.md" \
             --generate-notes

@@ -5,6 +5,7 @@
 .s-economics{--c:#7a1f4b;--mid:#96506f;--soft:#f8eaf1}
 .s-computing{--c:#47389c;--mid:#6a5cb8;--soft:#eeebf9}
 .s-accounting{--c:#0f4c5c;--mid:#356b78;--soft:#e4f0f3}
+.s-mathematics,.s-foundation,.s-general,.s-methods,.s-specialist{--c:#1e5b3a;--mid:#3f7a58;--soft:#e6f3ea}
 *{box-sizing:border-box}
 html{scroll-padding-top:6rem;-webkit-text-size-adjust:100%}
 body{margin:0;font:400 1.0625rem/1.6 Figtree,system-ui,sans-serif;color:var(--ink);background:#fff}
@@ -196,7 +197,7 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 
 /* Home page: the Year 7 to 12 pathway */
 .intro{padding-block:clamp(2.25rem,6vw,4.25rem) clamp(1.5rem,4vw,2.5rem);display:grid;grid-template-columns:1.25fr 1fr;gap:2rem 4rem;align-items:center}
-.pictures{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.pictures{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}
 .pictures div{background:color-mix(in srgb,var(--mid) 24%,#fff);border-radius:.75rem;padding:1rem 1.1rem}
 .pictures img{display:block;width:100%;height:auto}
 .intro h1{font-size:clamp(2.1rem,1.3rem + 3.4vw,3.9rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;color:var(--navy);margin:0 0 1rem}
@@ -225,7 +226,14 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 .t-computing .s-computing li:nth-child(2) .step{margin-right:.35rem;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,var(--tip) 50%)}
 .t-computing .s-computing li:is(:nth-child(3),:nth-child(5)) .step{padding-left:1.1rem;clip-path:polygon(0 0,calc(100% - var(--tip)) 0,100% 50%,calc(100% - var(--tip)) 100%,0 100%)}
 .s-accounting li:last-child .step,.t-computing .s-computing li:is(:nth-child(4),:nth-child(6)) .step{margin-right:0}
+/* Mathematics has a full row, then the four VCE studies below it */
+.t-mathematics{grid-template:none/1fr 1fr;gap:1.75rem 2.5rem}
+.t-mathematics .leg{display:block;grid-row:auto}
+.t-mathematics .s-mathematics{grid-column:1/-1}
+.t-mathematics .step{min-height:5.2rem}
+.t-mathematics li:last-child .step{margin-right:0}
 .home-map{max-width:73rem;padding-block:4.5rem 4rem}
+.home-map h2+p+p+h2{margin-top:3.5rem}
 .home-map h2{color:var(--navy)}
 
 .foot{background:var(--navy);color:#dbe4ee;font-size:.98rem;padding-block:2.5rem 3rem}
@@ -272,7 +280,6 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
   .panel-nav .site a{font-weight:700;font-size:1.1rem}
   .foot-cols{grid-template-columns:1fr 1fr}
   .intro{grid-template-columns:1fr}
-  .pictures{grid-template-columns:repeat(4,1fr)}
   .track{display:block}
   .leg{display:block}
   .leg+.leg{margin-top:1.5rem}
@@ -283,7 +290,7 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
   .step,.leg .step.step.step.step{min-height:0;margin:0;padding:.8rem 1rem;clip-path:none;border-radius:.4rem}
   .step span{padding:0}
   .foot-cols{grid-template-columns:1fr}
-  .pictures{grid-template-columns:1fr 1fr}
+  .pictures div{padding:.6rem}
   .band-row img{display:none}
   .map img{width:56rem;max-width:none}
 }

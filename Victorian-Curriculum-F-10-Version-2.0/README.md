@@ -2,3 +2,4 @@
 
 - [Digital Technologies](Digital-Technologies/README.md)
 - [Humanities](Humanities/README.md)
+- [Mathematics](Mathematics/README.md)
