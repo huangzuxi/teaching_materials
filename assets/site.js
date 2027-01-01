@@ -1,15 +1,6 @@
 (function () {
   'use strict';
 
-  // Email link: the address is stored encoded and only put together on click, so simple spam bots can't read it.
-  document.querySelectorAll('.email[data-to]').forEach(function (p) {
-    p.hidden = false;
-    p.querySelector('button').addEventListener('click', function () {
-      var to = atob(p.dataset.to).split('').reverse().join('');
-      location.href = 'mailto:' + to + '?subject=' + encodeURIComponent(p.dataset.subject);
-    });
-  });
-
   // Maps: let wide images scroll on phones and open at full size.
   document.querySelectorAll('.prose img').forEach(function (img) {
     var map = document.createElement('div'), view = document.createElement('div'), link = document.createElement('a');
