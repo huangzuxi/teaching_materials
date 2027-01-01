@@ -51,4 +51,4 @@ This is not a VCAA website. The topic lists and maps are teaching summaries.
 
 ## Download or report a problem
 
-You can [download all the materials](https://github.com/hzxhzc/teaching_materials/releases) as a ZIP file, or [report a problem](https://github.com/hzxhzc/teaching_materials/issues) on GitHub.
+You can [download all the materials](https://github.com/hzxhzc/teaching_materials/releases) as a ZIP file, with separate ones for Windows and for everything else, or [report a problem](https://github.com/hzxhzc/teaching_materials/issues) on GitHub.

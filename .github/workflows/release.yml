@@ -1,6 +1,7 @@
 # Publishes a release when a new version is added to the top of CHANGELOG.md
-# and merged into main. The release gets the notes from the changelog and GitHub's
-# list of merged pull requests. GitHub adds a ZIP of all the files itself.
+# and merged into main. The release gets the notes from the changelog, GitHub's
+# list of merged pull requests, and four ZIPs made by package_release.py: two for
+# Windows and two for everything else, with original or smaller maps.
 #
 # If the top version already has a release, this does nothing.
 name: Release
@@ -43,7 +44,11 @@ jobs:
             exit 1
           fi
 
-          gh release create "$version" \
+          sudo apt-get update -qq && sudo apt-get install -y -qq pngquant
+          python3 .github/scripts/package_release.py "$version" "$RUNNER_TEMP/downloads"
+          cat "$RUNNER_TEMP/downloads/downloads.md" >> "$RUNNER_TEMP/notes.md"
+
+          gh release create "$version" "$RUNNER_TEMP"/downloads/*.zip \
             --target "$GITHUB_SHA" \
             --title "$title" \
             --notes-file "$RUNNER_TEMP/notes.md" \
