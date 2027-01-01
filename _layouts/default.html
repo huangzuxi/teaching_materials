@@ -51,7 +51,7 @@
       </details>
       {%- endfor %}
       <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
-      <a href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact me <small>Message or report</small></a>
+      <a href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact me</a>
     </nav>
     <form class="search" role="search" data-index="{{ '/search.json' | relative_url }}?v={{ site.time | date: '%s' }}" data-base="{{ site.baseurl }}">
       <input id="search" type="search" placeholder="Search topics and codes" aria-label="Search topics and codes" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list">
@@ -91,7 +91,7 @@
     </li>
     {%- endfor %}
     <li class="site"><a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a></li>
-    <li class="site"><a href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact me <small>Message or report</small></a></li>
+    <li class="site"><a href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact me</a></li>
   </ul>
 </nav>
 {%- endcapture %}
