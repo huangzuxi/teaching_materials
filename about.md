@@ -13,7 +13,9 @@ I have a background in digital technologies, and I wanted to put it to good use 
 
 Sharing matters to me too. Good materials are more useful when they don't stay on one person's computer, so everything here is open for the teaching community to look through and download.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/zuxi-huang-436385232).
+## Connect and share
+
+Feel free to [connect with me on LinkedIn](https://www.linkedin.com/in/zuxi-huang-436385232), whether you have a question, an idea or feedback on the materials. If you find something useful here, please share it with other teachers too.
 
 ## What is included
 
