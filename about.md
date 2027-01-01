@@ -14,6 +14,10 @@ I have a background in digital technologies, and I wanted to put it to good use 
 
 Sharing matters to me too. Good materials are more useful when they don't stay on one person's computer, so everything here is open for the teaching community to look through and download.
 
+## About Contributor
+
+Hi, I'm Jacky Huang, a pre-service teacher in the first year of my Master of Teaching in Secondary Education at the University of Melbourne.
+
 ## Connect and share
 
 Have a question, an idea or feedback on the materials? Feel free to [send me a message]({{ "/contact/" | relative_url }}). If you find something useful here, please share it with other teachers too.
