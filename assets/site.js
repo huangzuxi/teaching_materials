@@ -169,6 +169,30 @@
   });
   document.addEventListener('pointerdown', function (e) { closeDrops(e.target.closest('.drop, .map-menu')); });
 
+  // Display menu. The choice is kept in this browser; setDisplay, in the page's head, applies it.
+  var display = document.querySelector('.display'), contrast = display.querySelector('[type=checkbox]');
+  function showDisplay() {
+    var theme = setDisplay().theme || '';
+    display.querySelectorAll('[type=radio]').forEach(function (r) { r.checked = r.value === theme; });
+    contrast.checked = document.documentElement.dataset.contrast === 'more';
+  }
+  display.addEventListener('change', function (e) {
+    var box = e.target, value = box === contrast ? (box.checked ? 'more' : 'normal') : box.value;
+    try {
+      if (value) localStorage.setItem(box.name, value); else localStorage.removeItem(box.name);
+      showDisplay();
+    } catch (error) { // Storage is blocked, so the choice lasts for this page only.
+      if (box === contrast) document.documentElement.dataset.contrast = value;
+      else if (value) document.documentElement.dataset.theme = value;
+      else showDisplay();
+    }
+  });
+  ['(prefers-color-scheme: dark)', '(prefers-contrast: more)'].forEach(function (q) { matchMedia(q).addEventListener('change', showDisplay); });
+  window.addEventListener('storage', showDisplay); // Changed in another tab
+  window.addEventListener('pageshow', showDisplay); // Also after the Back button
+  display.addEventListener('toggle', function () { if (display.open && document.body.classList.contains('menu-open')) setMenu(false); });
+  showDisplay();
+
   // On this page: a list of headings for longer pages.
   var grid = document.querySelector('.with-panel'), text = document.querySelector('.prose:not(.js-sections)');
   var heads = grid && text ? Array.prototype.filter.call(text.querySelectorAll('h2, h3'), function (h) { return h.id; }) : [];

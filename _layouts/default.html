@@ -14,7 +14,19 @@
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
-<script>document.documentElement.className = "js"</script>
+<script>
+// Set the colours before the page shows, so it doesn't flash. The Display menu in site.js calls setDisplay again.
+document.documentElement.className = "js";
+function setDisplay() {
+  var saved = {}, root = document.documentElement.dataset;
+  function device(query) { return matchMedia(query).matches; }
+  try { saved = { theme: localStorage.getItem("display-theme"), contrast: localStorage.getItem("display-contrast") }; } catch (e) {}
+  root.theme = saved.theme || (device("(prefers-color-scheme: dark)") ? "dark" : "light");
+  root.contrast = saved.contrast || (device("(prefers-contrast: more)") ? "more" : "normal");
+  return saved;
+}
+setDisplay();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {%- capture full_title -%}
   {%- if page.home -%}{{ site.title }} for Years 7 to 12
@@ -64,6 +76,18 @@
       <div id="results" class="results" role="listbox" aria-label="Search results" hidden></div>
       <p class="sr" role="status"></p>
     </form>
+    <details class="drop display">
+      <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><span>Display</span></summary>
+      <div>
+        <fieldset>
+          <legend>Colour mode</legend>
+          <label><input type="radio" name="display-theme" value=""><span>Auto <small>Matches your device</small></span></label>
+          <label><input type="radio" name="display-theme" value="light">Light</label>
+          <label><input type="radio" name="display-theme" value="dark">Dark</label>
+        </fieldset>
+        <label><input type="checkbox" name="display-contrast"><span>High contrast <small>Stronger colours and outlines</small></span></label>
+      </div>
+    </details>
     <button class="menu" type="button" aria-expanded="false" aria-controls="panel">Menu</button>
   </div>
 </header>
