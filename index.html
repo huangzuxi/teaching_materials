@@ -3,8 +3,13 @@ home: true
 title: Teaching materials
 ---
 <section class="intro wrap">
+  <div>
   <h1>Find your subject and year level</h1>
   <p>Curriculum outlines, maps and teaching materials for Victorian secondary schools. Follow a subject from Year 7 to the end of the Victorian Certificate of Education (VCE), and choose any step to open it.</p>
+  </div>
+  <div class="pictures">
+    {%- for s in site.data.navigation %}<div class="s-{{ s.key }}"><img src="{{ s.image | relative_url }}" alt="" width="360" height="220"></div>{% endfor -%}
+  </div>
 </section>
 
 <section class="wrap tracks" aria-label="Subjects from Year 7 to Year 12">

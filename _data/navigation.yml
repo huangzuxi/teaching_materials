@@ -1,8 +1,10 @@
-# The tabs on the website. When you add, rename or remove a unit, area of study or
-# year level folder, change it here too. Paths start and end with a slash.
+# The navigation on the website. When you add, rename or remove a unit, area of study or
+# year level folder, change it here too: the tabs, navigation panel, home page and footer use it. Paths start and end with a slash.
 
 - name: Digital Technologies
   key: digital
+  image: /assets/images/digital-technologies.svg
+  vcaa: https://f10.vcaa.vic.edu.au/learning-areas/technologies/digital-technologies/introduction
   stage: Years 7 to 10
   path: /Victorian-Curriculum-F-10-Version-2.0/Digital-Technologies/
   sections:
@@ -28,6 +30,8 @@
           path: /Victorian-Curriculum-F-10-Version-2.0/Digital-Technologies/Levels-9-and-10/Year-10/
 - name: Economics and Business
   key: economics
+  image: /assets/images/economics-and-business.svg
+  vcaa: https://f10.vcaa.vic.edu.au/learning-areas/humanities/economics-and-business/introduction
   stage: Years 7 to 10
   path: /Victorian-Curriculum-F-10-Version-2.0/Humanities/Economics-and-Business/
   sections:
@@ -53,6 +57,8 @@
           path: /Victorian-Curriculum-F-10-Version-2.0/Humanities/Economics-and-Business/Levels-9-and-10/Year-10/
 - name: Applied Computing
   key: computing
+  image: /assets/images/applied-computing.svg
+  vcaa: https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/applied-computing/applied-computing
   stage: VCE
   path: /Victorian-Certificate-of-Education/Applied-Computing/
   sections:
@@ -118,6 +124,8 @@
           path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-4-Software-Development/AOS-2-Cyber-Security-Secure-Software-Development-Practices/
 - name: Accounting
   key: accounting
+  image: /assets/images/accounting.svg
+  vcaa: https://www.vcaa.vic.edu.au/curriculum/vce-curriculum/vce-study-designs/accounting/accounting
   stage: VCE
   path: /Victorian-Certificate-of-Education/Accounting/
   sections:
