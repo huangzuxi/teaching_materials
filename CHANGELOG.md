@@ -2,10 +2,11 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with a ZIP of all the files.
 
-## 0.1.10: Centred map and About page
+## 0.1.10: Centred pages and full-width footer
 
 - **Home page:** the Year 7 to 12 progression map is now centred.
 - **About page:** "About this site" is now just "About", on the page and in the menus, and its text is centred on the page.
+- **Footer:** it now uses the full width of the window, in line with the menu bar.
 
 No lesson materials are included yet.
 
