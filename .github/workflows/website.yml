@@ -1,7 +1,7 @@
 # Builds the website, checks it, and publishes it to
-# https://hzxhzc.github.io/teaching_materials/
+# https://huangzuxi.github.io/teaching_materials/
 # with a preview of the developing branch at
-# https://hzxhzc.github.io/teaching_materials/preview/
+# https://huangzuxi.github.io/teaching_materials/preview/
 #
 # - Pull request into main: build and check only. Nothing is published.
 #   release-number.yml checks the release number separately.

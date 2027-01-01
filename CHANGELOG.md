@@ -1,6 +1,11 @@
 # Changelog
 
-Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else. A letter after the number, such as `0.3.0a`, makes it a pre-release.
+Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/huangzuxi/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else. A letter after the number, such as `0.3.0a`, makes it a pre-release.
+
+## 0.3.4: New home for the project
+
+- **New address:** the project has moved to a GitHub organisation, so the website is now at https://huangzuxi.github.io/teaching_materials/. The old website address no longer works, so please update any bookmarks.
+- **Links:** every link to the website, downloads and problem reports now uses the new address, including the credit line in the licence section.
 
 ## 0.3.3: About the contributor
 
@@ -34,7 +39,7 @@ This is a pre-release.
 - **Website:** each VCE subject has its own place in the menu and footer, and its own row on the home page beside Years 7 to 10 Mathematics.
 - **Progression maps:** the home page has a drop-down menu for choosing which Year 7 to 12 map to download: every subject on one map, or one subject at a time. Each comes as the original or a smaller file.
 - **Colours:** each VCE mathematics subject has its own colour on the website and its maps.
-- **Preview:** the newest version that isn’t published yet can now be seen at https://hzxhzc.github.io/teaching_materials/preview/. Every page there is marked as a preview.
+- **Preview:** the newest version that isn’t published yet can now be seen at https://huangzuxi.github.io/teaching_materials/preview/. Every page there is marked as a preview.
 
 No lesson materials are included yet.
 
@@ -159,13 +164,13 @@ No lesson materials are included yet.
 
 ## 0.1.3: Website link in the README
 
-- **Main README:** a link at the top opens the website, https://hzxhzc.github.io/teaching_materials/.
+- **Main README:** a link at the top opens the website, https://huangzuxi.github.io/teaching_materials/.
 
 No lesson materials are included yet.
 
 ## 0.1.2: Navigation, search and curriculum menus
 
-This release turns https://hzxhzc.github.io/teaching_materials/ into a complete website.
+This release turns https://huangzuxi.github.io/teaching_materials/ into a complete website.
 
 ### What is new
 
@@ -182,7 +187,7 @@ No lesson materials are included yet. The maps and topic lists are teaching summ
 
 ## 0.1.1: Redesigned website
 
-This release adds a redesigned website for the teaching materials: https://hzxhzc.github.io/teaching_materials/
+This release adds a redesigned website for the teaching materials: https://huangzuxi.github.io/teaching_materials/
 
 ### What is new
 

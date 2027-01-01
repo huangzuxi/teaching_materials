@@ -15,7 +15,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 SITE = Path(sys.argv[1]).resolve()
 BASE = sys.argv[2].rstrip("/") + "/"
-HOST = "https://hzxhzc.github.io"
+HOST = "https://huangzuxi.github.io"
 
 
 class Page(HTMLParser):

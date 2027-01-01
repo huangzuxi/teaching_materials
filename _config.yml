@@ -1,9 +1,9 @@
-# Settings for the website at https://hzxhzc.github.io/teaching_materials/
+# Settings for the website at https://huangzuxi.github.io/teaching_materials/
 # .github/workflows/website.yml rebuilds the site from the README files on every change to main.
 title: Teaching materials
 description: Teaching materials for Victorian secondary schools (Years 7 to 12), organised by curriculum and subject.
 lang: en-AU
-url: https://hzxhzc.github.io
+url: https://huangzuxi.github.io
 baseurl: /teaching_materials
 
 # The site has its own layout and styles, so GitHub's default theme isn't needed.
