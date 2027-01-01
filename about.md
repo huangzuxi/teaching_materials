@@ -1,6 +1,7 @@
 ---
 title: About
 permalink: /about/
+centred: true
 ---
 
 This site holds teaching materials for Victorian secondary schools, from Year 7 to Year 12. It is organised the same way as the curriculum, so you can go straight to the unit, area of study or year level you are teaching.
