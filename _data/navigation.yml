@@ -1,0 +1,166 @@
+# The tabs on the website. When you add, rename or remove a unit, area of study or
+# year level folder, change it here too. Paths start and end with a slash.
+
+- name: Digital Technologies
+  key: digital
+  stage: Years 7 to 10
+  path: /Victorian-Curriculum-F-10-Version-2.0/Digital-Technologies/
+  sections:
+    - name: Levels 7 and 8
+      title: ""
+      path: /Victorian-Curriculum-F-10-Version-2.0/Digital-Technologies/Levels-7-and-8/
+      pages:
+        - name: Year 7
+          title: ""
+          path: /Victorian-Curriculum-F-10-Version-2.0/Digital-Technologies/Levels-7-and-8/Year-7/
+        - name: Year 8
+          title: ""
+          path: /Victorian-Curriculum-F-10-Version-2.0/Digital-Technologies/Levels-7-and-8/Year-8/
+    - name: Levels 9 and 10
+      title: ""
+      path: /Victorian-Curriculum-F-10-Version-2.0/Digital-Technologies/Levels-9-and-10/
+      pages:
+        - name: Year 9
+          title: ""
+          path: /Victorian-Curriculum-F-10-Version-2.0/Digital-Technologies/Levels-9-and-10/Year-9/
+        - name: Year 10
+          title: ""
+          path: /Victorian-Curriculum-F-10-Version-2.0/Digital-Technologies/Levels-9-and-10/Year-10/
+- name: Economics and Business
+  key: economics
+  stage: Years 7 to 10
+  path: /Victorian-Curriculum-F-10-Version-2.0/Humanities/Economics-and-Business/
+  sections:
+    - name: Levels 7 and 8
+      title: ""
+      path: /Victorian-Curriculum-F-10-Version-2.0/Humanities/Economics-and-Business/Levels-7-and-8/
+      pages:
+        - name: Year 7
+          title: ""
+          path: /Victorian-Curriculum-F-10-Version-2.0/Humanities/Economics-and-Business/Levels-7-and-8/Year-7/
+        - name: Year 8
+          title: ""
+          path: /Victorian-Curriculum-F-10-Version-2.0/Humanities/Economics-and-Business/Levels-7-and-8/Year-8/
+    - name: Levels 9 and 10
+      title: ""
+      path: /Victorian-Curriculum-F-10-Version-2.0/Humanities/Economics-and-Business/Levels-9-and-10/
+      pages:
+        - name: Year 9
+          title: ""
+          path: /Victorian-Curriculum-F-10-Version-2.0/Humanities/Economics-and-Business/Levels-9-and-10/Year-9/
+        - name: Year 10
+          title: ""
+          path: /Victorian-Curriculum-F-10-Version-2.0/Humanities/Economics-and-Business/Levels-9-and-10/Year-10/
+- name: Applied Computing
+  key: computing
+  stage: VCE
+  path: /Victorian-Certificate-of-Education/Applied-Computing/
+  sections:
+    - name: Unit 1
+      title: "Applied computing"
+      path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-1-Applied-Computing/
+      pages:
+        - name: Area of Study 1
+          title: "Data analysis"
+          path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-1-Applied-Computing/AOS-1-Data-Analysis/
+        - name: Area of Study 2
+          title: "Programming"
+          path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-1-Applied-Computing/AOS-2-Programming/
+    - name: Unit 2
+      title: "Applied computing"
+      path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-2-Applied-Computing/
+      pages:
+        - name: Area of Study 1
+          title: "Innovative solutions"
+          path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-2-Applied-Computing/AOS-1-Innovative-Solutions/
+        - name: Area of Study 2
+          title: "Cyber security"
+          path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-2-Applied-Computing/AOS-2-Cyber-Security/
+    - name: Unit 3 Data Analytics
+      title: "Data analytics"
+      path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-3-Data-Analytics/
+      pages:
+        - name: Area of Study 1
+          title: "Data analytics"
+          path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-3-Data-Analytics/AOS-1-Data-Analytics/
+        - name: Area of Study 2
+          title: "Data analytics: analysis and design"
+          path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-3-Data-Analytics/AOS-2-Data-Analytics-Analysis-and-Design/
+    - name: Unit 4 Data Analytics
+      title: "Data analytics"
+      path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-4-Data-Analytics/
+      pages:
+        - name: Area of Study 1
+          title: "Data analytics: development and evaluation"
+          path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-4-Data-Analytics/AOS-1-Data-Analytics-Development-and-Evaluation/
+        - name: Area of Study 2
+          title: "Cyber security: data security"
+          path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-4-Data-Analytics/AOS-2-Cyber-Security-Data-Security/
+    - name: Unit 3 Software Development
+      title: "Software development"
+      path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-3-Software-Development/
+      pages:
+        - name: Area of Study 1
+          title: "Software development: programming"
+          path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-3-Software-Development/AOS-1-Software-Development-Programming/
+        - name: Area of Study 2
+          title: "Software development: analysis and design"
+          path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-3-Software-Development/AOS-2-Software-Development-Analysis-and-Design/
+    - name: Unit 4 Software Development
+      title: "Software development"
+      path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-4-Software-Development/
+      pages:
+        - name: Area of Study 1
+          title: "Software development: development and evaluation"
+          path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-4-Software-Development/AOS-1-Software-Development-Development-and-Evaluation/
+        - name: Area of Study 2
+          title: "Cyber security: secure software development practices"
+          path: /Victorian-Certificate-of-Education/Applied-Computing/Unit-4-Software-Development/AOS-2-Cyber-Security-Secure-Software-Development-Practices/
+- name: Accounting
+  key: accounting
+  stage: VCE
+  path: /Victorian-Certificate-of-Education/Accounting/
+  sections:
+    - name: Unit 1
+      title: "The role of accounting in business"
+      path: /Victorian-Certificate-of-Education/Accounting/Unit-1-The-Role-of-Accounting-in-Business/
+      pages:
+        - name: Area of Study 1
+          title: "The role of accounting"
+          path: /Victorian-Certificate-of-Education/Accounting/Unit-1-The-Role-of-Accounting-in-Business/AOS-1-The-Role-of-Accounting/
+        - name: Area of Study 2
+          title: "Recording financial data and reporting accounting information for a service business"
+          path: /Victorian-Certificate-of-Education/Accounting/Unit-1-The-Role-of-Accounting-in-Business/AOS-2-Recording-Financial-Data-and-Reporting-Accounting-Information-for-a-Service-Business/
+    - name: Unit 2
+      title: "Accounting and decision-making for a trading business"
+      path: /Victorian-Certificate-of-Education/Accounting/Unit-2-Accounting-and-Decision-Making-for-a-Trading-Business/
+      pages:
+        - name: Area of Study 1
+          title: "Accounting for and managing inventory"
+          path: /Victorian-Certificate-of-Education/Accounting/Unit-2-Accounting-and-Decision-Making-for-a-Trading-Business/AOS-1-Accounting-for-and-Managing-Inventory/
+        - name: Area of Study 2
+          title: "Accounting for and managing accounts receivable and accounts payable"
+          path: /Victorian-Certificate-of-Education/Accounting/Unit-2-Accounting-and-Decision-Making-for-a-Trading-Business/AOS-2-Accounting-for-and-Managing-Accounts-Receivable-and-Accounts-Payable/
+        - name: Area of Study 3
+          title: "Accounting for and managing non-current assets"
+          path: /Victorian-Certificate-of-Education/Accounting/Unit-2-Accounting-and-Decision-Making-for-a-Trading-Business/AOS-3-Accounting-for-and-Managing-Non-Current-Assets/
+    - name: Unit 3
+      title: "Financial accounting for a trading business"
+      path: /Victorian-Certificate-of-Education/Accounting/Unit-3-Financial-Accounting-for-a-Trading-Business/
+      pages:
+        - name: Area of Study 1
+          title: "Recording and analysing financial data"
+          path: /Victorian-Certificate-of-Education/Accounting/Unit-3-Financial-Accounting-for-a-Trading-Business/AOS-1-Recording-and-Analysing-Financial-Data/
+        - name: Area of Study 2
+          title: "Preparing and interpreting accounting reports"
+          path: /Victorian-Certificate-of-Education/Accounting/Unit-3-Financial-Accounting-for-a-Trading-Business/AOS-2-Preparing-and-Interpreting-Accounting-Reports/
+    - name: Unit 4
+      title: "Recording, reporting, budgeting and decision-making"
+      path: /Victorian-Certificate-of-Education/Accounting/Unit-4-Recording-Reporting-Budgeting-and-Decision-Making/
+      pages:
+        - name: Area of Study 1
+          title: "Extension of recording and reporting"
+          path: /Victorian-Certificate-of-Education/Accounting/Unit-4-Recording-Reporting-Budgeting-and-Decision-Making/AOS-1-Extension-of-Recording-and-Reporting/
+        - name: Area of Study 2
+          title: "Budgeting and decision-making"
+          path: /Victorian-Certificate-of-Education/Accounting/Unit-4-Recording-Reporting-Budgeting-and-Decision-Making/AOS-2-Budgeting-and-Decision-Making/
