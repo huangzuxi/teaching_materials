@@ -39,9 +39,16 @@
 <header class="top">
   <div class="wrap top-row">
     <a class="brand" href="{{ '/' | relative_url }}"{% if page.home %} aria-current="page"{% endif %}>{{ site.title }}</a>
-    <nav class="subjects" aria-label="Subjects">
-      {%- for s in site.data.navigation %}
-      <a class="s-{{ s.key }}" href="{{ s.path | relative_url }}"{% if s == subject %} aria-current="{% if section %}true{% else %}page{% endif %}"{% endif %}>{{ s.name }} <small>{{ s.stage }}</small></a>
+    <nav class="menubar" aria-label="Main">
+      {%- for c in site.data.curricula %}
+      <details class="drop{% if subject.curriculum == c.name %} current{% endif %}">
+        <summary><span>{{ c.name }} <small>{{ c.years }}</small></span></summary>
+        <ul>
+          {%- for s in site.data.navigation %}{% if s.curriculum == c.name %}
+          <li class="s-{{ s.key }}"><a href="{{ s.path | relative_url }}"{% if s == subject %} aria-current="{% if section %}true{% else %}page{% endif %}"{% endif %}><img src="{{ s.image | relative_url }}" alt="" width="360" height="220">{{ s.name }}</a></li>
+          {%- endif %}{% endfor %}
+        </ul>
+      </details>
       {%- endfor %}
       <a class="s-none" href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About <small>This site</small></a>
     </nav>
@@ -56,13 +63,16 @@
 </header>
 
 {% comment %}
-  One panel does two jobs. On wide screens it shows the current subject, because the tabs above
-  switch subject. On small screens it opens from the Menu button and lists every subject.
+  One panel does two jobs. On wide screens it shows the current subject, because the menu bar
+  above switches subject. On small screens it opens from the Menu button and lists every subject.
 {% endcomment %}
 {%- capture panel -%}
 <nav id="panel" class="panel-nav" aria-label="Units and year levels">
   <ul>
     {%- for s in site.data.navigation %}
+    {%- if s.curriculum != group %}{% assign group = s.curriculum %}
+    <li class="group">{{ group }}</li>
+    {%- endif %}
     <li class="subject s-{{ s.key }}{% if s == subject %} open{% endif %}">
       <div class="row"><a href="{{ s.path | relative_url }}"{% if s == subject and section == nil %} aria-current="page"{% endif %}>{{ s.name }} <small>{{ s.stage }}</small></a></div>
       <ul>
@@ -186,7 +196,10 @@
     </section>
     <section>
       <h2>Official curriculum (VCAA)</h2>
-      <ul>{% for s in site.data.navigation %}<li><a href="{{ s.vcaa }}">{{ s.name }}{% if s.stage == "VCE" %} study design{% else %} curriculum{% endif %}</a></li>{% endfor %}</ul>
+      {%- for c in site.data.curricula %}
+      <h3>{{ c.name }}</h3>
+      <ul>{% for s in site.data.navigation %}{% if s.curriculum == c.name %}<li><a href="{{ s.vcaa }}">{{ s.name }}</a></li>{% endif %}{% endfor %}</ul>
+      {%- endfor %}
     </section>
     <section>
       <h2>This site</h2>
