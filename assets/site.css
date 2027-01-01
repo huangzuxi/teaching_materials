@@ -311,7 +311,8 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 .foot p a{display:inline;padding:0;text-underline-offset:.18em}
 .country{margin-top:2rem}
 .country::before{content:"";display:block;border-top:1px solid var(--foot-line);margin-bottom:1.5rem}
-.country p{max-width:none}
+.country p,.foot .licence p{max-width:none}
+.licence{margin-top:1.25rem}
 .foot h3{font-size:.98rem;font-weight:700;color:#dbe4ee;margin:.35rem 0 .2rem}
 .foot h3+ul{padding-left:.8rem;border-left:2px solid var(--foot-line)}
 .foot ul+h3{margin-top:.9rem}
