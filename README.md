@@ -30,7 +30,7 @@ Read across each row to see how the Victorian Curriculum F–10 Version 2.0 subj
 
 ## About me
 
-Hi, I'm Nick Huang, a pre-service teacher in the second year of my Master of Teaching in Secondary Education at Monash University.
+Hi, I'm Nick Huang, a pre-service teacher in the second year of my Master of Teaching in Secondary Education at Monash University. My teaching methods are Accounting and Digital Technologies.
 
 I have a background in digital technologies, and I wanted to put it to good use in my teaching. I made this project to bring teaching materials together in one place, organised by curriculum, subject and year level, so they're easy to find and use.
 
