@@ -1,0 +1,38 @@
+# Checks a pull request into main. Nothing is published.
+#
+# The two checks run side by side, to save time. They are not repeated after a
+# merge, apart from building the website, which website.yml does to publish it.
+name: Check pull request
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# A newer change to the same pull request replaces a check that is still running.
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  website:
+    name: Build and check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v7
+      - name: Build and check the website
+        uses: ./.github/actions/build-website
+
+  downloads:
+    name: Check the downloads
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v7
+      - name: Check the release downloads can be made
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq pngquant
+          python3 .github/scripts/package_release.py test "$RUNNER_TEMP/downloads"

@@ -1,5 +1,6 @@
 # Builds the website from the files that are checked out, and checks it.
-# website.yml uses this for the published website and for the preview.
+# website.yml uses this for the published website and for the preview, and
+# check-pull-request.yml uses it to check a pull request.
 name: Build the website
 description: Builds the website into _site, adds the map downloads, and checks every page and link.
 inputs:
