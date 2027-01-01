@@ -25,7 +25,7 @@ Read across each row to see how the Victorian Curriculum F–10 Version 2.0 subj
 
 ## Licence
 
-You are welcome to use, share and adapt my materials for free, as long as it is not for commercial use. My work is © Nick Huang and licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). Please:
+You are welcome to use, share and adapt my materials for free, as long as it is not for commercial use. My work is © Nick Huang and licensed under [Creative Commons Attribution-NonCommercial 3.0 Australia (CC BY-NC 3.0 AU)](https://creativecommons.org/licenses/by-nc/3.0/au/). Please:
 
 - **Give credit** and link to the licence.
 - **Say if you changed anything.**
@@ -33,7 +33,7 @@ You are welcome to use, share and adapt my materials for free, as long as it is 
 
 You can copy this credit line:
 
-> Teaching materials by Nick Huang, https://hzxhzc.github.io/teaching_materials/, licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
+> Teaching materials by Nick Huang, https://hzxhzc.github.io/teaching_materials/, licensed under CC BY-NC 3.0 AU (https://creativecommons.org/licenses/by-nc/3.0/au/).
 
 If you changed something, add "Adapted from" at the start.
 
