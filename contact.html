@@ -36,7 +36,7 @@ script: https://script.google.com/macros/s/AKfycbxaUy-rQ1VyaPQES5VIFIl6prE7T69Dh
   <div class="wide tick">
     <input id="c-file" name="hasFile" type="checkbox" aria-describedby="c-file-note">
     <label for="c-file">I have a screenshot or file to send</label>
-    <small id="c-file-note" class="file-note" role="status" hidden>You’ll get an automatic email. Please respond to it to include your attachment.</small>
+    <small id="c-file-note" class="file-note" role="status" hidden>You’ll get a confirmation email. Please respond to it to include your attachment.</small>
   </div>
   <div class="extra" aria-hidden="true">
     <label for="c-extra">Leave this box empty</label>
@@ -51,10 +51,12 @@ script: https://script.google.com/macros/s/AKfycbxaUy-rQ1VyaPQES5VIFIl6prE7T69Dh
 
 <section class="contact-sent" tabindex="-1" aria-labelledby="sent-title" hidden>
   <h3 id="sent-title">Message sent</h3>
-  <p>Thanks, I have your message. Your reference number is <strong class="ref"></strong>.</p>
-  <p class="replied">An automatic email is on its way to <strong class="to"></strong>. If you can’t see it, check your spam folder.</p>
-  <p class="not-replied">You won’t get an automatic email this time, but I’ll still see your message.</p>
+  <p>Thanks, your message has been received. Your reference number is <strong class="ref"></strong>.</p>
+  <p class="replied">A confirmation email is on its way to <strong class="to"></strong>. If you can’t see it, check your spam folder.</p>
+  <p class="had-one">You’ve already sent a message through this form in the last hour, so you won’t get another confirmation email for this one.</p>
+  <p class="not-replied">You won’t get a confirmation email this time, but I’ll still see your message.</p>
   <p class="file-replied"><strong>Your attachment:</strong> please respond to the email sent to you to include your attachment.</p>
+  <p class="file-had-one"><strong>Your attachment:</strong> please reply to the confirmation email you received earlier to include your attachment.</p>
   <p class="file-not-replied"><strong>Your attachment:</strong> please wait for my reply, then respond to it with your attachment.</p>
   <button type="button">Send another message</button>
 </section>

@@ -33,10 +33,12 @@
     function showSent(answer, data) {
       sent.querySelector('.ref').textContent = answer.ref;
       sent.querySelector('.to').textContent = data.email;
-      sent.querySelector('.replied').hidden = !answer.replied;
-      sent.querySelector('.not-replied').hidden = answer.replied;
-      sent.querySelector('.file-replied').hidden = !(data.hasFile && answer.replied);
-      sent.querySelector('.file-not-replied').hidden = !(data.hasFile && !answer.replied);
+      // Older versions of the script don't send hadOne, so the page then gives no reason.
+      var email = answer.replied ? 'replied' : answer.hadOne ? 'had-one' : 'not-replied';
+      ['replied', 'had-one', 'not-replied'].forEach(function (name) {
+        sent.querySelector('.' + name).hidden = name !== email;
+        sent.querySelector('.file-' + name).hidden = name !== email || !data.hasFile;
+      });
       form.hidden = true;
       sent.hidden = false;
       sent.focus();

@@ -1,6 +1,9 @@
 # The curricula on the menu bar, in order. Each subject in navigation.yml names one of these.
+# "lines" is the same name, split where it breaks on the menu bar on smaller laptops.
 
 - name: Victorian Curriculum 2.0
+  lines: [Victorian, Curriculum 2.0]
   years: Years 7 to 10
-- name: VCE
+- name: Victorian Certificate of Education
+  lines: [Victorian Certificate, of Education]
   years: Units 1 to 4
