@@ -270,6 +270,7 @@ body:has(.band) .top{--bar:var(--soft)}
 .prose img{display:block;width:100%;height:auto;aspect-ratio:auto 3400/2200;border-radius:var(--r-group)}
 .map{margin:1.25rem 0 2rem}
 .map>div{overflow-x:auto;border-radius:var(--r-group)}
+@media screen{.map img{min-width:54rem}} /* keeps the words on a map readable; narrower windows scroll it sideways */
 .map>a{margin-top:.9rem}
 .downloads{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:.6rem 0 0}
 .downloads a{white-space:nowrap}
@@ -405,7 +406,7 @@ body:has(.band) .top{--bar:var(--soft)}
   .pictures div{padding:.6rem}
   .band{padding-block:.75rem 1.5rem}
   .band-row img{display:none}
-  .map img{width:56rem;max-width:none}
+  .map img{width:57rem;max-width:none}
   .pager a{flex-basis:100%}
 }
 

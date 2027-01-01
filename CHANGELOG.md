@@ -5,8 +5,10 @@ Every merge into `main` needs a new version here. The newest version goes at the
 ## 0.5.1: Maps match the new look
 
 - **All 39 maps:** the concept, mind and progression maps now use the same colours, rounded groups and arrows as the website. What they say has not changed.
+- **Easier to read:** the words on every map are larger, following the text sizes in Apple's [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/typography). The maps are taller, not wider, and on a narrow window you scroll them sideways instead of the words shrinking.
+- **Concept maps:** result boxes now have square corners and a thicker outline, so they don't rely on colour alone.
 - **Progression maps:** each row is now one bar, with colour that deepens as the years go on, as on the home page.
-- **Mind maps:** labels such as "Area of Study 1" are larger and no longer in capitals, so they are easier to read.
+- **Mind maps:** labels such as "Area of Study 1" are no longer in capitals.
 
 ## 0.5.0: A clearer, calmer look
 
