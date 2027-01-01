@@ -75,6 +75,7 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 .contact .tick label{margin:0}
 .contact .tick small{grid-column:2;margin-top:.15rem}
 .contact .send{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem}
+.contact .send[hidden]{display:none}
 .contact .send small{flex:1 1 16rem;margin:0}
 .contact .send button{font:650 1.0625rem/1.3 Figtree,system-ui,sans-serif;color:#fff;background:var(--navy);border:0;border-radius:.45rem;padding:.8rem 1.6rem;cursor:pointer}
 .contact .send button:hover{background:var(--mid)}
@@ -86,6 +87,14 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 .contact .problem{padding:.9rem 1.1rem;background:#fff;border:1px solid #b3261e;border-left-width:5px;border-radius:.45rem}
 .contact .problem p{margin:0}
 .contact .problem p:first-child{font-weight:650;color:#8c1d18;margin-bottom:.35rem}
+.contact .question{padding:1.1rem;background:#fff;border:1px solid #f0a92b;border-left-width:5px;border-radius:.45rem}
+.contact .question p{margin:0}
+.contact .question>p{font-weight:650;color:var(--navy)}
+.contact .question>div:not([id]){display:flex;flex-wrap:wrap;gap:.75rem;margin:.9rem 0}
+.contact .question>[id] p{color:var(--muted);font-size:.95rem}
+.contact .question>[id] p+p{margin-top:.35rem}
+.contact .question button{flex:1 1 11rem;font:650 1.0625rem/1.3 Figtree,system-ui,sans-serif;color:var(--navy);background:#fff;border:2px solid var(--navy);border-radius:.45rem;padding:.7rem 1.2rem;cursor:pointer}
+.contact .question button:hover{background:var(--soft)}
 .contact-sent{margin-top:1.75rem;padding:clamp(1.1rem,4vw,2rem);background:var(--mist);border:1px solid var(--line);border-top:5px solid #2e7d4f;border-radius:.6rem}
 .contact-sent[hidden],.contact-sent [hidden]{display:none}
 .contact-sent:focus{outline:none}

@@ -2,6 +2,12 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else.
 
+## 0.2.3: Same address, different name
+
+- **Contact form:** if an email address was used before with a different name, the page now asks whether the earlier message was yours. If it was, your new message keeps the same reference number.
+
+No lesson materials are included yet.
+
 ## 0.2.2: Simpler Contact me menu item
 
 - **Menu:** the small "Message or report" line under "Contact me" is gone, on computers and phones.

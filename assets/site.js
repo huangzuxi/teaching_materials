@@ -4,6 +4,7 @@
   // Contact form: send to the script, and only say "Message sent" when it confirms that.
   document.querySelectorAll('form.contact').forEach(function (form) {
     var sent = document.querySelector('.contact-sent'), problem = form.querySelector('.problem'), button = form.querySelector('.send button');
+    var question = form.querySelector('.question'), asked = null;
     var box = form.elements, label = button.textContent, newId = function () { return Date.now() + '-' + Math.random(); }, id = newId();
     var problems = {
       check: 'Your message wasn’t sent. Please check each box and your email address, then try again.',
@@ -44,12 +45,40 @@
       sent.focus();
     }
 
+    // The script asks this, before sending anything, when the address was used earlier with a different name.
+    function ask(data) {
+      asked = data;
+      question.hidden = !data;
+      button.parentNode.hidden = !!data;
+      if (data) question.focus();
+    }
+    question.addEventListener('click', function (e) {
+      if (!e.target.value) return;
+      var data = asked;
+      ask(null);
+      button.focus();
+      data.sameSender = e.target.value === 'yes';
+      send(data);
+    });
+    form.addEventListener('input', function () { if (asked) ask(null); });
+    // They already pressed Send, so a message isn't lost if the page is closed at the question. Without canAsk, the
+    // script takes it as a new message, and the id stops a second copy if they come back and answer.
+    window.addEventListener('pagehide', function () {
+      if (!asked) return;
+      var data = Object.assign({}, asked);
+      delete data.canAsk;
+      navigator.sendBeacon(form.getAttribute('action'), JSON.stringify(data));
+    });
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       if (form.getAttribute('aria-busy') === 'true') return;
+      ask(null);
       // The id lets the script spot the same message sent twice, such as after a lost connection.
-      var data = { id: id, name: box.name.value, email: box.email.value, subject: box.subject.value, message: box.message.value, hasFile: box.hasFile.checked, extra: box.extra.value };
-      var stop = new AbortController(), timer = setTimeout(function () { stop.abort(); }, 45000);
+      send({ id: id, name: box.name.value, email: box.email.value, subject: box.subject.value, message: box.message.value, hasFile: box.hasFile.checked, extra: box.extra.value, canAsk: true });
+    });
+    function send(data) {
+      var next, stop = new AbortController(), timer = setTimeout(function () { stop.abort(); }, 45000);
       problem.replaceChildren();
       busy(true);
       // Sent as plain text, because Google's scripts can't answer the extra check browsers make for JSON.
@@ -57,11 +86,12 @@
         .then(function (r) { return r.json(); })
         .then(function (answer) {
           if (answer.ok === true && answer.ref) showSent(answer, data);
+          else if (answer.reason === 'ask') next = function () { ask(data); };
           else showProblem(answer.reason);
         })
         .catch(function () { showProblem('unknown'); })
-        .then(function () { clearTimeout(timer); busy(false); });
-    });
+        .then(function () { clearTimeout(timer); busy(false); if (next) next(); });
+    }
     sent.querySelector('button').addEventListener('click', function () {
       id = newId();
       box.subject.value = box.message.value = '';
