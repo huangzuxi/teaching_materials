@@ -82,11 +82,12 @@
     view.setAttribute('aria-label', 'Map, scrolls sideways on small screens');
     link.href = img.src;
     link.textContent = 'Open this map full size';
-    var p = img.parentNode;
+    var p = img.parentNode, downloads = p.nextElementSibling;
     p.parentNode.insertBefore(map, p);
     view.appendChild(img);
     map.appendChild(view);
     map.appendChild(link);
+    if (downloads && downloads.className === 'downloads') map.appendChild(downloads);
     if (!p.textContent.trim()) p.remove();
   });
   document.querySelectorAll('.prose table').forEach(function (table) {
