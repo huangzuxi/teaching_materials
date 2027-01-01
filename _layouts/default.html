@@ -190,14 +190,15 @@
     <section>
       <h2>{{ site.title }}</h2>
       <p>For Victorian secondary schools, Years 7 to 12.</p>
-      <p>Topic lists and maps are teaching summaries, not VCAA documents. Check the VCAA website for the current curriculum before planning or assessing.</p>
+      <p>Topic lists and maps are teaching summaries, not documents from the Victorian Curriculum and Assessment Authority (VCAA). Check the VCAA website for the current curriculum before planning or assessing.</p>
     </section>
     <section>
       <h2>Subjects</h2>
       <ul>{% for s in site.data.navigation %}<li><a href="{{ s.path | relative_url }}">{{ s.name }}</a></li>{% endfor %}</ul>
     </section>
     <section>
-      <h2>Official curriculum (VCAA)</h2>
+      <h2>Official curriculum</h2>
+      <p>Victorian Curriculum and Assessment Authority</p>
       {%- for c in site.data.curricula %}
       <h3>{{ c.name }}</h3>
       <ul>{% for s in site.data.navigation %}{% if s.curriculum == c.name %}<li><a href="{{ s.vcaa }}">{{ s.name }}</a></li>{% endif %}{% endfor %}</ul>

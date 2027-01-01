@@ -5,6 +5,7 @@ Every merge into `main` needs a new version here. The newest version goes at the
 ## 0.1.7: Clearer contact form confirmation
 
 - **Menu bar:** "VCE" is now "Victorian Certificate of Education", with the same heading in the footer.
+- **Footer:** gives the full name of the Victorian Curriculum and Assessment Authority (VCAA).
 - **Contact form:** if you send another message within an hour, the page now confirms it was received and explains why there is no second confirmation email. If you have a file to send, it says which email to reply to.
 
 No lesson materials are included yet.
