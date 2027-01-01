@@ -6,7 +6,8 @@ lang: en-AU
 url: https://hzxhzc.github.io
 baseurl: /teaching_materials
 
-# Search reads search.json, which is built from the READMEs too.
+# The site has its own layout and styles, so GitHub's default theme isn't needed.
+theme: null
 
 # Each README's first heading becomes its page title.
 titles_from_headings:

@@ -15,20 +15,20 @@ script: https://script.google.com/macros/s/AKfycbxaUy-rQ1VyaPQES5VIFIl6prE7T69Dh
 
 <form class="contact" action="{{ page.script }}" method="post">
   <noscript><p class="wide">This form needs JavaScript. You can turn it on, or <a href="#report-on-github">use GitHub</a> instead.</p></noscript>
-  <div class="field">
+  <div>
     <label for="c-name">Your name</label>
     <input id="c-name" name="name" maxlength="100" autocomplete="name" required>
   </div>
-  <div class="field">
+  <div>
     <label for="c-email">Your email</label>
     <input id="c-email" name="email" maxlength="254" type="email" autocomplete="email" required aria-describedby="c-email-note">
     <small id="c-email-note">Only used to reply to you.</small>
   </div>
-  <div class="field wide">
+  <div class="wide">
     <label for="c-subject">Subject</label>
     <input id="c-subject" name="subject" maxlength="150" required>
   </div>
-  <div class="field wide">
+  <div class="wide">
     <label for="c-message">Message</label>
     <textarea id="c-message" name="message" maxlength="5000" rows="7" required aria-describedby="c-message-note"></textarea>
     <small id="c-message-note">Please leave out student names and other student information.</small>

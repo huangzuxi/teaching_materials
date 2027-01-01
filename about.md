@@ -42,13 +42,29 @@ Each subject states the version of the curriculum its materials are based on:
 
 If the Victorian Curriculum and Assessment Authority (VCAA) has released a newer version since, check the materials against it.
 
+## Use and share these materials
+
+You are welcome to use, share and adapt my materials for free, as long as it is not for commercial use. My work is © Nick Huang and licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). Please:
+
+- **Give credit** and link to the licence.
+- **Say if you changed anything.**
+- **Don't sell the materials** or use them in something you sell.
+
+You can copy this credit line:
+
+> Teaching materials by Nick Huang, https://hzxhzc.github.io/teaching_materials/, licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
+
+If you changed something, add "Adapted from" at the start.
+
+This licence covers only my own work, not the VCAA content described below.
+
 ## Sources and copyright
 
 This is not a VCAA website. The topic lists and maps are teaching summaries.
 
-- **VCE study designs** are © VCAA. This site lists selected points and links to the full documents on the [VCAA website](https://www.vcaa.vic.edu.au/).
-- **Victorian Curriculum F–10 Version 2.0** content is by VCAA, used for non-commercial purposes under [CC BY-NC 3.0 AU](https://creativecommons.org/licenses/by-nc/3.0/au/).
+- **VCE study designs** are © VCAA. This site lists selected points and links to the full documents on the [VCAA website](https://www.vcaa.vic.edu.au/). Ask VCAA for [permission](https://www.vcaa.vic.edu.au/footer/copyright) before you reuse its wording publicly.
+- **Victorian Curriculum F–10 Version 2.0** content, including the Word documents and content descriptions, is © VCAA, used for non-commercial purposes under [CC BY-NC 3.0 AU](https://creativecommons.org/licenses/by-nc/3.0/au/).
 
 ## Download or report a problem
 
-You can [download all the materials](https://github.com/hzxhzc/teaching_materials/releases) as a ZIP file, or [report a problem](https://github.com/hzxhzc/teaching_materials/issues) on GitHub.
+You can [download all the materials](https://github.com/hzxhzc/teaching_materials/releases) as a ZIP file, with separate ones for Windows and for everything else, or [report a problem](https://github.com/hzxhzc/teaching_materials/issues) on GitHub.

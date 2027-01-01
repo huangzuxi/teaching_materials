@@ -1,6 +1,16 @@
 # Changelog
 
-Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with a ZIP of all the files.
+Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with ZIPs for Windows and for everything else.
+
+## 0.2.0: Map downloads and tidier code
+
+- **Maps:** each map on the website now has two downloads, "Original" and "Smaller file", with their sizes. The smaller file is the same width, with slightly simplified colours.
+- **Subject pages:** space is now kept for each map while it loads, so the page moves much less.
+- **Licence:** the materials are now free to use, share and adapt with credit, but not for commercial use (CC BY-NC 4.0). VCAA content keeps its own terms.
+- **Website code:** unused and repeated code is removed, including a default style sheet no page used. Pages look and work the same.
+- **Release downloads:** there are now four ZIPs to choose from: one set for Windows and one for everything else, each with the original maps or smaller ones. The Windows set has shorter folder names, because Windows can refuse very long ones.
+
+No lesson materials are included yet.
 
 ## 0.1.11: Clearer website link in the README
 
