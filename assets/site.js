@@ -5,16 +5,21 @@
   document.querySelectorAll('form.contact').forEach(function (form) {
     var reply = document.querySelector('.contact-reply'), holder = reply.querySelector('.reply-frame');
     var subject = form.querySelector('#c-subject'), tick = form.querySelector('.tick'), marked = document.createElement('input');
-    // A ticked box adds "[Attachment]" to the subject, so it shows in the email without changing the Google Form.
+    // A ticked box adds a note to the subject, so it shows in the email without changing the Google Form.
     marked.type = 'hidden';
     marked.name = subject.name;
     subject.removeAttribute('name');
     form.appendChild(marked);
     tick.hidden = false;
+    function showNote() {
+      document.querySelectorAll('.file-note').forEach(function (note) { note.hidden = !tick.querySelector('input').checked; });
+    }
+    tick.addEventListener('change', showNote);
+    showNote(); // The browser may keep the box ticked when the page is reloaded.
     form.action += '?embedded=true';
     form.target = 'contact-reply';
     form.addEventListener('submit', function () {
-      marked.value = (tick.querySelector('input').checked ? '[Attachment] ' : '') + subject.value;
+      marked.value = (tick.querySelector('input').checked ? '[Respond to obtain attachment] ' : '') + subject.value;
       var frame = document.createElement('iframe');
       frame.name = 'contact-reply';
       frame.title = 'Reply from Google Forms';
