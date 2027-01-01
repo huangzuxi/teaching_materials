@@ -33,7 +33,7 @@
 <link rel="preload" href="{{ '/assets/fonts/figtree-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
-<body class="{% if subject %}s-{{ subject.key }}{% else %}s-none{% endif %}">
+<body{% if subject %} class="s-{{ subject.key }}"{% endif %}>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top">
@@ -50,8 +50,8 @@
         </ul>
       </details>
       {%- endfor %}
-      <a class="s-none" href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
-      <a class="s-none" href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact me <small>Message or report</small></a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+      <a href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact me <small>Message or report</small></a>
     </nav>
     <form class="search" role="search" data-index="{{ '/search.json' | relative_url }}?v={{ site.time | date: '%s' }}" data-base="{{ site.baseurl }}">
       <input id="search" type="search" placeholder="Search topics and codes" aria-label="Search topics and codes" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list">
@@ -90,8 +90,8 @@
       </ul>
     </li>
     {%- endfor %}
-    <li class="site s-none"><a class="s-none" href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a></li>
-    <li class="site s-none"><a class="s-none" href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact me <small>Message or report</small></a></li>
+    <li class="site"><a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a></li>
+    <li class="site"><a href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact me <small>Message or report</small></a></li>
   </ul>
 </nav>
 {%- endcapture %}
@@ -177,7 +177,7 @@
       {%- assign last = parts -%}
     {%- endfor %}
   <nav class="pager" aria-label="Previous and next">
-    {% if before %}<a class="prev" href="{{ before[0] | relative_url }}"><small>Previous</small> {{ before[1] }}</a>{% endif %}
+    {% if before %}<a href="{{ before[0] | relative_url }}"><small>Previous</small> {{ before[1] }}</a>{% endif %}
     {% if after %}<a class="next" href="{{ after[0] | relative_url }}"><small>Next</small> {{ after[1] }}</a>{% endif %}
   </nav>
   {%- endif %}

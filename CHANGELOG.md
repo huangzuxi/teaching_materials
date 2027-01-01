@@ -6,6 +6,7 @@ Every merge into `main` needs a new version here. The newest version goes at the
 
 - **Maps:** the image files are about 76% smaller, so pages with maps load faster and the download is smaller. The maps are still 3400 pixels wide, with the same content.
 - **Subject pages:** space is now kept for each map while it loads, so the page moves much less.
+- **Website code:** unused and repeated code is removed, including a default style sheet no page used. Pages look and work the same.
 
 No lesson materials are included yet.
 
