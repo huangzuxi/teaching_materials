@@ -18,9 +18,9 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 
 /* Header: menu bar and search */
 .top{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:10}
-.top-row{display:flex;align-items:stretch;gap:0 1.25rem}
-.brand{font-weight:750;font-size:1.2rem;color:var(--navy);text-decoration:none;align-self:center;padding:.5rem 0;white-space:nowrap}
-.menubar{display:flex;margin-left:auto}
+.top .top-row{display:flex;align-items:stretch;gap:0 1.25rem;max-width:none}
+.brand{font-weight:750;font-size:1.6rem;letter-spacing:-.01em;color:var(--navy);text-decoration:none;align-self:center;padding:.5rem 0;white-space:nowrap}
+.menubar{display:flex;margin-inline:auto}
 .menubar>a,.drop>summary{display:flex;align-items:center;gap:.7rem;height:100%;padding:.7rem .9rem .6rem;color:var(--ink);font-weight:600;line-height:1.25;text-decoration:none;border-bottom:4px solid transparent;cursor:pointer;list-style:none;white-space:nowrap}
 .menubar>a{display:block}
 .drop>summary::-webkit-details-marker{display:none}
@@ -39,8 +39,11 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 
 .search{display:none;position:relative;align-self:center;flex:0 1 17rem;min-width:13rem}
 .js .search{display:block}
-@media (min-width:60.01rem) and (max-width:82rem){.drop>summary span span{display:block}.drop small{display:none}}
-@media (min-width:60.01rem) and (max-width:68rem){.search{min-width:10rem}.menubar>a,.drop>summary{padding-inline:.6rem;gap:.5rem}.top-row{column-gap:.8rem}}
+@media (min-width:60.01rem){.search{flex:1 1 15rem;max-width:22rem}.top .top-row{padding-inline:clamp(1rem,2vw,2.5rem)}}
+@media (max-width:23rem){.brand{font-size:1.35rem}}
+@media (min-width:60.01rem) and (max-width:84rem){.search{min-width:10rem}.menubar>a,.drop>summary{padding-inline:.6rem;gap:.5rem}.top-row{column-gap:.8rem}}
+@media (min-width:60.01rem) and (max-width:75rem){.drop>summary span span{display:block}.drop small{display:none}}
+@media (min-width:60.01rem) and (max-width:66rem){.brand{font-size:1.3rem}}
 .search input{width:100%;font:450 1rem/1.3 Figtree,system-ui,sans-serif;color:var(--ink);background:var(--mist);border:1px solid #8496a6;border-radius:.45rem;padding:.6rem 2.2rem .6rem .8rem;-webkit-appearance:none;appearance:none}
 .search input::placeholder{color:var(--muted);opacity:1}
 .search input::-webkit-search-cancel-button{-webkit-appearance:none}
