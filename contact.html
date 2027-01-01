@@ -2,54 +2,61 @@
 title: Contact
 permalink: /contact/
 image: /assets/images/contact.svg
-form: https://docs.google.com/forms/d/e/1FAIpQLScbe6Q6y44axm6C7bWDMFWKyG3L9PpVk07cveajDtx5-p7Euw
+script: ""
 ---
 {%- comment -%}
-  This form sends to a Google Form. The entry numbers are that form's questions: if the
-  questions are replaced there, update the numbers here. Google's own reply is always shown,
-  so visitors are only told a message was sent when Google says so.
+  This form sends to a Google Apps Script web app, whose address goes in "script" above. The
+  page only says a message was sent when the script confirms it. The maxlength values match
+  the limits in the script.
 {%- endcomment -%}
 <div class="contact-page">
 <h2 id="contact-me">Contact me</h2>
 <p>Have a question, an idea or feedback on the materials? Send me a message, and leave your email so I can reply.</p>
 
-<form class="contact" action="{{ page.form }}/formResponse" method="post">
+<form class="contact" action="{{ page.script }}" method="post">
+  <noscript><p class="wide">This form needs JavaScript. You can turn it on, or <a href="#report-on-github">use GitHub</a> instead.</p></noscript>
   <div class="field">
     <label for="c-name">Your name</label>
-    <input id="c-name" name="entry.577300819" autocomplete="name" required>
+    <input id="c-name" name="name" maxlength="100" autocomplete="name" required>
   </div>
   <div class="field">
     <label for="c-email">Your email</label>
-    <input id="c-email" name="entry.218021326" type="email" autocomplete="email" required aria-describedby="c-email-note">
+    <input id="c-email" name="email" maxlength="254" type="email" autocomplete="email" required aria-describedby="c-email-note">
     <small id="c-email-note">Only used to reply to you.</small>
   </div>
   <div class="field wide">
     <label for="c-subject">Subject</label>
-    <input id="c-subject" name="entry.900611490" maxlength="150" required>
+    <input id="c-subject" name="subject" maxlength="150" required>
   </div>
   <div class="field wide">
     <label for="c-message">Message</label>
-    <textarea id="c-message" name="entry.2111571424" rows="7" required aria-describedby="c-message-note"></textarea>
+    <textarea id="c-message" name="message" maxlength="5000" rows="7" required aria-describedby="c-message-note"></textarea>
     <small id="c-message-note">Please leave out student names and other student information.</small>
   </div>
-  <div class="wide tick" hidden>
-    <input id="c-file" type="checkbox" aria-describedby="c-file-note">
+  <div class="wide tick">
+    <input id="c-file" name="hasFile" type="checkbox" aria-describedby="c-file-note">
     <label for="c-file">I have a screenshot or file to send</label>
     <small id="c-file-note" class="file-note" role="status" hidden>You’ll get an automatic email. Please respond to it to include your attachment.</small>
   </div>
+  <div class="extra" aria-hidden="true">
+    <label for="c-extra">Leave this box empty</label>
+    <input id="c-extra" name="extra" tabindex="-1" autocomplete="off">
+  </div>
+  <div class="wide problem" role="alert"></div>
   <div class="wide send">
-    <button type="submit">Send message</button>
-    <small>Sent through Google Forms. If it doesn’t work, <a href="{{ page.form }}/viewform">use the form on Google</a>.</small>
+    <button type="submit" disabled>Send message</button>
+    <small role="status">Your message is emailed to me. It isn’t published on this website.</small>
   </div>
 </form>
 
-<section class="contact-reply" tabindex="-1" aria-labelledby="reply-title" hidden>
-  <h3 id="reply-title">Check that your message was sent</h3>
-  <p>Google Forms replies below. When it says “your message has been sent”, I have your message.</p>
-  <div class="reply-frame"></div>
-  <p>After that, you should get an automatic email to confirm it. If you can’t see it, check your spam folder.</p>
-  <p class="file-note" hidden><strong>Your attachment:</strong> please respond to the email sent to you to include your attachment.</p>
-  <p>See something else, or nothing at all? <button type="button">Go back to your message</button> or <a href="{{ page.form }}/viewform">use the form on Google</a>.</p>
+<section class="contact-sent" tabindex="-1" aria-labelledby="sent-title" hidden>
+  <h3 id="sent-title">Message sent</h3>
+  <p>Thanks, I have your message. Your reference number is <strong class="ref"></strong>.</p>
+  <p class="replied">An automatic email is on its way to <strong class="to"></strong>. If you can’t see it, check your spam folder.</p>
+  <p class="not-replied">You won’t get an automatic email this time, but I’ll still see your message.</p>
+  <p class="file-replied"><strong>Your attachment:</strong> please respond to the email sent to you to include your attachment.</p>
+  <p class="file-not-replied"><strong>Your attachment:</strong> please wait for my reply, then respond to it with your attachment.</p>
+  <button type="button">Send another message</button>
 </section>
 
 <h2 id="report-on-github">Report on GitHub</h2>
