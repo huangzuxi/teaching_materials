@@ -4,7 +4,7 @@ name: Build the website
 description: Builds the website into _site, adds the map downloads, and checks every page and link.
 inputs:
   base:
-    description: The part of the address after https://hzxhzc.github.io
+    description: The part of the address after https://huangzuxi.github.io
     default: /teaching_materials
   preview:
     description: Set to true to mark every page as a preview
