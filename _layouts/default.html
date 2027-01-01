@@ -198,6 +198,11 @@
       <h2>{{ site.title }}</h2>
       <p>For Victorian secondary schools, Years 7 to 12.</p>
       <p>Topic lists and maps are teaching summaries, not documents from the Victorian Curriculum and Assessment Authority (VCAA). Check the <a href="https://www.vcaa.vic.edu.au/">VCAA website</a> for the current curriculum before planning or assessing.</p>
+      {%- if site.preview %}
+      <p>Preview of version {{ site.version }}</p>
+      {%- elsif site.version %}
+      <p><a href="https://github.com/hzxhzc/teaching_materials/releases/tag/{{ site.version }}">Version {{ site.version }}</a></p>
+      {%- endif %}
     </section>
     <section>
       <h2>Subjects</h2>
