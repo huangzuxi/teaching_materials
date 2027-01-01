@@ -23,6 +23,16 @@ Read across each row to see how the Victorian Curriculum F–10 Version 2.0 subj
 
 ![Progression map from Year 7 to Year 12. Digital Technologies builds towards two separate Applied Computing pathways, Data Analytics and Software Development. Economics and Business builds towards Accounting through business, managing finances, analysing information and making decisions.](progression-map.png)
 
+## About me
+
+Hi, I'm Nick Huang, a pre-service teacher in the second year of my Master of Teaching in Secondary Education at Monash University.
+
+I have a background in digital technologies, and I wanted to put it to good use in my teaching. I made this project to bring teaching materials together in one place, organised by curriculum, subject and year level, so they're easy to find and use.
+
+Sharing matters to me too. Good materials are more useful when they don't stay on one person's computer, so everything here is open for the teaching community to look through and download.
+
+Have a question, an idea or feedback on the materials? Feel free to [send me a message](https://hzxhzc.github.io/teaching_materials/contact/). If you find something useful here, please share it with other teachers too.
+
 ## Licence
 
 You are welcome to use, share and adapt my materials for free, as long as it is not for commercial use. My work is © Nick Huang and licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). Please:
