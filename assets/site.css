@@ -170,7 +170,8 @@ h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
 .prose thead:not(:has(th:not(:empty))){display:none}
 .scroll{overflow-x:auto}
 .prose p:has(>img),.prose .map{max-width:none}
-.prose img{display:block;width:100%;height:auto;border-radius:.75rem}
+/* Keep room for a map while it loads, so the page doesn't jump. Its real shape takes over once loaded. */
+.prose img{display:block;width:100%;height:auto;aspect-ratio:auto 3400/2200;border-radius:.75rem}
 .map{margin:1.25rem 0 2rem}
 .map>div{overflow-x:auto}
 .map>a{display:inline-block;margin-top:.5rem;font-weight:600}

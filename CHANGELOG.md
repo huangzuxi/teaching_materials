@@ -2,6 +2,13 @@
 
 Every merge into `main` needs a new version here. The newest version goes at the top, under a heading like `## 0.1.2: Short title`. When a new version is merged into `main`, it is published as a [release](https://github.com/hzxhzc/teaching_materials/releases) automatically, with a ZIP of all the files.
 
+## 0.2.0: Faster pages and a smaller download
+
+- **Maps:** the image files are about 76% smaller, so pages with maps load faster and the download is smaller. The maps are still 3400 pixels wide, with the same content.
+- **Subject pages:** space is now kept for each map while it loads, so the page moves much less.
+
+No lesson materials are included yet.
+
 ## 0.1.11: Clearer website link in the README
 
 - **Main README:** it now explains that you can view this project as a website, next to the link.
